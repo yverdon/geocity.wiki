@@ -1,6 +1,5 @@
 Geocity
 
-    Plus
 
 Geocity:  une solution complète et générique de cyberadministration pour la gestion des demandes touchant le territoire
 
@@ -8,7 +7,7 @@ Un projet imaginé et développé par Ville d'Yverdon-les-Bains - liip.ch - Le G
 
 Un projet soutenu par
 
-Partenaires: Ville de Vevey - Cartoriviera
+Partenaires: Ville de Vevey - Cartoriviera & Géocommunes
 1. Le calendrier cartographique
 
 Le calendrier cartographique permet de visualiser à la fois dans une carte et dans un calendrier les événements touchant l'espace public sur un territoire donné. Le grand public peut consulter tout événement ayant été rendu accessible par l'autorité délivrant l'autorisation. Les utilisateurs autorisés peuvent voir l'entier des événements prévus. Ils disposent ainsi d'une vision globale particulièrement intuitive et ergonomique des événements, chantiers et autres éléments importants qui auront lieu sur le territoire dont ils ont la gestion
