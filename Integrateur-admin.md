@@ -12,7 +12,7 @@ Voici les différentes étapes pour avoir une entité administrative prête à l
 
 ### Posséder des groupes et des utilisateurs
 
-Toute entité administrative à besoin d'un ou plusieurs groupes, tels que les validateurs, secrétariat, divers services, etc..
+Toute entité administrative à besoin d'un ou plusieurs groupes, tels que les `validateurs, secrétariat, divers services, etc...`.
 
 Les `validateurs` permettent de valider les requêtes faites par les utilisateurs de votre `entité administrative`.
 
@@ -20,23 +20,23 @@ On commencera donc par créer le seul groupe réellement nécessaire, qui est ce
 
 #### Groupes
 
-Il faut en premier lieu définir un nom de groupe, puisqu'il s'agit d'un `Validateur`, pour mieux se retrouver en cas de forte croissance au sein de l'entité administrative, il est préférable de commencer le nom par `Validateur` suivi du nom de l'entité administrative. Exemple : `Validateur Yverdon`
+Il faut en premier lieu définir un nom de groupe, puisqu'il s'agit d'un `Validateur`, pour mieux se retrouver en cas de forte croissance au sein de l'entité administrative, il est préférable de commencer le nom par `Validateur` suivi du nom de l'entité administrative. Exemple : `Validateur Yverdon`.
 
-Il faut maintenant indiquer que ce groupe est un `Validateur`, afin d'y parvenir il suffit de cocher `Validateur`
+Il faut maintenant indiquer que ce groupe est un `Validateur`, afin d'y parvenir il suffit de cocher `Validateur`.
 
 **TODO: A quoi sert réellement "Sélectionné par défaut pour les validations"**
 
-Maintenant que le groupe existe, il faut y ajouter des utilisateurs
+Maintenant que le groupe existe, il faut y ajouter des utilisateurs.
 
 #### Utilisateurs
 
 C'est à l'utilisateur de créer son propre compte. Cette page n'affiche que les utilisateurs qui n'appartiennent à aucun groupe ou à ceux crées par l'`intégrateur admin`.
 
-Sélectionner un à un les utilisateurs que vous souhaitez définir en tant que `validateurs`
+Sélectionner un à un les utilisateurs que vous souhaitez définir en tant que `validateurs`.
 
 Dans le section `Groupes` après avoir cliquer sur l'utilisateur, il suffit de faire basculer le groupe `Validateur votre_entité_administrative` sur la droite.
 
-Vous possédez maintenant des personnes capables de valider des demandes au sein de votre `entité administrative`. On peut donc procéder à la création de celle-ci
+Vous possédez maintenant des personnes capables de valider des demandes au sein de votre `entité administrative`. On peut donc procéder à la création de celle-ci.
 
 ### 1.1 Configuration de l'entité administrative (commune, organisation)
 
@@ -47,7 +47,7 @@ L'entité administrative à besoin d'un(e):
 
 ### 1.2 Configuration des types
 
-Les types correspondent aux types de demande que les utilisateurs finaux pourront faire. Example `Construction, Démolition, Procédés de réclame, Demande de subvention, etc...`
+Les types correspondent aux types de demande que les utilisateurs finaux pourront faire. Example `Construction, Démolition, Procédés de réclame, Demande de subvention, etc...`.
 
 Les types ont besoin d'un : 
   * Nom. Exemple `Procédés de réclame`
@@ -65,13 +65,57 @@ Les différents types génériques :
 
 ### 1.3 Configuration des objets
 
+L'objet correspond à l'élément sur le quel l'action sera faite. Exemple : Si on à créer un type `Construction`, un objet pourrait être `maison, parking, piscine, etc...`.
+
+Cette étape ne besoin que d'un nom.
+
 ### 1.4 Configurations type-objet-entité administrative
+
+Cette étape correspond à l'association du type et de l'objet précédemment créer au sein de votre entité administrative. Exemple `Construction de piscine sur Yverdon`. Cette étape comporte également le nom de `triplet`.
+
+C'est lors de cette étape qu'on définit réellement le contenu du formulaire.
+
+* Triplet
+  * Type de travaux : Sélectionner un des types crées
+  * Objet des travaux : Sélectionner un des objets crées
+  * Communes : Sélectionner l'entité administrative crée
+  * Public : Permet de choisir entre montrer à tout le monde, ou à certains utilisateurs/groupes qui auraient la permission de le voir
+  * Demande soumise à des frais : Permet de rendre la demande payante
+* Planning et localisation
+  * Type de géométrie autorisés : Les différents types de géométries attendus, aucune géométrie est obligatoire mais ils peuvent également tous être sélectionnés
+  * Avec période de temps : Permet de choisir la date de début et fin pour la demande de travaux
+* Directive 
+  * Directive : Fichier **PDF**, dans le quel se trouve toutes les directives correspondantes au triplet
+  * Description de la directive : Une brève description sur la directive
+  * Autre information : Les informations complémentaires
+
+**TODO: Ajouter une image de la partie directive pour montrer l'utilité d'en ajouter**
 
 ### 1.5 Configuration des champs
 
+Permet de créer des champs à ajouter dans les formulaires (`triplets`) souhaités.
+
+* Nom : Nom du champ. Exemple : `Hauteur`
+* Exemple de donnée à saisir : L'exemple apparaît directement dans la case ou la donnée doit être tapée. Exemple : `450`
+* Information complémentaire : L'information apparaît en dessous du champ, afin d'aider l'utilisateur. Exemple : `Prendre la mesure depuis le sol. Mesure en mètres`
+* Type de caractéristique : Le type de données à saisir 
+* Obligatoire : Si coché, celui-ci ne peut pas être laissé vide par l'utilisateur final
+* Objets des travaux : Les triplets pour les quels ces champs apparaîtront
+
 ### 1.6 Configuration des contacts
 
+Permet de définir le/les type(s) de contact pour chaque objet créer.
+Pour ajouter plusieurs types de contact dans un seul objet, il faut créer plusieurs configurations qui font référence au même objet.
+
+* Type de contact : Information complémentaire sur le contact
+* Type de travaux : Pour quels objets ce contact s'applique
+* Obligatoire : Définit si le contact est obligatoire ou s'il peut être laissé vide
+
 ### 2.2 Configuration des champs de traitement des demandes
+
+**TODO: Je n'ai aucune idée de l'utilité de cette étape**
+
+**TODO: Faire doc validateur**
 
 ---
 
@@ -107,3 +151,4 @@ Cocher `Statut équipe` afin de lui fournir l'accès à l'`interface d'administr
 * Utilisateurs -> Sélectionner celui qui sera `intégrateur admin`
   * Groupes : Ajouter le groupe `intégrateur admin`
   * Statut équipe : Cocher
+***
