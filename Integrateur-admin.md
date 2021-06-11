@@ -14,7 +14,9 @@ Voici les différentes étapes pour avoir une entité administrative prête à l
 
 Toute entité administrative à besoin d'un ou plusieurs groupes, tels que les validateurs, secrétariat, divers services, etc..
 
-On commencera donc par créer le seul groupe réellement nécessaire, qui est celui des `validateurs`
+Les `validateurs` permettent de valider les requêtes faites par les utilisateurs de votre `entité administrative`.
+
+On commencera donc par créer le seul groupe réellement nécessaire, qui est celui des `validateurs` et y ajouter un/des utilisateur(s).
 
 #### Groupes
 
@@ -27,6 +29,14 @@ Il faut maintenant indiquer que ce groupe est un `Validateur`, afin d'y parvenir
 Maintenant que le groupe existe, il faut y ajouter des utilisateurs
 
 #### Utilisateurs
+
+C'est à l'utilisateur de créer son propre compte. Cette page n'affiche que les utilisateurs qui n'appartiennent à aucun groupe ou à ceux crées par l'`intégrateur admin`.
+
+Sélectionner un à un les utilisateurs que vous souhaitez définir en tant que `validateurs`
+
+Dans le section `Groupes` après avoir cliquer sur l'utilisateur, il suffit de faire basculer le groupe `Validateur votre_entité_administrative` sur la droite.
+
+Vous possédez maintenant des personnes capables de valider des demandes au sein de votre `entité administrative`. On peut donc procéder à la création de celle-ci
 
 ### 1.1 Configuration de l'entité administrative (commune, organisation)
 
