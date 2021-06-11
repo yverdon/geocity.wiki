@@ -40,7 +40,28 @@ Vous possédez maintenant des personnes capables de valider des demandes au sein
 
 ### 1.1 Configuration de l'entité administrative (commune, organisation)
 
+L'entité administrative à besoin d'un(e): 
+  * Nom. Exemple : `Yverdon`
+  * Numéro OFS, mettre 0 **TODO: Pourquoi 0 par default ? ça correspond à quoi ? ce paramètre est-il important ?**
+  * Géométrie. Celle-ci définit le lieu dans le quel les utilisateurs finaux pourront créer leur demande 
+
 ### 1.2 Configuration des types
+
+Les types correspondent aux types de demande que les utilisateurs finaux pourront faire. Example `Construction, Démolition, Procédés de réclame, Demande de subvention, etc...`
+
+Les types ont besoin d'un : 
+  * Nom. Exemple `Procédés de réclame`
+  * Type générique. Exemple : `Autres`
+
+**TODO: Expliquer a quoi correspond les types génériques**
+
+Les différents types génériques :
+  * Chantier
+  * Construction
+  * Événement sportif
+  * Événement culturel
+  * Événement commercial
+  * Dispositif de police
 
 ### 1.3 Configuration des objets
 
