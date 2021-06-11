@@ -115,7 +115,7 @@ Pour ajouter plusieurs types de contact dans un seul objet, il faut créer plusi
 
 **TODO: Je n'ai aucune idée de l'utilité de cette étape**
 
-**TODO: Faire doc validateur**
+**TODO: Faire doc validateur. Pour le moment aucun droit n'est automatisé en cochant validateur ? Et la page de modifications de droit ne fonctionne pas**
 
 ---
 
@@ -140,8 +140,6 @@ Les droits sont ajoutés automatiquement lorsqu'on indique que ce compte est un 
 Sélectionner l'utilisateur qui sera `intégrateur admin`.
 Dans la liste des groupes, sélectionner le groupe `intégrateur admin` précédemment créer.
 Cocher `Statut équipe` afin de lui fournir l'accès à l'`interface d'administration Geocity`
-
----
 
 ### TLDR
 
