@@ -16,7 +16,7 @@ Les données de Geocity sont fournies sous la forme d'une API REST Geojson sont 
 1.- Filtre par ID:  /rest/permits/?permit_request_id=1 
 2.- Filtre par triplet Entité - Type - Objet/rest/permits/?works_object_type=1
 3.- Filtre par status /rest/permits/?status=0
-**4.- Filtre par type de géométrie /rest/permits/?geom_type=lines | points | polygons**
+4.- **Filtre par type de géométrie /rest/permits/?geom_type=lines | points | polygons**
 
 **Ce dernier point est particulièrement important car QGIS ne supporte pas les collections de géométries multi-types!**
 
