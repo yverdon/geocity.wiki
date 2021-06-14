@@ -4,3 +4,18 @@ Les modèles d'impression de Geocity se réalisent dans l'application Open Sourc
 
 La version actuellement supportée est QGIS 3.16 LTR
 
+## Sources de données
+
+Le seul CRS supporté est le nouveau système de projection suisse MN95 ou EPSG:2056
+
+Les fonds de plans en mode image s'ajoutent de façon classique en EPSG:2056
+
+Les données de Geocity sont fournies sous la forme d'une API REST Geojson sont les options sons les suivantes:
+
+    """
+    Permit request endpoint Usage:
+        1.- /rest/permits/?permit_request_id=1
+        2.- /rest/permits/?works_object_type=1
+        3.- /rest/permits/?status=0
+        4.- /rest/permits/?geom_type=lines | points | polygons
+    """
