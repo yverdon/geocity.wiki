@@ -26,6 +26,9 @@ Les données de Geocity sont fournies sous la forme d'une API REST Geojson sont 
 
 L'authentification basique n'est pas autorisée par le service Geojson, vous devrez donc obtenir un token - renouvelable - valide 10h lors de vos tâches de mise en place des modèles d'impression. La procédure pour obtenir le jeton d'authentification est décrite ici: [oAuth2 Bearer Token help](https://github.com/yverdon/geocity/blob/main/docs/OAuth2_access_api.md)
  
+Une fois le jeton obtenu, vous devez l'ajouter à votre source de données 
+https://geocity.mapnv.ch/rest/permits/?format=json&access_token=blablablabla
 
+**Vous devez spécifier format=json pour ne pas obtenir la documentation du service mais bien les données**
 
 
