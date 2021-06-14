@@ -6,6 +6,8 @@ La version actuellement supportée est QGIS 3.16 LTR
 
 ## Sources de données
 
+### Introduction
+
 Le seul CRS supporté est le nouveau système de projection suisse MN95 ou EPSG:2056
 
 Les fonds de plans en mode image s'ajoutent de façon classique en EPSG:2056
@@ -16,7 +18,15 @@ Les données de Geocity sont fournies sous la forme d'une API REST Geojson sont 
 1.- Filtre par ID:  /rest/permits/?permit_request_id=1 
 2.- Filtre par triplet Entité - Type - Objet/rest/permits/?works_object_type=1
 3.- Filtre par status /rest/permits/?status=0
-4.- **Filtre par type de géométrie /rest/permits/?geom_type=lines | points | polygons**
+4.- **Filtre par type de géométrie /rest/permits/?geom_type=lines | points | polygons** 
 
 **Ce dernier point est particulièrement important car QGIS ne supporte pas les collections de géométries multi-types!**
+
+### Authentification
+
+L'authentification basique n'est pas autorisée par le service Geojson, vous devrez donc obtenir un token - renouvelable - valide 10h lors de vos tâches de mise en place des modèles d'impression. La procédure pour obtenir le jeton d'authentification est décrite ici: 
+
+ 
+
+
 
