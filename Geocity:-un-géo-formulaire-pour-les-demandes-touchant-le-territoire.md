@@ -1,1 +1,0 @@
-Toutes les informations sur [Geocity](https://project.mapnv.ch/projects/geocity-wiki/wiki/geocity)
