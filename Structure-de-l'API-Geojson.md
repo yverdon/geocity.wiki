@@ -31,7 +31,9 @@ Pour en savoir plus: [doc postgis st_extent](https://postgis.net/docs/ST_Extent.
 
 ## Propriétés
 
+Un niveau hiérarchique est conservé par rapport au modèle de l'application, les groupes suivants sont ainsi définis:
 
+### 
 
 
 
