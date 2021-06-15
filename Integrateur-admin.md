@@ -20,7 +20,7 @@ On commencera donc par créer le seul groupe réellement nécessaire, qui est ce
 
 #### Groupes
 
-Il faut en premier lieu définir un nom de groupe, puisqu'il s'agit d'un `validateur`, pour mieux se retrouver en cas de forte croissance au sein de l'entité administrative, il est préférable de commencer le nom par `Validateur` suivi du nom de l'entité administrative. Exemple : `Validateur Yverdon`.
+Il faut en premier lieu définir un nom de groupe, puisqu'il peut s'agir d'un `validateur` ou d'un `pilote`, pour mieux se retrouver en cas de forte croissance au sein de l'entité administrative, il est préférable de commencer le nom par `Validateur` ou `Pilote` suivi du nom de l'entité administrative. Exemple : `Validateur Yverdon`.
 
 Il faut maintenant indiquer que ce groupe est un `validateur`, afin d'y parvenir il suffit de cocher `validateur`.
 
