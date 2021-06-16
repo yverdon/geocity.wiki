@@ -33,5 +33,9 @@ Une fois le jeton obtenu, vous devez l'ajouter à votre source de données. Il s
 **Vous devez spécifier format=json pour ne pas obtenir la documentation du service mais bien les données**
 
 
+## Mise en forme du modèle d'impression
+
+Se référer à l'aide QGIS [Composeur d'impression QGIS](https://docs.qgis.org/3.16/fr/docs/user_manual/print_composer/overview_composer.html)
+
 
 
