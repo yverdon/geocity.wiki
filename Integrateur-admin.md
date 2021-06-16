@@ -29,6 +29,8 @@ Il faut également lui donner la permission ""valider les demandes de permis"
 
 Maintenant que le groupe existe, il faut y ajouter des utilisateurs.
 
+Permissions du groupe
+
 #### Utilisateurs
 
 C'est à l'utilisateur de créer son propre compte. Cette page n'affiche que les utilisateurs qui n'appartiennent à aucun groupe ou à ceux crée par l'`intégrateur admin`.
