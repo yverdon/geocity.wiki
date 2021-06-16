@@ -37,5 +37,14 @@ Une fois le jeton obtenu, vous devez l'ajouter à votre source de données. Il s
 
 Se référer à l'aide QGIS [Composeur d'impression QGIS](https://docs.qgis.org/3.16/fr/docs/user_manual/print_composer/overview_composer.html)
 
+### Intégration d'images
+
+Utiliser des fichier SVG de préférence et choisir l'option "encapsuler le fichier" ou "
+depuis une url" si celle si est publique et atteignable en tous temps.
+
+### Récupération des valeurs de champs json
+
+
+
 
 
