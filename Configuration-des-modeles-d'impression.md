@@ -44,7 +44,7 @@ depuis une url" si celle si est publique et atteignable en tous temps.
 
 ### Récupération des valeurs de champs json
 
-
+`map_get(json_to_map( "WorksObjectPropertyValue-6" ),'Adresse')`
 
 
 
