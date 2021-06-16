@@ -79,7 +79,7 @@ C'est lors de cette étape qu'on définit réellement le contenu du formulaire.
   * Type de travaux : Sélectionner un des types crées
   * Objet des travaux : Sélectionner un des objets crées
   * Communes : Sélectionner l'entité administrative crée
-  * Public : Permets de choisir entre montrer à tout le monde, ou à certains utilisateurs/groupes qui auraient la permission de le voir
+  * Public : Permets de choisir entre montrer à tout le monde, ou à certains utilisateurs/groupes qui auraient la permission de le voir. **Le groupe doit posséder la permission "Voir les demandes d'accès restreint"**
   * Demande soumise à des frais : Permets de rendre la demande payante
 * Planning et localisation
   * Type de géométrie autorisés : Les différents types de géométries attendus, aucune géométrie est obligatoire mais ils peuvent également tous être sélectionnés
