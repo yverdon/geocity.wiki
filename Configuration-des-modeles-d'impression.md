@@ -28,7 +28,11 @@ L'authentification basique n'est pas autorisée par le service Geojson, vous dev
  
 Une fois le jeton obtenu, vous devez l'ajouter à votre source de données. Il s'agit dans QGIS d'une source de données [OGR https geojson](https://docs.qgis.org/3.16/fr/docs/user_manual/managing_data_source/opening_data.html#loading-a-layer-from-a-file)
 
-`https://geocity.mapnv.ch/rest/permits/?format=json&access_token=blablablabla`
+Pour que le serveur d'impression fonctionne, il est indispensable dans la version 1.2 de spécifier le paramètre username=mon_user_name afin que le modèle d'impression fonctionne correctement.
+
+Nous auront ainsi typiquement l'url: https://geocity.ch/rest/permits
+
+`https://geocity.mapnv.ch/rest/permits/?format=json&access_token=blablablabla&username=johndoe`
 
 **Vous devez spécifier format=json pour ne pas obtenir la documentation du service mais bien les données**
 
