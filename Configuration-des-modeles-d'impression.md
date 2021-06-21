@@ -50,7 +50,7 @@ Se référer à l'aide QGIS [Composeur d'impression QGIS](https://docs.qgis.org/
 Utiliser des fichier SVG de préférence et choisir l'option "encapsuler le fichier" ou "
 depuis une url" si celle si est publique et atteignable en tous temps.
 
-[[https://github.com/yverdon/geocity/blob/main/docs/wiki/encasulate_svg]]
+[[https://github.com/yverdon/geocity/blob/main/docs/wiki/encasulate_svg.png]]
 
 ### Récupération des valeurs de champs json
 
