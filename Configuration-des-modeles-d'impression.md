@@ -38,7 +38,18 @@ Nous auront ainsi typiquement l'url: https://geocity.ch/rest/permits
 
 ## Activation des fonctionnalités d'atlas
 
+### Activer l'atlas
+
 [[https://github.com/yverdon/geocity/blob/main/docs/wiki/activation-atlas.PNG]]
+
+### Définition de la couche de couverture
+
+[[https://github.com/yverdon/geocity/blob/main/docs/wiki/atlas.PNG]]
+
+### Autoriser l'impression de plus d'une page d'atlas à la fois
+
+
+[[https://github.com/yverdon/geocity/blob/main/docs/wiki/allow-more-than-one-feature-in-atlas.PNG]]
 
 
 ## Mise en forme du modèle d'impression
