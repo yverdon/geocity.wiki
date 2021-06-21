@@ -68,4 +68,11 @@ depuis une url" si celle si est publique et atteignable en tous temps.
 `map_get(json_to_map( "WorksObjectPropertyValue-6" ),'Adresse')`
 
 
+## Chargement du modèle d'impression
+
+Dans l'interface d'administration, il est possible de lier N modèle d'impression à une combinaison entité-type-objet.
+
+Au chargement, l'URL de base du webservice geocity est remplacée par l'adresse interne du service d'impression. Ceci implique que vous devez conserver votre projet en local pour des modification futures si vous ne souhaitez pas devoir modifier l'url du service à chaque ouverture!
+
+[[https://github.com/yverdon/geocity/blob/main/docs/wiki/insertion-model-impression.PNG]]
 
