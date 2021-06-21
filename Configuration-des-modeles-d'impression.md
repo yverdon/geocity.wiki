@@ -36,6 +36,10 @@ Nous auront ainsi typiquement l'url: https://geocity.ch/rest/permits
 
 **Vous devez spécifier format=json pour ne pas obtenir la documentation du service mais bien les données**
 
+## Activation des fonctionnalités d'atlas
+
+[[https://github.com/yverdon/geocity/blob/main/docs/wiki/activation-atlas.PNG]]
+
 
 ## Mise en forme du modèle d'impression
 
@@ -46,7 +50,7 @@ Se référer à l'aide QGIS [Composeur d'impression QGIS](https://docs.qgis.org/
 Utiliser des fichier SVG de préférence et choisir l'option "encapsuler le fichier" ou "
 depuis une url" si celle si est publique et atteignable en tous temps.
 
-[[https://github.com/yverdon/geocity/blob/main/docs/wiki/encasulate_svg.png]]
+[[https://github.com/yverdon/geocity/blob/main/docs/wiki/encasulate_svg]]
 
 ### Récupération des valeurs de champs json
 
