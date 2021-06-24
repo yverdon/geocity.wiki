@@ -38,6 +38,16 @@ Nous auront ainsi typiquement l'url: https://geocity.ch/rest/permits
 
 ## Activation des fonctionnalités d'atlas
 
+### Du bon usage des couches virtuelles
+
+Dans QGIS, une fois votre source ajoutée:
+
+1. aller dans Couches => Créer une couche => Nouvelle couche virtuelle
+2. cocher la case colonne d'identifiant unique et préciser `permit_request_id`
+3. utilisez cette couche comme couche de couverture de l'atlas
+
+Le module d'impression ne fonctionne pas en l'état dans cette étape supplémentaire
+
 ### Activer l'atlas
 
 [[https://github.com/yverdon/geocity/blob/main/docs/wiki/activation-atlas.PNG]]
