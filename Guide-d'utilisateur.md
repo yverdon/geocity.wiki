@@ -52,3 +52,34 @@ Pour chaque objet/travaux sélectionnés, il faudra remplir des informations obl
 Pour reconnaitre un champ obligatoire, celui-ci sera en gras suivi d'un *. Exemple : **Obligatoire\***.
 
 [[images/user-guide/fill_details.PNG]]
+
+### 5. Planning et localisation
+
+Permet de définir le lieu et la date des travaux à effectuer. La date de fin doit être postérieure à celle de début.
+Il est possible d'ajouter un nouveau formulaire pour saisir plus proprement plusieurs lieux/dates à l'aide du bouton en gris `Ajouter un nouveau`
+
+[[images/user-guide/fill_geom.PNG]]
+
+### 6. Documents
+
+Un document peut être nécessaire et le contenu de celui-ci dépend du type de travaux.
+
+[[images/user-guide/add_document.PNG]]
+
+### 7. Contacts
+
+Un ou plusieurs contacts peuvent être demandés selon les types et objets sélectionnés précédemment 
+
+[[images/user-guide/fill_contact.PNG]]
+
+### 8. Résumé et envoi
+
+Votre demande est prête à être envoyée ! Assurez-vous d'avoir bien fourni les bonnes informations et validez celle-ci lorsqu'elle vous semble correcte.
+
+### Demande terminée
+
+Votre demande est terminée et envoyée, elle est maintenant visible dans la page d'accueil.
+
+[[images/user-guide/show_request.PNG]]
+
+**Si la demande se trouve dans l'état brouillon, cela signifie que vous avez quitter la page avant d'être arriver à la dernière étape, vous pouvez donc reprendre là où vous vous êtes arrêté.**
