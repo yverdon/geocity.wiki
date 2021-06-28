@@ -50,16 +50,16 @@ Le module d'impression ne fonctionne pas en l'état dans cette étape supplémen
 
 ### Activer l'atlas
 
-[[https://github.com/yverdon/geocity/blob/main/docs/wiki/activation-atlas.PNG]]
+[[images/modeles-impression/activation-atlas.PNG]]
 
 ### Définition de la couche de couverture
 
-[[https://github.com/yverdon/geocity/blob/main/docs/wiki/atlas.PNG]]
+[[images/modeles-impression/atlas.PNG]]
 
 ### Autoriser l'impression de plus d'une page d'atlas à la fois
 
 
-[[https://github.com/yverdon/geocity/blob/main/docs/wiki/allow-more-than-one-feature-in-atlas.PNG]]
+[[images/modeles-impression/allow-more-than-one-feature-in-atlas.PNG]]
 
 
 ## Mise en forme du modèle d'impression
@@ -71,7 +71,7 @@ Se référer à l'aide QGIS [Composeur d'impression QGIS](https://docs.qgis.org/
 Utiliser des fichier SVG de préférence et choisir l'option "encapsuler le fichier" ou "
 depuis une url" si celle si est publique et atteignable en tous temps.
 
-[[https://github.com/yverdon/geocity/blob/main/docs/wiki/encasulate_svg.png]]
+[[images/modeles-impression/encasulate_svg.png]]
 
 ### Récupération des valeurs de champs json
 
@@ -84,5 +84,4 @@ Dans l'interface d'administration, il est possible de lier N modèle d'impressio
 
 Au chargement, l'URL de base du webservice geocity est remplacée par l'adresse interne du service d'impression. Ceci implique que vous devez conserver votre projet en local pour des modification futures si vous ne souhaitez pas devoir modifier l'url du service à chaque ouverture!
 
-[[https://github.com/yverdon/geocity/blob/main/docs/wiki/insertion-model-impression.PNG]]
-
+[[images/modeles-impression/insertion-model-impression.PNG]]
