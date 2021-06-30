@@ -35,7 +35,7 @@ Lorsque tous les services ont validé la demande, celle-ci peut-être classée e
 * Groupes
   * Nom : `Validateur nom_de_l'entité_administrative`
   * Validateur : Cocher
-  * Entité administrative : `nom_de_l'entité_administrative`
+  * Entité administrative : `nom_de_l'entité_administrative` (pour lequel le groupe sera validateur)
 * Après la création du groupe, retourner sur ce même groupe
   * Permissions : Toutes les ajouter
 * Utilisateur : Sélectionner ceux qui doivent être validateurs et leurs rajouter le groupe précédemment créer
