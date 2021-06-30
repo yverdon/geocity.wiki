@@ -30,7 +30,7 @@ Lorsque tous les services ont validé la demande, celle-ci peut-être classée e
 
 ---
 
-## Création d'un groupe Validateur en tant qu'`Intégrateur admin`
+## Création d'un groupe `Validateur` en tant qu'`Intégrateur admin`
 
 * Groupes
   * Nom : `Validateur nom_de_l'entité_administrative`
