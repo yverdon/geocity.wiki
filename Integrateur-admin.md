@@ -118,8 +118,6 @@ Pour ajouter plusieurs types de contact dans un seul objet, il faut créer plusi
 
 **TODO: Je n'ai aucune idée de l'utilité de cette étape**
 
-**TODO: Faire doc validateur. Pour le moment aucun droit n'est automatisé en cochant validateur ? Et la page de modifications de droit ne fonctionne pas**
-
 ---
 
 ## Création d'un compte intégrateur admin
