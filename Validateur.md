@@ -26,4 +26,17 @@ Après la demande de validation, une nouvelle catégorie apparaît `Valider`, la
 
 Lorsque tous les services ont validé la demande, celle-ci peut-être classée et tout le flux d'une demande est terminé.
 
-[[images/validator/permits_diagram.PNG]]
+[[images/validator/action_classify.PNG]]
+
+---
+
+## Création d'un groupe Validateur
+
+* Groupes
+  * Nom : `Validateur nom_de_l'entité_administrative`
+  * Validateur : Cocher
+  * Entité administrative : `nom_de_l'entité_administrative`
+* Après la création du groupe, retourner sur ce même groupe
+  * Permissions : Toutes les ajouter
+* Utilisateur : Sélectionner ceux qui doivent être validateurs et leurs rajouter le groupe précédemment créer
+
