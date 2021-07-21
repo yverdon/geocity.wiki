@@ -45,8 +45,10 @@ Vous possédez maintenant des personnes capables de valider des demandes au sein
 
 L'entité administrative à besoin d'un(e): 
   * Nom. Exemple : `Yverdon`
-  * Numéro OFS, mettre 0 **TODO: Pourquoi 0 par default ? ça correspond à quoi ? ce paramètre est-il important ?**
-  * Géométrie. Celle-ci définit le lieu dans lequel les utilisateurs finaux pourront créer leur demande 
+  * Numéro OFS, **Les entités possédant le même identifiant OFS sont visuellement regroupées**
+  * Géométrie. Celle-ci définit le lieu dans lequel les utilisateurs finaux pourront créer leur demande ainsi que le masque cartographique
+  * Mots-clefs: si un ou plusieurs mots-clefs sont saisis (séparés par des virgules, sans accent ni caractères spéciaux) on peut alors pré-filtrer les entités visibles à partir d'une URL: ´´´http://localhost:9095/?filtrer=monmotclef´´´
+
 
 ### 1.2 Configuration des types
 
