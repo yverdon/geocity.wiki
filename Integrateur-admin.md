@@ -117,7 +117,7 @@ Pour ajouter plusieurs types de contact dans un seul objet, il faut créer plusi
 
 ### 2.2 Configuration des champs de traitement des demandes
 
-**TODO: Je n'ai aucune idée de l'utilité de cette étape**
+À cette étape, l'intégrateur peut définir des champs textes qui devront obligatoirement (ou pas) être saisis par le service pilote (secrétariat)
 
 ---
 
