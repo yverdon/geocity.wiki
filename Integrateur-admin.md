@@ -47,7 +47,7 @@ L'entité administrative à besoin d'un(e):
   * Nom. Exemple : `Yverdon`
   * Numéro OFS, **Les entités possédant le même identifiant OFS sont visuellement regroupées**
   * Géométrie. Celle-ci définit le lieu dans lequel les utilisateurs finaux pourront créer leur demande ainsi que le masque cartographique
-  * Mots-clefs: si un ou plusieurs mots-clefs sont saisis (séparés par des virgules, sans accent ni caractères spéciaux) on peut alors pré-filtrer les entités visibles à partir d'une URL: http://localhost:9095/?filter=monmotclef
+  * Mots-clefs: si un ou plusieurs mots-clefs sont saisis (séparés par des virgules, sans accent ni caractères spéciaux) on peut alors pré-filtrer les entités visibles à partir d'une URL: http://localhost:9095/?filter=monmotclef . Ce filtre disparaît à la fermeture de la session.
 
 
 ### 1.2 Configuration des types
@@ -57,7 +57,7 @@ Les types correspondent aux types de demande que les utilisateurs finaux pourron
 Les types ont besoin d'un : 
   * Nom. Exemple `Procédés de réclame`
   * Mots-clefs: si un ou plusieurs mots-clefs sont saisis (séparés par des virgules, sans accent ni caractères spéciaux) on peut alors pré-filtrer les types visibles à partir d'une URL: http://localhost:9095/?typefilter=monmotclef
-  * Type générique. Exemple : `Autres`. Ce type générique est utile lors de l'utilisation de l'application front. Une liste déterminée et finie de type existe afin de ne pas démultiplier les icônes et assurer une bonne lisibilité
+  * Type générique. Exemple : `Autres`. Ce type générique est utile lors de l'utilisation de l'application front. Une liste déterminée et finie de type existe afin de ne pas démultiplier les icônes et assurer une bonne lisibilité. Ce filtre disparaît à la fermeture de la session.
 
 Les différents types génériques :
   * Chantier
