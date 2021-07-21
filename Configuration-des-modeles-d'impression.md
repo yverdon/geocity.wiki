@@ -46,7 +46,7 @@ Dans QGIS, une fois votre source ajoutée:
 2. cocher la case colonne d'identifiant unique et préciser `permit_request_id`
 3. utilisez cette couche comme couche de couverture de l'atlas
 
-Le module d'impression ne fonctionne pas en l'état dans cette étape supplémentaire
+Le module d'impression ne fonctionne pas en l'état sans cette étape supplémentaire
 
 ### Activer l'atlas
 
