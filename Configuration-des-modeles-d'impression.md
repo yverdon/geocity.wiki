@@ -2,9 +2,11 @@
 
 Les modèles d'impression de Geocity se réalisent dans l'application Open Source QGIS https://qgis.org
 
-La version actuellement supportée est QGIS 3.16 LTR
+La version actuellement supportée est QGIS 3.20
 
 ## Sources de données
+
+Geocity fourni une API WFS 3 (OGC Open Feature API) partielle. Toutes les spécifications WFS ne sont pas implémentées et cette API est  readonly
 
 ### Introduction
 
@@ -12,33 +14,27 @@ Le seul CRS supporté est le nouveau système de projection suisse MN95 ou EPSG:
 
 Les fonds de plans en mode image s'ajoutent de façon classique en EPSG:2056
 
-Les données de Geocity sont fournies sous la forme d'une API REST Geojson sont les options sons les suivantes:
+Les données de Geocity sont fournies sous la forme d'une API WFS (aka OOGC Open Feature API).
 
+**L'URL de la ressource est https://votre-instance-geocity.ch/wfs3/ notez de le slash ´/´ à fin est indispensable**
 
-1.- Filtre par ID:  /rest/permits/?permit_request_id=1 
-2.- Filtre par triplet Entité - Type - Objet/rest/permits/?works_object_type=1
-3.- Filtre par status /rest/permits/?status=0
-4.- **Filtre par type de géométrie /rest/permits/?geom_type=lines | points | polygons** 
+Lors de l'ajout de cette source de données à votre projet, vous devrez configurer la première fois, le processus d'authentification oAuth2
 
-**Ce dernier point est particulièrement important car QGIS ne supporte pas les collections de géométries multi-types!**
+## Authentification avec oAuth2
 
-### Authentification
+L'authentification se fait grâce au protocole oAuth2 entièrement supporté par QGIS. La configuration générale est documentée ici: https://docs.qgis.org/3.22/en/docs/user_manual/auth_system/auth_overview.html#authentication-methods
 
-L'authentification basique n'est pas autorisée par le service Geojson, vous devrez donc obtenir un token - renouvelable - valide 10h lors de vos tâches de mise en place des modèles d'impression. La procédure pour obtenir le jeton d'authentification est décrite ici: [oAuth2 Bearer Token help](https://github.com/yverdon/geocity/blob/main/docs/OAuth2_access_api.md)
- 
-Une fois le jeton obtenu, vous devez l'ajouter à votre source de données. Il s'agit dans QGIS d'une source de données [OGR https geojson](https://docs.qgis.org/3.16/fr/docs/user_manual/managing_data_source/opening_data.html#loading-a-layer-from-a-file)
+Le informations d'authentifications sont stockées dans le profil utilisateur. 
 
-Pour que le serveur d'impression fonctionne, il est indispensable dans la version 1.2 de spécifier le paramètre username=mon_user_name afin que le modèle d'impression fonctionne correctement.
+**Les références à cette configuration seront supprimée lors de l'upload du fichier .qgs dans Geocity. Veillez donc à conserver votre document .qgs de travail sur votre poste local!**
 
-Nous auront ainsi typiquement l'url: https://geocity.ch/rest/permits
-
-`https://geocity.mapnv.ch/rest/permits/?format=json&access_token=blablablabla&username=johndoe`
-
-**Vous devez spécifier format=json pour ne pas obtenir la documentation du service mais bien les données**
+Si les données n'apparaissent pas, veillez définir le CRS de la couche ainsi que le CRS du projet dans QGIS.
 
 ## Activation des fonctionnalités d'atlas
 
-### Du bon usage des couches virtuelles
+Dans QGIS, vous devez simplement ajouter une source WFS dans votre projet et vous pourrez alors choisir la couche à utiliser.
+
+**En raison d'un bug du côté de QGIS, vous devrez utilisez une couche virtuelle comme couche de couverture de l'atlas QGIS afin de la clé primaire des données soit correctement comprise par QGIS.**
 
 Dans QGIS, une fois votre source ajoutée:
 
@@ -46,7 +42,11 @@ Dans QGIS, une fois votre source ajoutée:
 2. cocher la case colonne d'identifiant unique et préciser `permit_request_id`
 3. utilisez cette couche comme couche de couverture de l'atlas
 
-Le module d'impression ne fonctionne pas en l'état sans cette étape supplémentaire
+Le module d'impression ne fonctionne pas en l'état sans cette étape supplémentaire [03.11.2021]
+
+
+
+
 
 ### Activer l'atlas
 
