@@ -126,6 +126,14 @@ Pour ajouter plusieurs types de contact dans un seul objet, il faut créer plusi
 
 À cette étape, l'intégrateur peut définir des champs textes qui devront obligatoirement (ou pas) être saisis par le service pilote (secrétariat)
 
+
+### 5 Configuration des filtres
+
+https://geocity.ch/?entityfilter=yverdon
+Entité à configurer au point 1.1
+https://geocity.ch/?typefilter=stationnement
+Entité à configurer au point 1.2
+
 ---
 
 ## Création d'un compte intégrateur admin
