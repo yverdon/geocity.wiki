@@ -129,10 +129,8 @@ Pour ajouter plusieurs types de contact dans un seul objet, il faut créer plusi
 
 ### 5 Configuration des filtres
 
-https://geocity.ch/?entityfilter=yverdon
-Entité à configurer au point 1.1
-https://geocity.ch/?typefilter=stationnement
-Entité à configurer au point 1.2
+* https://geocity.ch/?entityfilter=yverdon Entité à configurer au point 1.1
+* https://geocity.ch/?typefilter=stationnement Type à configurer au point 1.2
 
 ---
 
