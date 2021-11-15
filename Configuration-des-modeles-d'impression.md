@@ -1,23 +1,24 @@
 # Création d'un modèle d'impression
 
-Les modèles d'impression de Geocity se réalisent dans l'application Open Source QGIS https://qgis.org
+Les modèles d'impression de Geocity se réalisent dans l'application Open Source [QGIS](https://qgis.org).
 
-La version actuellement supportée est QGIS 3.20
+La version actuellement supportée est QGIS 3.22.
 
 ## Sources de données
 
 Geocity fourni une API WFS 3 (OGC Open Feature API) partielle.    
-Toutes les spécifications WFS ne sont pas implémentées et cette API est  readonly
+Toutes les spécifications WFS ne sont pas implémentées et cette API n'est accessible qu'en lecture seule.
 
 ### Introduction
 
-Le seul CRS supporté est le nouveau système de projection suisse MN95 ou EPSG:2056
+Le seul CRS supporté est le nouveau système de projection Suisse MN95 (EPSG:2056).
 
-Les fonds de plans en mode image s'ajoutent de façon classique en EPSG:2056
+Les fonds de plans en mode image s'ajoutent de façon classique en EPSG:2056.
 
-Les données de Geocity sont fournies sous la forme d'une API WFS (aka OOGC Open Feature API).
+Les données de Geocity sont fournies sous la forme d'une [API WFS3 / OGC API - Feature](https://ogcapi.ogc.org/features/).
 
-**L'URL de la ressource est https://votre-instance-geocity.ch/wfs3/ notez de le slash ´/´ à fin est indispensable**
+**L'URL de la ressource est: https://votre-instance-geocity.ch/wfs3/    
+Notez que le slash ´/´ à fin est indispensable**
 
 Lors de l'ajout de cette source de données à votre projet, vous devrez configurer la première fois, le processus d'authentification oAuth2
 
