@@ -28,7 +28,8 @@ La configuration générale est documentée ici: https://docs.qgis.org/3.22/en/d
 
 Le informations d'authentification sont stockées dans le profil utilisateur QGIS. 
 
-**Les références à cette configuration seront supprimée lors de l'upload du fichier .qgs dans Geocity. Veillez donc à conserver votre document .qgs de travail sur votre poste local!**
+**Les références à cette configuration seront supprimée lors de l'upload du fichier .qgs dans Geocity.    
+Veillez donc à conserver votre document .qgs de travail sur votre poste local!**
 
 Si les données n'apparaissent pas, veillez définir le CRS de la couche ainsi que le CRS du projet dans QGIS.
 
