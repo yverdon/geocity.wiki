@@ -33,6 +33,8 @@ Veillez donc à conserver votre document .qgs de travail sur votre poste local!*
 
 Si les données n'apparaissent pas, veillez définir le CRS de la couche ainsi que le CRS du projet dans QGIS.
 
+
+
 ## Activation des fonctionnalités d'atlas
 
 Afin d'utiliser l'atlas QGIS (dans le composeur d'impression), il faut avoir préalablement chargé la source [WFS3 / OGC API - Feature](https://ogcapi.ogc.org/features/) de Geocity dans le projet.
@@ -53,7 +55,8 @@ Le module d'impression ne fonctionne pas en l'état sans cette étape supplémen
 
 ### Activation de l'atlas
 
-Créer un nouveau projet d'impression à l'aide du menu "Project > New Print Layout..."
+Créer un nouveau projet d'impression à l'aide du menu "Project > New Print Layout..." et choisir dans les propriété de l'objet 'carte':
+"☑ Controlled by Atlas" avec comme choix: "Fixed scaled":
 
 [[images/modeles-impression/activation-atlas.PNG]]
 
