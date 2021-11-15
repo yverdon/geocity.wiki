@@ -63,7 +63,7 @@ Créer un nouveau projet d'impression à l'aide du menu "Project > New Print Lay
 
 ### Autoriser l'impression de plus d'une page d'atlas à la fois
 
-Au niveau des propriétés générales du projet QGIS "Project > Properties", dans l'onglet "QGIS Server", il faut passer mettre `3` comme valeurs pour la variable "Maximum features for Atlas print requests".
+Au niveau des propriétés générales du projet QGIS "Project > Properties", dans l'onglet "QGIS Server", il faut mettre `3` comme valeur pour la variable "Maximum features for Atlas print requests".
 
 
 [[images/modeles-impression/allow-more-than-one-feature-in-atlas.PNG]]
