@@ -41,9 +41,9 @@ Afin d'utiliser l'atlas QGIS (dans le composeur d'impression), il faut avoir pr�
 
 Dans QGIS, une fois la source [WFS3 / OGC API - Feature](https://ogcapi.ogc.org/features/) Geocity ajoutée:
 
-1. Créer une nouvelle Couche Virtuelle (Virtual Layer) dans le Gestionnaire de Source de Données (Data Source Manager)
-2. Cocher la case "☑ Colonne d'identifiant unique" ("Unique identifier column") au bas de la fenêtre qui s'est ouverte et préciser `permit_request_id`,
-3. Utiliser cette couche comme couche de "Couverture" de l'atlas ("Coverage layer").
+1. Créer une nouvelle Couche Virtuelle (Virtual Layer) dans le Gestionnaire de Source de Données (_Data Source Manager_)
+2. Cocher la case "☑ Colonne d'identifiant unique" ("_Unique identifier column_") au bas de la fenêtre qui s'est ouverte et préciser `permit_request_id`,
+3. Utiliser cette couche comme couche de "Couverture" de l'atlas ("_Coverage layer_").
 
 Le module d'impression ne fonctionne pas en l'état sans cette étape supplémentaire [03.11.2021]
 
@@ -51,7 +51,9 @@ Le module d'impression ne fonctionne pas en l'état sans cette étape supplémen
 
 
 
-### Activer l'atlas
+### Activation de l'atlas
+
+Créer un nouveau projet d'impression à l'aide du menu "Project > New Print Layout..."
 
 [[images/modeles-impression/activation-atlas.PNG]]
 
