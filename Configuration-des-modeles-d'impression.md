@@ -6,27 +6,27 @@ La version actuellement supportée est QGIS 3.22.
 
 ## Sources de données
 
-Geocity fourni une API WFS 3 (OGC Open Feature API) partielle.    
+Geocity fourni une API [WFS3 / OGC API - Feature](https://ogcapi.ogc.org/features/) partielle.    
 Toutes les spécifications WFS ne sont pas implémentées et cette API n'est accessible qu'en lecture seule.
 
 ### Introduction
 
-Le seul CRS supporté est le nouveau système de projection Suisse MN95 (EPSG:2056).
+Le seul CRS supporté est le nouveau système de projection Suisse MN95 ([EPSG:2056](https://epsg.org/crs_2056/CH1903-LV95.html)).
 
-Les fonds de plans en mode image s'ajoutent de façon classique en EPSG:2056.
+Les fonds de plans en mode image s'ajoutent de façon classique en [EPSG:2056](https://epsg.org/crs_2056/CH1903-LV95.html).
 
-Les données de Geocity sont fournies sous la forme d'une [API WFS3 / OGC API - Feature](https://ogcapi.ogc.org/features/).
+Les données de Geocity sont fournies sous la forme d'une API [WFS3 / OGC API - Feature](https://ogcapi.ogc.org/features/).
 
-**L'URL de la ressource est: https://votre-instance-geocity.ch/wfs3/    
-Notez que le slash ´/´ à fin est indispensable**
+**L'URL de la ressource est: https://votre-instance-geocity.ch/wfs3/ Notez que le slash ´/´ à fin est indispensable**
 
-Lors de l'ajout de cette source de données à votre projet, vous devrez configurer la première fois, le processus d'authentification oAuth2
+Lors de l'ajout de cette source de données à votre projet, vous devrez configurer la première fois, le processus d'authentification [OAuth2](https://oauth.net/2/)
 
-## Authentification avec oAuth2
+## Authentification avec [OAuth2](https://oauth.net/2/)
 
-L'authentification se fait grâce au protocole oAuth2 entièrement supporté par QGIS. La configuration générale est documentée ici: https://docs.qgis.org/3.22/en/docs/user_manual/auth_system/auth_overview.html#authentication-methods
+L'authentification se fait grâce au protocole [OAuth2](https://oauth.net/2/)entièrement supporté par QGIS.    
+La configuration générale est documentée ici: https://docs.qgis.org/3.22/en/docs/user_manual/auth_system/auth_overview.html#authentication-methods 
 
-Le informations d'authentifications sont stockées dans le profil utilisateur. 
+Le informations d'authentification sont stockées dans le profil utilisateur QGIS. 
 
 **Les références à cette configuration seront supprimée lors de l'upload du fichier .qgs dans Geocity. Veillez donc à conserver votre document .qgs de travail sur votre poste local!**
 
