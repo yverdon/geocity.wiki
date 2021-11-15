@@ -83,8 +83,9 @@ depuis une url" si celle si est publique et atteignable en tous temps.
 
 ## Chargement du modèle d'impression
 
-Dans l'interface d'administration, sous le point "1.4 Configurations type-objet-entité administrative" (http://localhost:9095/admin/permits/worksobjecttype/ il est possible de lier N modèle d'impression à une combinaison entité-type-objet.
+Dans l'interface d'administration, sous le point "1.4 Configurations type-objet-entité administrative" (http://localhost:9095/admin/permits/worksobjecttype/ il est possible de lier N modèle(s) d'impression à une combinaison entité-type-objet.
 
-Au chargement, l'URL de base du webservice geocity est remplacée par l'adresse interne du service d'impression. Ceci implique que vous devez conserver votre projet en local pour des modification futures si vous ne souhaitez pas devoir modifier l'url du service à chaque ouverture!
+Au chargement, l'URL de base du webservice Geocity est remplacée par l'adresse interne du service d'impression.    
+Ceci implique qu'il faut conserver le projet en local (!) pour soumettre de nouvelles modifications si vous ne souhaitez pas devoir modifier l'URL du service à chaque ouverture!
 
 [[images/modeles-impression/insertion-model-impression.PNG]]
