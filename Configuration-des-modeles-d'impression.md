@@ -23,7 +23,7 @@ Lors du premier ajout de cette source de données à votre projet, vous devrez c
 
 ## Authentification avec [OAuth2](https://oauth.net/2/)
 
-L'authentification se fait grâce au protocole [OAuth2](https://oauth.net/2/)entièrement supporté par QGIS.    
+L'authentification se fait grâce au protocole [OAuth2](https://oauth.net/2/) entièrement supporté par QGIS.    
 La configuration générale est documentée ici: https://docs.qgis.org/3.22/en/docs/user_manual/auth_system/auth_overview.html#authentication-methods 
 
 Le informations d'authentification sont stockées dans le profil utilisateur QGIS. 
