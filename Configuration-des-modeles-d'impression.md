@@ -35,15 +35,15 @@ Si les données n'apparaissent pas, veillez définir le CRS de la couche ainsi q
 
 ## Activation des fonctionnalités d'atlas
 
-Dans QGIS, vous devez simplement ajouter une source WFS dans votre projet et vous pourrez alors choisir la couche à utiliser.
+Afin d'utiliser l'atlas QGIS (dans le composeur d'impression), il faut avoir préalablement chargé la source [WFS3 / OGC API - Feature](https://ogcapi.ogc.org/features/) de Geocity dans le projet.
 
 **En raison d'un bug du côté de QGIS, vous devrez utilisez une couche virtuelle comme couche de couverture de l'atlas QGIS afin de la clé primaire des données soit correctement comprise par QGIS.**
 
-Dans QGIS, une fois votre source ajoutée:
+Dans QGIS, une fois la source [WFS3 / OGC API - Feature](https://ogcapi.ogc.org/features/) Geocity ajoutée:
 
-1. aller dans Couches => Créer une couche => Nouvelle couche virtuelle
-2. cocher la case colonne d'identifiant unique et préciser `permit_request_id`
-3. utilisez cette couche comme couche de couverture de l'atlas
+1. Créer une nouvelle Couche Virtuelle (Virtual Layer) dans le Gestionnaire de Source de Données (Data Source Manager)
+2. Cocher la case "☑ Colonne d'identifiant unique" ("☑ Unique identifier column") au bas de la fenêtre qui s'est ouverte et préciser `permit_request_id`,
+3. Utiliser cette couche comme couche de "Couverture" de l'atlas ("Coverage layer").
 
 Le module d'impression ne fonctionne pas en l'état sans cette étape supplémentaire [03.11.2021]
 
