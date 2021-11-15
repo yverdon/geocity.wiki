@@ -19,7 +19,7 @@ Les données de Geocity sont fournies sous la forme d'une API [WFS3 / OGC API - 
 
 **L'URL de la ressource est: https://votre-instance-geocity.ch/wfs3/ Notez que le slash ´/´ à fin est indispensable**
 
-Lors de l'ajout de cette source de données à votre projet, vous devrez configurer la première fois, le processus d'authentification [OAuth2](https://oauth.net/2/)
+Lors du premier ajout de cette source de données à votre projet, vous devrez configurer le processus d'authentification [OAuth2](https://oauth.net/2/).     Cette procédure est décrite [ici](https://github.com/yverdon/geocity/blob/main/docs/OAuth2_Qgis.md).
 
 ## Authentification avec [OAuth2](https://oauth.net/2/)
 
