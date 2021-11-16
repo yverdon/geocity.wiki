@@ -62,7 +62,7 @@ Créer un nouveau projet d'impression à l'aide du menu "Project > New Print Lay
 
 ### Définition de la couche de couverture
 
-Il faut **impérativement **choisir la couche virtuelle précédemment créée comme couche de couverture de l'Atlas.    
+Il faut **impérativement** choisir la couche virtuelle précédemment créée comme couche de couverture de l'Atlas.    
 En effet, sans clé primaire, l'impression ne fonctionnera pas.
 
 [[images/modeles-impression/atlas.PNG]]
