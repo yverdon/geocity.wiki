@@ -86,7 +86,9 @@ depuis une url" si celle si est publique et atteignable en tous temps.
 
 ### Récupération des valeurs de champs json
 
-`map_get(json_to_map( "WorksObjectPropertyValue-6" ),'Adresse')`
+`map_get(json_to_map("permit_request_works_object_property_value_6"), 'Adresse')`
+
+La suffixe numérique étant l'id `permit_request_works_object_type`
 
 ## Chargement du modèle d'impression
 
