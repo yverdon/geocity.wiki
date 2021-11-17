@@ -50,8 +50,12 @@ Le module d'impression ne fonctionne pas en l'état sans cette étape supplémen
 
 ### Activation de l'atlas
 
-Créer un nouveau projet d'impression à l'aide du menu "Project > New Print Layout..." et choisir dans les propriété de l'objet 'carte':
-"☑ Contrôlé par Atlas" avec comme choix: "Échelle fixe":
+Créer un nouveau projet d'impression à l'aide du menu "Project > New Print Layout..."
+
+1. Activer le mode "Atlas"
+1. Ajouter un bloc "Carte", avec comme propriétés
+    1. Echelle : mettre une valeur (p. ex. `2000`)
+    1. ☑ Contrôlé par Atlas, avec "Échelle fixe"
 
 [[images/modeles-impression/activation-atlas.PNG]]
 
