@@ -33,13 +33,11 @@ Veillez donc à conserver votre document .qgs de travail sur votre poste local!*
 
 Si les données n'apparaissent pas, veillez définir le CRS de la couche ainsi que le CRS du projet dans QGIS.
 
-
-
 ## Activation des fonctionnalités d'atlas
 
 Afin d'utiliser l'atlas QGIS (dans le composeur d'impression), il faut avoir préalablement chargé la source [WFS3 / OGC API - Feature](https://ogcapi.ogc.org/features/) de Geocity dans le projet.
 
-**En raison d'un bug du côté de QGIS, vous devrez utilisez une couche virtuelle comme couche de couverture de l'atlas QGIS afin de la clé primaire des données soit correctement comprise par QGIS.**
+**En raison d'un bug du côté de QGIS, vous devez utiliser une couche virtuelle comme couche de couverture de l'atlas QGIS afin de la clé primaire des données soit correctement comprise par QGIS.**
 
 Dans QGIS, une fois la source [WFS3 / OGC API - Feature](https://ogcapi.ogc.org/features/) Geocity ajoutée:
 
@@ -48,10 +46,6 @@ Dans QGIS, une fois la source [WFS3 / OGC API - Feature](https://ogcapi.ogc.org/
 3. Utiliser cette couche comme couche de "Couverture" de l'atlas ("_Coverage layer_").
 
 Le module d'impression ne fonctionne pas en l'état sans cette étape supplémentaire [03.11.2021]
-
-
-
-
 
 ### Activation de l'atlas
 
@@ -74,7 +68,6 @@ Au niveau des propriétés générales du projet QGIS "Project > Properties", da
 
 [[images/modeles-impression/allow-more-than-one-feature-in-atlas.PNG]]
 
-
 ## Mise en forme du modèle d'impression
 
 Se référer à l'aide QGIS [Composeur d'impression QGIS](https://docs.qgis.org/3.16/fr/docs/user_manual/print_composer/overview_composer.html)
@@ -89,7 +82,6 @@ depuis une url" si celle si est publique et atteignable en tous temps.
 ### Récupération des valeurs de champs json
 
 `map_get(json_to_map( "WorksObjectPropertyValue-6" ),'Adresse')`
-
 
 ## Chargement du modèle d'impression
 
