@@ -6,7 +6,7 @@ La version actuellement supportée est QGIS 3.22.
 
 ## Sources de données
 
-Geocity fourni une API [WFS3 / OGC API - Feature](https://ogcapi.ogc.org/features/) partielle.    
+Geocity fournit une API [WFS3 / OGC API - Feature](https://ogcapi.ogc.org/features/) partielle.    
 Toutes les spécifications WFS ne sont pas implémentées et cette API n'est accessible qu'en lecture seule.
 
 ### Introduction
