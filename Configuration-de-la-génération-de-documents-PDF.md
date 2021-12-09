@@ -64,11 +64,14 @@ Colonne d'identifiant unique: `permit_request_id`
 
 ⚠️  **Pour toutes ces couches définir le CRS à `EPSG:2056` et s'assurer que le CRS du projet est également à `EPSG:2056`**
 
-## Modèle d'impression
+# Configuration du modèle d'impression
+
+La génération des documents pdf dans Geocity repose sur les [atlas QGIS](https://docs.qgis.org/3.22/en/docs/user_manual/print_composer/overview_composer.html)
 
 ⚠️ Quelque soit le modèle d'impression, la couche de couverture de l'atlas doit impérativement être la couche **permits_v** définie ci-dessus
 
-# Mise en forme d'un modèle d'impression
+### ## Couche de couverture
+
 
 
 
