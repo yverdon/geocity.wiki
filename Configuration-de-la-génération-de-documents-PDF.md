@@ -7,7 +7,7 @@ Des connaissances de ce logiciel sont requises pour configurer un modèle d'impr
 - Le standard [OGC API Features](https://docs.qgis.org/3.22/en/docs/server_manual/services.html#wfs3-ogc-api-features) (aka WFS3)
 - Les couches [virtuelles QGIS](https://docs.qgis.org/3.22/en/docs/user_manual/managing_data_source/create_layers.html?#creating-virtual-layers)
 
-ℹ️ Si vous n'êtes pas à l'aise avec ces outils, contactez un des [partenaires du projet Geocity](https://geocity.ch/about/#partners) qui pourra vous apporter un appui professionnel. 
+:loudspeaker Si vous n'êtes pas à l'aise avec ces outils, contactez un des [partenaires du projet Geocity](https://geocity.ch/about/#partners) qui pourra vous apporter un appui professionnel. 
 
 ## Ajouter les sources OAPIF Geocity dans un projet QGIS
 
@@ -67,7 +67,7 @@ Au niveau des propriétés générales du projet QGIS "Project > Properties", da
 
 ⚠️ Il n'est pas recommandé d'appliquer un filtre sur les entités de l'atlas, ceci rendrait votre projet fragile face à une éventuel renommage du type de demande. Le générateur d'impression est conçu de manière à assurer de bonnes performances lors de la génération de documents.
 
-💡 Pour le rendu cartographique, il est recommandé d'utiliser l'option "*Échelle prédéfinie (meilleur ajustement)*" afin que le centrage des entités cartographiques se fasse au mieux. Veillez à définir les échelles par défaut au niveau du projet QGIS.
+:loudspeaker Pour le rendu cartographique, il est recommandé d'utiliser l'option "*Échelle prédéfinie (meilleur ajustement)*" afin que le centrage des entités cartographiques se fasse au mieux. Veillez à définir les échelles par défaut au niveau du projet QGIS.
 
 ### Intégration d'images dans le modèle d'impression
 
@@ -91,17 +91,17 @@ L'API de Geocity, de part la nature souple et générique de la solution, contie
 
 Vous pouvez utiliser les fonctions classiques de QGIS afin de configurer un modèle d'impression mais cette solution prend du temps et vous exposez vos modèles à des problèmes en cas d'évolution de la structure de l'API.
 
-🚀 Afin de simplifier la mise en page, des expressions QGIS additionnelles ont été écrites pour Geocity. Pour les rendre disponibles, il faut ajouter [ce fichier](https://github.com/yverdon/geocity/blob/main/qgisserver/plugins/geocity_expressions/geocity_expressions.py) dans votre profil utilisateur QGIS.
+🚀 Afin de simplifier la mise en page, des expressions QGIS additionnelles ont été écrites pour Geocity. Pour les rendre disponibles, il faut ajouter [ce fichier](https://github.com/yverdon/geocity/blob/main/qgisserver/plugins/geocity_expressions/geocity_expressions.py) dans votre profil utilisateur QGIS. Utiliser ces fonctions vous évitera un laborieux travail d'adaptation en cas de modification de l'API
 
 Vous verrez alors apparaît un groupe de fonctions "*Geocity*" dans votre instance de QGIS.
 
 ⚠️ Ne modifiez pas ces fonctions localement car ces changements ne sont pas reflétés dans le serveur d'impression. En cas de modifications intéressantes pour le projet, merci de réaliser une PR.
 
-💡 Ces fonctions retournent du code html. Afin que celui-ci soit rendu correctement, il faut activer la case "Rendu en HTML" de l'object concerné dans le gestionnaire d'impression
+:loudspeaker Ces fonctions retournent du code html. Afin que celui-ci soit rendu correctement, il faut activer la case "Rendu en HTML" de l'object concerné dans le gestionnaire d'impression
 
-💡 Les objets de type label ne supportent actuellement pas la gestion des saut de page lors de la génération d'Atlas. Une solution imparfaite est d'utiliser des tableaux, mais ce n'est pas parfait. Une amélioration de QGIS server sera proposées ultérieurement pour régler ce point.
+:loudspeaker Les objets de type label ne supportent actuellement pas la gestion des saut de page lors de la génération d'Atlas. Une solution imparfaite est d'utiliser des tableaux, mais ce n'est pas parfait. Une amélioration de QGIS server sera proposées ultérieurement pour régler ce point.
 
-:
+:loudspeaker La police par défaut est actuellement le Time new Roman, de nouvelles polices seront ajoutées par la suite
 
 #### Auteur de la demande
 
