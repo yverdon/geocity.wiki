@@ -97,6 +97,12 @@ Vous verrez alors apparaît un groupe de fonctions "*Geocity*" dans votre instan
 
 ⚠️ Ne modifiez pas ces fonctions localement car ces changements ne sont pas reflétés dans le serveur d'impression. En cas de modifications intéressantes pour le projet, merci de réaliser une PR.
 
+💡 Ces fonctions retournent du code html. Afin que celui-ci soit rendu correctement, il faut activer la case "Rendu en HTML" de l'object concerné dans le gestionnaire d'impression
+
+💡 Les objets de type label ne supportent actuellement pas la gestion des saut de page lors de la génération d'Atlas. Une solution imparfaite est d'utiliser des tableaux, mais ce n'est pas parfait. Une amélioration de QGIS server sera proposées ultérieurement pour régler ce point.
+
+:
+
 #### Auteur de la demande
 
 Fonction `get_permit_author()`
@@ -104,6 +110,8 @@ Fonction `get_permit_author()`
 #### Contacts
 
 Fonction `get_permit_author(n)`
+
+Si aucun paramètre n'est passé à la fonction `get_permit_author()` celle-ci retourne l'entier des contacts
 
 #### Planning
 
@@ -120,3 +128,5 @@ Fonction `get_permit_amend_properties()`
 #### Informations saisies par les services validateur
 
 Fonction `get_permit_validations()`
+
+Si aucun paramètre n'est passé à la fonction `get_permit_validations()` celle-ci retourne l'entier des contacts
