@@ -13,9 +13,13 @@
 ## Permit Request List
 
 ### Permit request endpoint Usage:
-1.- /rest/permits/?permit_request_id=1
-2.- /rest/permits/?works_object_type=1
-3.- /rest/permits/?status=0
+
+1. /rest/permits/?permit_request_id=1
+
+2. /rest/permits/?works_object_type=1
+
+3. /rest/permits/?status=0
+
 
 ### Notes:
 1. For works objects types that do not have geometry, the returned geometry is a 2x2 square around the centroid of the administrative entity geometry. This endpoint does not filter out items without geometry.
