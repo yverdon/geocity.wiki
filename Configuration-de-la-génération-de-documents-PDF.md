@@ -17,11 +17,13 @@ L'accès aux données de l'API Geocity demande une authentification. Celle-ci re
 
 ⚠️ En cas d'échec de l'authentification, QGIS doit être fermé et ouvert à nouveau, de force au besoin.
 
+🚀 **Une fois votre connexion oAuth configurée correctement, aller dans les préférences de QGIS (Options/Authentification 🔒 ) et changez son ID en `geocity`**. Ainsi le projet par défaut sera directement utilisable sur votre poste.
+
 ### 2. Ajouter les couches permits, permits_point, permits_line, permits_poly
 
 🚀 **Raccourci possible!**
 
-Une fois que votre configuration fonctionne et que vous parvenez à ajouter les sources OAPIF de Geocity, vous pouvez télécharger ce [projet QGIS](https://github.com/yverdon/geocity/blob/main/qgisserver/report_template.qgs) d'exemple, l'ouvrir avec QGIS et remplacer les sources invalides par configuration OAPIF. Ainsi les étapes ci-dessous ne seront pas nécessaires.
+Une fois que votre configuration fonctionne et que vous parvenez à ajouter les sources OAPIF de Geocity, vous pouvez télécharger ce [projet QGIS](https://github.com/yverdon/geocity/blob/main/qgisserver/report_template_local_geocity_ch.qgs) d'exemple, l'ouvrir avec QGIS et remplacer les sources invalides par configuration OAPIF. Ainsi les étapes ci-dessous ne seront pas nécessaires.
 
 À l'ouverture du projet, la majorité des couches seront indiquées comme inutilisables par QGIS, **choisissez de conserver les couches inutilisables**. 
 
