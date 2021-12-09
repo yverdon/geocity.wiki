@@ -24,7 +24,7 @@ Attention: en cas d'échec de l'authentification, QGIS doit être fermé et ouve
 Une fois que votre configuration fonctionne et que vous parvenez à ajouter les sources OAPIF de Geocity, vous pouvez télécharger ce[projet QGIS](https://github.com/yverdon/geocity/blob/main/qgisserver/report_template.qgs) d'exemple, l'ouvrir avec QGIS et remplacer les sources invalides par configuration OAPIF. Ainsi les étapes ci-dessous ne seront pas nécessaires
 
 
-**Les noms des couches geocity sont fixés et ne doivent pas être modifiés dans le projet QGIS**
+🚨 **Les noms des couches geocity sont fixés et ne doivent pas être modifiés dans le projet QGIS**
 
 ## 1.3 Créer des couches virtuelles afin de définir la clef primaire indispensable pour l'impression.
 
@@ -56,7 +56,7 @@ Requête: `select permit_request_id, geometry from permits_poly union all select
 Colonne d'identifiant unique: `permit_request_id`
 
 
-**Pour toutes ces couches définir le CRS à `EPSG:2056` et s'assurer que le CRS du projet est également à `EPSG:2056`**
+🚨 **Pour toutes ces couches définir le CRS à `EPSG:2056` et s'assurer que le CRS du projet est également à `EPSG:2056`**
 
 ## Modèle d'impression
 
