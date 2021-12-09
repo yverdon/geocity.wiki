@@ -37,6 +37,10 @@ The attributes are the same, but features are filtered out by geometry type
 3. Polygons: `/rest/permits_polygon/`
 
 
+# Permit Request Geo Time List
+
+Cet endpoint retourne les données spatio-temporelles de tous les type de multi-géométries et certaines demandes peuvent être rendues public par le backoffice
+
 
 
 
