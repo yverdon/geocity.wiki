@@ -1,4 +1,4 @@
-# Création d'un projet QGIS avec les données gecity
+# Création d'un projet QGIS avec les données geocity
 
 ## 1. Ajouter les source OAPIF (aka WFS3) dans un nouveau projet
 
@@ -35,9 +35,9 @@ Colonne d'identifiant unique: `permit_request_id`
 
 **permits_poly_v**
 
-Requête: `select permit_request_id, geometry from permits_point union all select null, null;`
+Requête: `select permit_request_id, geometry from permits_poly union all select null, null;`
 
 Colonne d'identifiant unique: `permit_request_id`
 
 
-
+Pour toutes ces couches
