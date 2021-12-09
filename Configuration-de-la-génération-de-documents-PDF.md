@@ -57,6 +57,10 @@ Sauver le projet, fermez-le et ouvrez-le à nouveau afin que les couches virtuel
 
 La génération des documents PDF dans Geocity repose sur les [atlas QGIS](https://docs.qgis.org/3.22/en/docs/user_manual/print_composer/overview_composer.html).
 
+### Configuration du projet QGIS
+
+Au niveau des propriétés générales du projet QGIS "Project > Properties", dans l'onglet "QGIS Server", il faut mettre une valeur plus grande que `1`  pour la variable "Maximum features for Atlas print requests":
+
 ### Couche de couverture
 
 ⚠️ Quelque soit le modèle d'impression, la couche de couverture de l'atlas doit impérativement être la couche `permits_v`.
@@ -65,6 +69,21 @@ La génération des documents PDF dans Geocity repose sur les [atlas QGIS](https
 
 💡 Pour le rendu cartographique, il est recommandé d'utiliser l'option "*Échelle prédéfinie (meilleur ajustement)*" afin que le centrage des entités cartographiques se fasse au mieux. Veillez à définir les échelles par défaut au niveau du projet QGIS.
 
+### Intégration d'images dans le modèle d'impression
+
+Utiliser des fichier SVG de préférence et choisir l'option "encapsuler le fichier" ou "
+depuis une url" si celle si est publique et atteignable en tous temps sans aucune restriction.
+
+[[images/modeles-impression/encasulate_svg.png]]
+
+## Chargement du modèle d'impression dans Geocity
+
+Dans l'interface d'administration, sous le point "1.4 Configurations type-objet-entité administrative" (http://localhost:9095/admin/permits/worksobjecttype/ il est possible de lier N modèle(s) d'impression à une combinaison entité-type-objet.
+
+Au chargement, l'URL de base du webservice Geocity est remplacée par l'adresse interne du service d'impression.    
+Ceci implique qu'il faut conserver le projet en local (!) pour soumettre de nouvelles modifications si vous ne souhaitez pas devoir modifier l'URL du service à chaque ouverture!
+
+⚠️ Le nom du template d'impression doit impérativement être configuré correctement
 
 ### Fonctions de rendu des attributs de l'API Geocity
 
