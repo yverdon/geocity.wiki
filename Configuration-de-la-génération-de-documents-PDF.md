@@ -68,9 +68,13 @@ Colonne d'identifiant unique: `permit_request_id`
 
 La génération des documents pdf dans Geocity repose sur les [atlas QGIS](https://docs.qgis.org/3.22/en/docs/user_manual/print_composer/overview_composer.html)
 
-⚠️ Quelque soit le modèle d'impression, la couche de couverture de l'atlas doit impérativement être la couche **permits_v** définie ci-dessus
+## Couche de couverture
 
-### ## Couche de couverture
+⚠️ Quelque soit le modèle d'impression, la couche de couverture de l'atlas doit impérativement être la couche **permits_v**
+
+## Fonctions de rendu des attributs de l'API Geocity
+
+
 
 
 
