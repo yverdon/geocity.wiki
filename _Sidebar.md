@@ -1,7 +1,7 @@
   * [Home](./Home)
-  * [Génération de documents](./configuration-de-la-génération-de-documents-pdf)
   * [Guide d'utilisateur](./Guide-d'utilisateur)
-  * [Intégrateur admin](./Integrateur-admin)
+  * [Guide de l'intégrateur](./Integrateur-admin)
+  * [Génération de documents](./configuration-de-la-génération-de-documents-pdf)
   * [Flux administratif complet](./permits)
   * [API](./Structure-de-l'API-Geojson)
 
