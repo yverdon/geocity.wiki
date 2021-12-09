@@ -50,3 +50,8 @@ Colonne d'identifiant unique: `permit_request_id`
 
 
 **Pour toutes ces couches définir le CRS à `EPSG:2056` et s'assurer que le CRS du projet est également à `EPSG:2056`**
+
+## Modèle d'impression
+
+Dans un nouveau modèle d'impression
+
