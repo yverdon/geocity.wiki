@@ -7,8 +7,6 @@ Des connaissances de ce logiciel sont requises pour configurer un modèle d'impr
 - Le standard OGC OAPIF (aka WFS3)
 - Les couches [virtuelles QGIS](https://docs.qgis.org/3.22/en/docs/user_manual/managing_data_source/create_layers.html?highlight=virtual#creating-virtual-layers)
 
-
-
 Si vous n'êtes pas à l'aise avec ces outils, contactez un des [partenaires du projet Geocity](https://geocity.ch/about/#partners) qui pourra vous apporter un appui professionnel. 
 
 ## 1. Ajouter les source OAPIF (aka WFS3) dans un nouveau projet
@@ -19,12 +17,12 @@ Attention: en cas d'échec de l'authentification, QGIS doit être fermé et ouve
 
 ## 1.2 Ajouter les couches permits, permits_point, permits_line, permits_poly
 
-**Raccourci possible!**
+🚀 **Raccourci possible!**
 
 Une fois que votre configuration fonctionne et que vous parvenez à ajouter les sources OAPIF de Geocity, vous pouvez télécharger ce[projet QGIS](https://github.com/yverdon/geocity/blob/main/qgisserver/report_template.qgs) d'exemple, l'ouvrir avec QGIS et remplacer les sources invalides par configuration OAPIF. Ainsi les étapes ci-dessous ne seront pas nécessaires
 
 
-🚨 **Les noms des couches geocity sont fixés et ne doivent pas être modifiés dans le projet QGIS**
+⚠️  **Les noms des couches geocity sont fixés et ne doivent pas être modifiés dans le projet QGIS**
 
 ## 1.3 Créer des couches virtuelles afin de définir la clef primaire indispensable pour l'impression.
 
@@ -56,7 +54,7 @@ Requête: `select permit_request_id, geometry from permits_poly union all select
 Colonne d'identifiant unique: `permit_request_id`
 
 
-🚨 **Pour toutes ces couches définir le CRS à `EPSG:2056` et s'assurer que le CRS du projet est également à `EPSG:2056`**
+⚠️  **Pour toutes ces couches définir le CRS à `EPSG:2056` et s'assurer que le CRS du projet est également à `EPSG:2056`**
 
 ## Modèle d'impression
 
