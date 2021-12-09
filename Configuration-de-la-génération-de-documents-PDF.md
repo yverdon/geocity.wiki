@@ -58,5 +58,5 @@ Colonne d'identifiant unique: `permit_request_id`
 
 ## Modèle d'impression
 
-Dans un nouveau modèle d'impression
+⚠️ Quelque soit le modèle d'impression, la couche de couverture de l'atlas doit impérativement être la couche **permits_v** définie ci-dessus
 
