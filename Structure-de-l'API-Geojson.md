@@ -18,11 +18,8 @@
 3.- /rest/permits/?status=0
 
 ### Notes:
-1.- For works objects types that do not have geometry, the returned
-geometry is a 2x2 square around the centroid of the administrative entity geometry
-2.- This endpoint does not filter out items without geometry.
-For works objects types that have only point geometry, the returned geometry
-is a polygon of 2 x 2 meters
+1. For works objects types that do not have geometry, the returned geometry is a 2x2 square around the centroid of the administrative entity geometry. This endpoint does not filter out items without geometry.
+2. For works objects types that have only point geometry, the returned geometry is a polygon of 2 x 2 meters
 
 ### This endpoint is mainly designed for atlas print generation with QGIS Server
 For standard geometric endpoints, please use the following endpoints
