@@ -14,8 +14,29 @@ Attention: en cas d'échec de l'authentification, QGIS doit être fermé et ouve
 
 **Les noms de ces couches sont fixés et ne doivent pas être modifiés et les expressions ci-dessous sont à respecter scrupuleusement**
 
-* permits_v
-Requête: `select * from permits`
+**permits_v**
+
+Requête: `select * from permits;`
+
+Colonne d'identifiant unique: `permit_request_id`
+
+
+**permits_point_v**
+
+Requête: `select permit_request_id, geometry from permits_point union all select null, null;`
+
+Colonne d'identifiant unique: `permit_request_id`
+
+**permits_line_v**
+
+Requête: `select permit_request_id, geometry from permits_line union all select null, null;`
+
+Colonne d'identifiant unique: `permit_request_id`
+
+**permits_poly_v**
+
+Requête: `select permit_request_id, geometry from permits_point union all select null, null;`
+
 Colonne d'identifiant unique: `permit_request_id`
 
 
