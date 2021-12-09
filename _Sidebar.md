@@ -3,6 +3,7 @@
   * [Flux administratif complet](./permits)
   * [Guide du validateur](./validateur)
   * [Guide de l'intégrateur](./Integrateur-admin)
+  * [Configuration oAuth](./API-Geocity)
   * [API](./API-Geocity)
   * [Génération de documents](./configuration-de-la-génération-de-documents-pdf)
 
