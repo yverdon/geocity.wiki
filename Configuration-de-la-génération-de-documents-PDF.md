@@ -91,7 +91,9 @@ L'API de Geocity, de part la nature souple et générique de la solution, contie
 
 Vous pouvez utiliser les fonctions classiques de QGIS afin de configurer un modèle d'impression mais cette solution prend du temps et vous exposez vos modèles à des problèmes en cas d'évolution de la structure de l'API.
 
-🚀 Afin de simplifier la mise en page, des expressions QGIS additionnelles ont été écrites pour Geocity. Pour les rendre disponibles, il faut ajouter [ce fichier](https://github.com/yverdon/geocity/blob/main/qgisserver/plugins/geocity_expressions/geocity_expressions.py) dans votre profil utilisateur QGIS. Utiliser ces fonctions vous évitera un laborieux travail d'adaptation en cas de modification de l'API
+🚀 Afin de simplifier la mise en page, des expressions QGIS additionnelles ont été écrites pour Geocity. Pour les rendre disponibles, il faut ajouter [ce fichier](https://github.com/yverdon/geocity/blob/main/qgisserver/plugins/geocity_expressions/geocity_expressions.py) dans votre profil utilisateur 
+
+:loudspeaker QGIS. Utiliser ces fonctions vous évitera un laborieux travail d'adaptation en cas de modification de l'API
 
 Vous verrez alors apparaît un groupe de fonctions "*Geocity*" dans votre instance de QGIS.
 
