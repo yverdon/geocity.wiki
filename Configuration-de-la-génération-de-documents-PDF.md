@@ -17,6 +17,11 @@ Attention: en cas d'échec de l'authentification, QGIS doit être fermé et ouve
 
 ## 1.2 Ajouter les couches permits, permits_point, permits_line, permits_poly
 
+**Raccourci possible!**
+
+Une fois que votre configuration fonctionne et que vous parvenez à ajouter les sources OAPIF de Geocity, vous pouvez télécharger ce[projet QGIS](https://github.com/yverdon/geocity/blob/main/qgisserver/report_template.qgs) d'exemple, l'ouvrir avec QGIS et remplacer les sources invalides par configuration OAPIF. Ainsi les étapes ci-dessous ne seront pas nécessaires
+
+
 *Les noms des couches geocity sont fixés et ne doivent pas être modifiés dans le projet QGIS**
 
 ## 1.3 Créer des couches virtuelles afin de définir la clef primaire indispensable pour l'impression.
