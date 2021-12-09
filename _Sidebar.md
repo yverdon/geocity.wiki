@@ -1,5 +1,6 @@
   * [Home](./Home)
   * [Guide d'utilisateur](./Guide-d'utilisateur)
+  * [Guide du validateur](./validateur)
   * [Guide de l'intégrateur](./Integrateur-admin)
   * [Génération de documents](./configuration-de-la-génération-de-documents-pdf)
   * [Flux administratif complet](./permits)
