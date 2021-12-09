@@ -75,6 +75,8 @@ La génération des documents pdf dans Geocity repose sur les [atlas QGIS](https
 ⚠️ Il n'est pas recommandé d'appliquer un filtre sur les entités de l'atlas, ceci rendrait votre projet fragile face à une éventuel renommage du type de demande. Le générateur d'impression est conçu de manière à assurer de bonnes performances lors de la génération de documents.
 ## Fonctions de rendu des attributs de l'API Geocity
 
+💡 Pour le rendu cartographique, il est recommandé d'utiliser l'option "Échelle prédéfinie (meilleur ajustement)" afin que le centrage des entités cartographiques se fasse au mieux. Veillez à définir les échelles par défaut au niveau du projet QGIS.
+
 L'API de Geocity, de part la nature souple et générique de la solution, contient des champs dont le contenu se trouve sous la forme de données json à plusieurs niveaux. 
 
 Vous pouvez utiliser les fonctions classiques de QGIS afin de configurer un modèle d'impression mais cette solution prend du temps et vous exposez vos modèles à des problèmes en cas d'évolution de la structure de l'API
