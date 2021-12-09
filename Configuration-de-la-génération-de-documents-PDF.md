@@ -1,5 +1,14 @@
 # Création d'un projet QGIS avec les données geocity
 
+Les outils d'impression de Geocity reposent sur le logiciel Open Source QGIS Server. 
+
+Des connaissances de ce logiciel sont requises pour configurer un modèle d'impression. En particulier:
+- Le Standard d'authentification [oAuth](https://docs.qgis.org/3.33/en/docs/user_manual/auth_system/auth_overview.html#authentication-configurations)
+- Le standard OGC OAPIF (aka WFS3)
+- Les couches [virtuelles QGIS](https://docs.qgis.org/3.22/en/docs/user_manual/managing_data_source/create_layers.html?highlight=virtual#creating-virtual-layers)
+
+Si vous n'êtes pas à l'aise avec ces outils, contactez un des [partenaires du projet Geocity](https://geocity.ch/about/#partners) qui pourra vous apporter un appui professionnel. 
+
 ## 1. Ajouter les source OAPIF (aka WFS3) dans un nouveau projet
 
 ### 1.1 Configurer oAuth afin de pouvoir accéder aux données
