@@ -5,7 +5,7 @@
 
 # Authentification
 
-**L’authentification par les logiciels clients se fait uniquement selon le protocol [oAuth2](https://oauth.net/2/)**
+**L’authentification par les logiciels clients se fait uniquement selon le protocol [oAuth2](https://github.com/yverdon/geocity/wiki/OAuth-configuration)**
 
 
 # Permit Request List
