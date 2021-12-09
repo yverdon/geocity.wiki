@@ -1,4 +1,4 @@
-# Protocoles:
+# Protocoles
 
 1. REST (geojson)
 1. OGC OAPIF (WFS3)
