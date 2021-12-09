@@ -13,7 +13,7 @@ Des connaissances de ce logiciel sont requises pour configurer un modèle d'impr
 
 ### 1.1 Configurer oAuth afin de pouvoir accéder aux données
 
-Attention: en cas d'échec de l'authentification, QGIS doit être fermé et ouvert à nouveau
+⚠️ En cas d'échec de l'authentification, QGIS doit être fermé et ouvert à nouveau, de force au besoin
 
 ## 1.2 Ajouter les couches permits, permits_point, permits_line, permits_poly
 
