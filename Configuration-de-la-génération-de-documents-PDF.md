@@ -9,7 +9,9 @@ Des connaissances de ce logiciel sont requises pour configurer un modèle d'impr
 
 ℹ️ Si vous n'êtes pas à l'aise avec ces outils, contactez un des [partenaires du projet Geocity](https://geocity.ch/about/#partners) qui pourra vous apporter un appui professionnel. 
 
-## 1. Ajouter les source OAPIF (aka WFS3) dans un nouveau projet
+## 1. Ajouter les source OAPIF (aka WFS3) Geocity dans un projet QGIS
+
+L'accès aux données de l'API Geocity demande une authentification. Celle-ci repose sur le standard oAuth supporté par QGIS. L'API de Geocity respecte la Norme OGC OAPIF afin d'assurer l'interopérabilité de la solution.
 
 ### 1.1 Configurer oAuth afin de pouvoir accéder aux données
 
@@ -65,4 +67,8 @@ Colonne d'identifiant unique: `permit_request_id`
 ## Modèle d'impression
 
 ⚠️ Quelque soit le modèle d'impression, la couche de couverture de l'atlas doit impérativement être la couche **permits_v** définie ci-dessus
+
+# Mise en forme d'un modèle d'impression
+
+
 
