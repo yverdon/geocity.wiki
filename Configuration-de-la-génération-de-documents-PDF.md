@@ -72,6 +72,7 @@ La génération des documents pdf dans Geocity repose sur les [atlas QGIS](https
 
 ⚠️ Quelque soit le modèle d'impression, la couche de couverture de l'atlas doit impérativement être la couche **permits_v**
 
+⚠️ Il n'est pas recommandé d'appliquer un filtre sur les entités de l'atlas, ceci rendrait votre projet fragile face à une éventuel renommage du type de demande. Le générateur d'impression est conçu de manière à assurer de bonnes performances lors de la génération de documents.
 ## Fonctions de rendu des attributs de l'API Geocity
 
 L'API de Geocity, de part la nature souple et générique de la solution, contient des champs dont le contenu se trouve sous la forme de données json à plusieurs niveaux. 
