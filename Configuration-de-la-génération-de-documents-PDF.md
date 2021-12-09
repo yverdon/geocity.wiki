@@ -61,13 +61,10 @@ La génération des documents PDF dans Geocity repose sur les [atlas QGIS](https
 
 ⚠️ Quelque soit le modèle d'impression, la couche de couverture de l'atlas doit impérativement être la couche `permits_v`.
 
-[[images/modeles-impression/atlas.PNG]]
-
 ⚠️ Il n'est pas recommandé d'appliquer un filtre sur les entités de l'atlas, ceci rendrait votre projet fragile face à une éventuel renommage du type de demande. Le générateur d'impression est conçu de manière à assurer de bonnes performances lors de la génération de documents.
 
 💡 Pour le rendu cartographique, il est recommandé d'utiliser l'option "*Échelle prédéfinie (meilleur ajustement)*" afin que le centrage des entités cartographiques se fasse au mieux. Veillez à définir les échelles par défaut au niveau du projet QGIS.
 
-[[images/modeles-impression/activation-atlas.PNG]]
 
 ### Fonctions de rendu des attributs de l'API Geocity
 
