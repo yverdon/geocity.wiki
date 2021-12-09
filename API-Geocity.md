@@ -1,18 +1,16 @@
-# API Geocity
-
-## Authentification
-
-**L’authentification par les logiciels clients se fait uniquement selon le protocol [oAuth2](https://oauth.net/2/)**
-
-## L'API est exploitable sous deux formes:
+# L'API est exploitable sous deux formes:
 
 1. REST (geojson)
 1. OGC OAPIF (WFS3)
 
+# Authentification
 
-## Permit Request List
+**L’authentification par les logiciels clients se fait uniquement selon le protocol [oAuth2](https://oauth.net/2/)**
 
-### Permit request endpoint Usage:
+
+# Permit Request List
+
+## Permit request endpoint Usage:
 
 1. `/rest/permits/?permit_request_id=1`
 
