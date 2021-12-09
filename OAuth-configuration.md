@@ -42,20 +42,20 @@ Camptocamp have their own documentation for OAuth2 with QGIS, [here](https://cam
 
 If you aren't logged, the link will ask you to login, if you're already logged, be sure to be logged with the account who has the permission to see the `/rest/permits`.
 
-- Go to : <http://localhost:9095/oauth/applications/register/>
+- Go to : <https://geocity.ch/oauth/applications/register/>
   - Name : `${YOUR_APP_NAME}`
   - Cliend id -> **Keep it**, you will need it later
   - Client secret -> **Keep it**, you will need it later
   - Client type : Confidential
   - Authorization grant type : Authorization code
-  - Redirect uris : <http://localhost:9095/noexist/callback>
+  - Redirect uris : <https://geocity.ch/noexist/callback>
   - Algorithm : HMAC with SHA-2 256
 
 ---
 
 ## Connect to the new extern app
 
-- Go to : <http://localhost:9095/oauth/authorize/?response_type=code&client_id=${CLIENT_ID}>
+- Go to : <https://geocity.ch/oauth/authorize/?response_type=code&client_id=${CLIENT_ID}>
   - Click on "Authorize"
   - An HTTP 404 is expected here, cause redirect URL doesn't exist
   - **Keep the code** in 404 url, `code=......`
@@ -78,11 +78,11 @@ If you want to use the following curl in a API Client, simply use `Form URL Enco
     curl -X POST ^
     -H "Cache-Control: no-cache" ^
     -H "Content-Type: application/x-www-form-urlencoded" ^
-    "http://localhost:9095/oauth/token/" ^
+    "https://geocity.ch/oauth/token/" ^
     -d "client_id=${ID}" ^
     -d "client_secret=${SECRET}" ^
     -d "code=${CODE}" ^
-    -d "redirect_uri=http://localhost:9095/noexist/callback" ^
+    -d "redirect_uri=https://geocity.ch/noexist/callback" ^
     -d "grant_type=authorization_code"
 ```
 
@@ -116,13 +116,13 @@ If you want to use the following curl in a API Client, simply use `Form URL Enco
 ```bash
     curl ^
     -H "Authorization: Bearer ${ACCESS_TOKEN}" ^
-    -X GET http://localhost:9095/rest/permits/
+    -X GET https://geocity.ch/rest/permits/
 ```
 
 Or (not the best practice, but usefull to get a ressource in QGIS with a `vector layer`)
 
 ```bash
-    curl -X GET http://localhost:9095/rest/permits/?access_token=${ACCESS_TOKEN}
+    curl -X GET https://geocity.ch/rest/permits/?access_token=${ACCESS_TOKEN}
 ```
 
 ---
@@ -133,7 +133,7 @@ Or (not the best practice, but usefull to get a ressource in QGIS with a `vector
     curl -X POST ^
     -H "Cache-Control: no-cache" ^
     -H "Content-Type: application/x-www-form-urlencoded" ^
-    "http://localhost:9095/oauth/token/" ^
+    "https://geocity.ch/oauth/token/" ^
     -d "client_id=${ID}" ^
     -d "client_secret=${SECRET}" ^
     -d "refresh_token=${REFRESH_TOKEN}" ^
