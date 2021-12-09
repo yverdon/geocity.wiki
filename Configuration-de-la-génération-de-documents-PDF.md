@@ -69,7 +69,7 @@ Au niveau des propriétés générales du projet QGIS "Project > Properties", da
 
 ⚠️ Il n'est pas recommandé d'appliquer un filtre sur les entités de l'atlas, ceci rendrait votre projet fragile face à une éventuel renommage du type de demande. Le générateur d'impression est conçu de manière à assurer de bonnes performances lors de la génération de documents.
 
-:loudspeaker Pour le rendu cartographique, il est recommandé d'utiliser l'option "*Échelle prédéfinie (meilleur ajustement)*" afin que le centrage des entités cartographiques se fasse au mieux. Veillez à définir les échelles par défaut au niveau du projet QGIS.
+📢  Pour le rendu cartographique, il est recommandé d'utiliser l'option "*Échelle prédéfinie (meilleur ajustement)*" afin que le centrage des entités cartographiques se fasse au mieux. Veillez à définir les échelles par défaut au niveau du projet QGIS.
 
 ### Intégration d'images dans le modèle d'impression
 
