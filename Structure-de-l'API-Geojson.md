@@ -27,7 +27,10 @@
 
 ### This endpoint is mainly designed for atlas print generation with QGIS Server
 
-For standard geometric endpoints, please use the following endpoints
+
+## Single geometry endpoints (MultiPoint/MultiLine/MultiPolygon)
+
+The attributes are the same, but features are filtered out by geometry type
 
 1. Points: `/rest/permits_point/`
 
