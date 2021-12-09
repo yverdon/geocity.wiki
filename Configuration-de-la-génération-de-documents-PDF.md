@@ -65,6 +65,8 @@ La génération des documents PDF dans Geocity repose sur les [atlas QGIS](https
 
 💡 Pour le rendu cartographique, il est recommandé d'utiliser l'option "*Échelle prédéfinie (meilleur ajustement)*" afin que le centrage des entités cartographiques se fasse au mieux. Veillez à définir les échelles par défaut au niveau du projet QGIS.
 
+[[images/modeles-impression/activation-atlas.PNG]]
+
 ### Fonctions de rendu des attributs de l'API Geocity
 
 L'API de Geocity, de part la nature souple et générique de la solution, contient des champs dont le contenu se trouve sous la forme de données JSON à plusieurs niveaux. 
