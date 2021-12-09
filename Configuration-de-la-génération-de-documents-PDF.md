@@ -9,15 +9,15 @@ Des connaissances de ce logiciel sont requises pour configurer un modèle d'impr
 
 ℹ️ Si vous n'êtes pas à l'aise avec ces outils, contactez un des [partenaires du projet Geocity](https://geocity.ch/about/#partners) qui pourra vous apporter un appui professionnel. 
 
-## 1. Ajouter les source OAPIF (aka WFS3) Geocity dans un projet QGIS
+## Ajouter les sources OAPIF Geocity dans un projet QGIS
 
 L'accès aux données de l'API Geocity demande une authentification. Celle-ci repose sur le standard oAuth supporté par QGIS. L'API de Geocity respecte la norme OGC OAPIF afin d'assurer l'interopérabilité de la solution.
 
-### 1.1 Configurer oAuth afin de pouvoir accéder aux données
+### 1. Configurer oAuth afin de pouvoir accéder aux données
 
 ⚠️ En cas d'échec de l'authentification, QGIS doit être fermé et ouvert à nouveau, de force au besoin.
 
-## 1.2 Ajouter les couches permits, permits_point, permits_line, permits_poly
+### 2. Ajouter les couches permits, permits_point, permits_line, permits_poly
 
 🚀 **Raccourci possible!**
 
@@ -31,7 +31,7 @@ Sauver le projet, fermez-le et ouvrez-le à nouveau afin que les couches virtuel
 
 ⚠️ **Les noms des couches Geocity sont fixés et ne doivent pas être modifiés dans le projet QGIS**
 
-## 1.3 Créer des couches virtuelles afin de définir la clef primaire indispensable pour l'impression
+### 3. Créer des couches virtuelles afin de définir la clef primaire indispensable pour l'impression
 
 **Les noms de ces couches sont fixés et ne doivent pas être modifiés et les expressions ci-dessous sont à respecter scrupuleusement**
 
@@ -53,11 +53,11 @@ Sauver le projet, fermez-le et ouvrez-le à nouveau afin que les couches virtuel
 
 ⚠️ **Pour toutes ces couches définir le CRS à `EPSG:2056` et s'assurer que le CRS du projet est également à `EPSG:2056`**
 
-# Configuration du modèle d'impression
+## Configuration du modèle d'impression
 
 La génération des documents PDF dans Geocity repose sur les [atlas QGIS](https://docs.qgis.org/3.22/en/docs/user_manual/print_composer/overview_composer.html).
 
-## Couche de couverture
+### Couche de couverture
 
 ⚠️ Quelque soit le modèle d'impression, la couche de couverture de l'atlas doit impérativement être la couche `permits_v`.
 
@@ -65,7 +65,7 @@ La génération des documents PDF dans Geocity repose sur les [atlas QGIS](https
 
 💡 Pour le rendu cartographique, il est recommandé d'utiliser l'option "*Échelle prédéfinie (meilleur ajustement)*" afin que le centrage des entités cartographiques se fasse au mieux. Veillez à définir les échelles par défaut au niveau du projet QGIS.
 
-## Fonctions de rendu des attributs de l'API Geocity
+### Fonctions de rendu des attributs de l'API Geocity
 
 L'API de Geocity, de part la nature souple et générique de la solution, contient des champs dont le contenu se trouve sous la forme de données JSON à plusieurs niveaux. 
 
@@ -77,26 +77,26 @@ Vous verrez alors apparaît un groupe de fonctions "*Geocity*" dans votre instan
 
 ⚠️ Ne modifiez pas ces fonctions localement car ces changements ne sont pas reflétés dans le serveur d'impression. En cas de modifications intéressantes pour le projet, merci de réaliser une PR.
 
-### Informations sur l'auteur de la demande `get_permit_author()`
+#### Auteur de la demande
 
+Fonction `get_permit_author()`
 
+#### Contacts
 
-### Informations sur les contacts `get_permit_author(n)`
+Fonction `get_permit_author(n)`
 
+#### Planning
 
+Fonction `get_permit_geotime(()`
 
-### Informations sur le planning `get_permit_geotime(()`
+#### Propriétés (détails) de la demande
 
+Fonction `get_permit_request_properties()`
 
+#### Informations saisies par le service pilote
 
-### Informations sur les propriétés (détails) de la demande `get_permit_request_properties()`
+Fonction `get_permit_amend_properties()`
 
+#### Informations saisies par les services validateur
 
-
-### Informations saisies par le service pilote `get_permit_amend_properties()`
-
-
-
-### Informations saisies par les validations des services `get_permit_validations()`
-
-
+Fonction `get_permit_validations()`
