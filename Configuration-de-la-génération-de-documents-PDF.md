@@ -21,6 +21,12 @@ Des connaissances de ce logiciel sont requises pour configurer un modèle d'impr
 
 Une fois que votre configuration fonctionne et que vous parvenez à ajouter les sources OAPIF de Geocity, vous pouvez télécharger ce[projet QGIS](https://github.com/yverdon/geocity/blob/main/qgisserver/report_template.qgs) d'exemple, l'ouvrir avec QGIS et remplacer les sources invalides par configuration OAPIF. Ainsi les étapes ci-dessous ne seront pas nécessaires
 
+À l'ouverture du projet, la majorité des couches seront indiquées comme inutilisables par qgis, **choisissez de conserver les couches inutilisables**. 
+
+Ensuite, pressez sur l'icône 🔺 figurant à droite des couches permits_v, permits_point_v, permits_line_v et permits_poly_v dans l'arbre des couches QGIS et définissez la source correctement à l'aide de la configuration réalisée ci-dessus.
+
+Sauver le projet, fermez-le et ouvrez-le à nouveau afin que les couches virtuelles se mettent à jour.
+
 
 ⚠️  **Les noms des couches geocity sont fixés et ne doivent pas être modifiés dans le projet QGIS**
 
