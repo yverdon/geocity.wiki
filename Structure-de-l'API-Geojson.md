@@ -4,10 +4,10 @@
 
 **L’authentification par les logiciels clients se fait uniquement selon le protocol [oAuth2](https://oauth.net/2/)**
 
-## L'API est exploitable selon 2 standards, tous
+## L'API est exploitable sous deux formes:
 
-REST (geojson)
-OGC OAPIF (WFS3)
+1. REST (geojson)
+1. OGC OAPIF (WFS3)
 
 
 Permit Request List
