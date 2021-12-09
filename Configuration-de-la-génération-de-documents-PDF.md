@@ -74,6 +74,12 @@ La génération des documents pdf dans Geocity repose sur les [atlas QGIS](https
 
 ## Fonctions de rendu des attributs de l'API Geocity
 
+L'API de Geocity, de part la nature souple et générique de la solution, contient des champs dont le contenu se trouve sous la forme de données json à plusieurs niveaux. 
+
+Vous pouvez utiliser les fonctions classiques de QGIS afin de configurer un modèle d'impression mais cette solution prend du temps et vous exposez vos modèles à des problèmes en cas d'évolution de la structure de l'API
+
+🚀 Afin de simplifier la mise en page, des expressions QGIS additionnelles ont été écrites pour Geocity. Pour les rendre disponibles, il faut ajouter [ce fichier](https://github.com/yverdon/geocity/blob/main/qgisserver/plugins/geocity_expressions/geocity_expressions.py) dans votre profil utilisateur QGIS
+
 
 
 
