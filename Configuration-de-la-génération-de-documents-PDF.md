@@ -73,9 +73,10 @@ La génération des documents pdf dans Geocity repose sur les [atlas QGIS](https
 ⚠️ Quelque soit le modèle d'impression, la couche de couverture de l'atlas doit impérativement être la couche **permits_v**
 
 ⚠️ Il n'est pas recommandé d'appliquer un filtre sur les entités de l'atlas, ceci rendrait votre projet fragile face à une éventuel renommage du type de demande. Le générateur d'impression est conçu de manière à assurer de bonnes performances lors de la génération de documents.
-## Fonctions de rendu des attributs de l'API Geocity
 
 💡 Pour le rendu cartographique, il est recommandé d'utiliser l'option "Échelle prédéfinie (meilleur ajustement)" afin que le centrage des entités cartographiques se fasse au mieux. Veillez à définir les échelles par défaut au niveau du projet QGIS.
+
+## Fonctions de rendu des attributs de l'API Geocity
 
 L'API de Geocity, de part la nature souple et générique de la solution, contient des champs dont le contenu se trouve sous la forme de données json à plusieurs niveaux. 
 
@@ -83,7 +84,11 @@ Vous pouvez utiliser les fonctions classiques de QGIS afin de configurer un mod�
 
 🚀 Afin de simplifier la mise en page, des expressions QGIS additionnelles ont été écrites pour Geocity. Pour les rendre disponibles, il faut ajouter [ce fichier](https://github.com/yverdon/geocity/blob/main/qgisserver/plugins/geocity_expressions/geocity_expressions.py) dans votre profil utilisateur QGIS
 
+Vous verrez alors apparaît un groupe de fonctions "Geocity" dans votre instance de QGIS.
 
+⚠️ Ne modifiez pas ces fonctions localement car ces changements ne sont pas reflétés dans le serveur d'impression. En cas de modifications intéressantes pour le projet, merci de réaliser une PR
+
+Information saisies par le service pilote get_permit_amend_properties()
 
 
 
