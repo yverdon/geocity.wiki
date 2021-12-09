@@ -1,5 +1,5 @@
   * [Home](./Home)
-  * [Configuration des modeles d'impression](./Configuration-des-modeles-d'impression)
+  * [Génération de documents](./Configuration-des-modeles-d'impression)
   * [Guide d'utilisateur](./Guide-d'utilisateur)
   * [Integrateur admin](./Integrateur-admin)
   * [Structure de l'API Geojson](./Structure-de-l'API-Geojson)
