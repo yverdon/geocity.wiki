@@ -1,4 +1,4 @@
-  * [Le projet Geocity](./le-projet-geocity)
+  * [Home](./home)
   * [Guide d'utilisateur](./Guide-d'utilisateur)
   * [Flux administratif complet](./permits)
   * [Guide du validateur](./validateur)
