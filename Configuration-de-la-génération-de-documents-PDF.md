@@ -88,7 +88,21 @@ Vous verrez alors apparaît un groupe de fonctions "Geocity" dans votre instance
 
 ⚠️ Ne modifiez pas ces fonctions localement car ces changements ne sont pas reflétés dans le serveur d'impression. En cas de modifications intéressantes pour le projet, merci de réaliser une PR
 
-Information saisies par le service pilote get_permit_amend_properties()
+
+
+### Information sur l'auteur de la demande `get_permit_author()`
+
+
+### Information sur les contacts `get_permit_author(n)`
+
+
+### Information sur le planning `get_permit_geotime(()`
+
+
+### Information saisies par le service pilote `get_permit_amend_properties()`
+
+
+### Information saisies par le service pilote `get_permit_amend_properties()`
 
 
 
