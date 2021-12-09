@@ -7,6 +7,7 @@
 
 **L’authentification par les logiciels clients se fait uniquement selon le protocol [oAuth2](https://github.com/yverdon/geocity/wiki/OAuth-configuration)**
 
+Dans les préférences de QGIS (/Options/Authentification 🔒)nous suggérons définir geocity comme ID de la configuration oAuth afin d'assurer une compatibilité immédiate avec les projets d'exemple
 
 # Permit Request List
 
