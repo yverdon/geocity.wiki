@@ -2,9 +2,15 @@
 
 1. Ajouter les source OAPIF (aka WFS3) dans un nouveau projet
 
-1.1 Configurer oAuth
+1.1 Configurer oAuth afin de pouvoir accéder aux données
+
+Attention: en cas d'échec de l'authentification, QGIS doit être fermé et ouvert à nouveau
 
 1.2 Ajouter les couches permits, permits_point, permits_line, permits_poly
 
-1.3 Créer des couches 
+**Les noms des couches geocity sont fixés et ne doivent pas être modifiés dans le projet QGIS**
+
+1.3 Créer des couches virtuelles afin de définir la clef primaire indispensable pour l'impression.
+
+**Les noms de ces couches sont fixés et ne doivent pas être modifiés**
 
