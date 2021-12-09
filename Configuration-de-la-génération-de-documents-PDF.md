@@ -90,19 +90,22 @@ Vous verrez alors apparaît un groupe de fonctions "Geocity" dans votre instance
 
 
 
-### Information sur l'auteur de la demande `get_permit_author()`
+### Informations sur l'auteur de la demande `get_permit_author()`
 
 
-### Information sur les contacts `get_permit_author(n)`
+### Informations sur les contacts `get_permit_author(n)`
 
 
-### Information sur le planning `get_permit_geotime(()`
+### Informations sur le planning `get_permit_geotime(()`
 
 
-### Information saisies par le service pilote `get_permit_amend_properties()`
+### Informations sur les propriétés (détails) de la demande `get_permit_request_properties()`
 
 
-### Information saisies par le service pilote `get_permit_amend_properties()`
+### Informations saisies par le service pilote `get_permit_amend_properties()`
+
+
+### Informations saisies par les validations des services `get_permit_validations()`
 
 
 
