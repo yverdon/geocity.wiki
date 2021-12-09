@@ -1,7 +1,7 @@
 # Protocoles
 
-1. REST (geojson)
-1. OGC OAPIF (WFS3)
+1. REST (geojson), readonly: [DRF](https://www.django-rest-framework.org/)
+1. OGC OAPIF (WFS3), readonly: [consulter la norme](https://ogcapi.ogc.org/)
 
 # Authentification
 
