@@ -1,4 +1,4 @@
-# L'API est exploitable sous deux formes:
+# Protocoles:
 
 1. REST (geojson)
 1. OGC OAPIF (WFS3)
