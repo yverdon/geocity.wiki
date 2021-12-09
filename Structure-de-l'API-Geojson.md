@@ -14,11 +14,11 @@
 
 ### Permit request endpoint Usage:
 
-1. /rest/permits/?permit_request_id=1
+1. `/rest/permits/?permit_request_id=1`
 
-2. /rest/permits/?works_object_type=1
+2. `/rest/permits/?works_object_type=1`
 
-3. /rest/permits/?status=0
+3. `/rest/permits/?status=0`
 
 
 ### Notes:
