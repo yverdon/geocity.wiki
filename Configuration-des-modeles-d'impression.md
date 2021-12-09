@@ -12,5 +12,11 @@ Attention: en cas d'échec de l'authentification, QGIS doit être fermé et ouve
 
 ## 1.3 Créer des couches virtuelles afin de définir la clef primaire indispensable pour l'impression.
 
-**Les noms de ces couches sont fixés et ne doivent pas être modifiés**
+**Les noms de ces couches sont fixés et ne doivent pas être modifiés et les expressions ci-dessous sont à respecter scrupuleusement**
+
+* permits_v
+Requête: `select * from permits`
+Colonne d'identifiant unique: `permit_request_id`
+
+
 
