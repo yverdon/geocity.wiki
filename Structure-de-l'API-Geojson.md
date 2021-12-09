@@ -10,21 +10,21 @@
 1. OGC OAPIF (WFS3)
 
 
-Permit Request List
+## Permit Request List
 
-Permit request endpoint Usage:
+### Permit request endpoint Usage:
 1.- /rest/permits/?permit_request_id=1
 2.- /rest/permits/?works_object_type=1
 3.- /rest/permits/?status=0
 
-Notes:
+### Notes:
 1.- For works objects types that do not have geometry, the returned
 geometry is a 2x2 square around the centroid of the administrative entity geometry
 2.- This endpoint does not filter out items without geometry.
 For works objects types that have only point geometry, the returned geometry
 is a polygon of 2 x 2 meters
 
-This endpoint is mainly designed for atlas print generation with QGIS Server
+### This endpoint is mainly designed for atlas print generation with QGIS Server
 For standard geometric endpoints, please use the following endpoints
 1.- Points: /rest/permits_point/
 2.- Lines: /rest/permits_line/
