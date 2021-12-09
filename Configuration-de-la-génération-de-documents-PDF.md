@@ -7,7 +7,7 @@ Des connaissances de ce logiciel sont requises pour configurer un modèle d'impr
 - Le standard OGC OAPIF (aka WFS3)
 - Les couches [virtuelles QGIS](https://docs.qgis.org/3.22/en/docs/user_manual/managing_data_source/create_layers.html?highlight=virtual#creating-virtual-layers)
 
-! This is an info message.
+
 
 Si vous n'êtes pas à l'aise avec ces outils, contactez un des [partenaires du projet Geocity](https://geocity.ch/about/#partners) qui pourra vous apporter un appui professionnel. 
 
