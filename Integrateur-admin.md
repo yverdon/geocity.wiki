@@ -92,6 +92,8 @@ C'est lors de cette étape qu'on définit réellement le contenu du formulaire.
   * Directive : Fichier **PDF**, dans lequel se trouvent toutes les directives correspondant au triplet
   * Description de la directive : Une brève description sur la directive
   * Autre information : Les informations complémentaires
+* Prolongation
+  * À compléter...
 
 * QGIS projects
   * Nom du template d'impression: nom du composeur d'impression tel que définit dans le projet QGIS
