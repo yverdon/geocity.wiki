@@ -41,6 +41,12 @@ Dans la section `Groupes` après avoir cliqué sur l'utilisateur, il suffit de f
 
 Vous possédez maintenant des personnes capables de valider des demandes au sein de votre `entité administrative`. On peut donc procéder à la création de celle-ci.
 
+##### Problèmes avec l'authentification à double facteur
+
+Si un utilisateur perd son téléphone, il est possible de reset le device OTP en supprimant celui-ci dans l'interface d'admin. L'utilisateur doit alors simplement configurer le deuxième facteur à nouveau sans devoir refaire son compte.
+
+[admin OTP](admin/otp_totp/totpdevice/)
+
 ### 1.1 Configuration de l'entité administrative (commune, organisation)
 
 L'entité administrative à besoin d'un(e): 
