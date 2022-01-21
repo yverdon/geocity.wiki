@@ -12,11 +12,13 @@ Voici les différentes étapes pour avoir une entité administrative prête à l
 
 ### Posséder des groupes et des utilisateurs
 
-Toute entité administrative a besoin d'un ou plusieurs groupes, tels que les `validateurs, secrétariat, divers services, etc...`.
+Toute entité administrative a besoin d'un ou plusieurs groupes, tels que les `pilotes, validateurs, etc...`.
+
+Les `pilotes` permettent de valider et/ou faire les requêtes faites par les utilisateurs de votre `entité administrative`. 
 
 Les `validateurs` permettent de valider les requêtes faites par les utilisateurs de votre `entité administrative`.
 
-On commencera donc par créer le seul groupe réellement nécessaire, qui est celui des `validateurs` et y ajouter un/des utilisateur(s).
+On commencera donc par créer le seul groupe réellement nécessaire, qui est celui des `pilotes` et y ajouter un/des utilisateur(s).
 
 #### Groupes
 
