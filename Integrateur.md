@@ -22,25 +22,31 @@ On commencera donc par créer le seul groupe réellement nécessaire, qui est ce
 
 #### Groupes
 
-Il faut en premier lieu définir un nom de groupe, puisqu'il peut s'agir d'un `validateur` ou d'un `pilote`, pour mieux se retrouver en cas de forte croissance au sein de l'entité administrative, il est préférable de terminer le nom par `Pilote` ou `Validateur` derrière le nom de l'`entité administrative`. Exemple : `Yverdon - STE - Secrétariat - Fouilles et dépôts - Pilote`.
+Il faut en premier lieu définir un nom de groupe, puisqu'il peut s'agir d'un `pilote`ou d'un `validateur`, pour mieux se retrouver en cas de forte croissance au sein de l'`entité administrative`, il est préférable de terminer le nom par `Pilote` ou `Validateur` derrière le nom de l'`entité administrative`. Exemple : `Yverdon - STE - Secrétariat - Fouilles et dépôts - Pilote`.
 
 **Pilote**
-- Permissions: Traiter, Classer, Éditer et Valider les demandes
-- Description: reprendre le nom
-     Validateur: à cocher si le pilote est aussi validateur
-     Sélectionné par défaut pour les validations: à cocher si le pilote valide par défaut
-     Secrétariat: à cocher pour recevoir les notifications
-- Entité administrative: spécifier l'entité administrative liée
-     2FA obligatoire:  forcer les membres du groupe à activer la double authentification
-
-Il faut maintenant indiquer que ce groupe est un `validateur`, afin d'y parvenir il suffit de cocher `validateur`.
-Il faut également lui donner la permission ""valider les demandes de permis" 
-
-"Sélectionné par défaut pour les validations" permet de faire en sorte que les services soient pré-sélectionnés
+* Nom: _Entité administrative_ - Pilote
+* Permissions: Traiter, Classer, Éditer et Valider les demandes
+* Description: reprendre le nom
+* Validateur: à cocher si le pilote est aussi validateur
+* Sélectionné par défaut pour les validations: permet de faire en sorte que les services soient pré-sélectionnés
+* Secrétariat: à cocher pour recevoir les notifications
+* Entité administrative: spécifier l'entité administrative liée
+* 2FA obligatoire:  forcer les membres du groupe à activer la double authentification
 
 Maintenant que le groupe existe, il faut y ajouter des utilisateurs.
 
-Permissions du groupe
+**Validateur**
+* Nom: _Entité administrative_ - Validateur
+* Permissions: Valider les demandes
+* Description: reprendre le nom
+* Validateur: à cocher
+* Sélectionné par défaut pour les validations: permet de faire en sorte que les services soient pré-sélectionnés
+* Secrétariat: à décocher
+* Entité administrative: spécifier l'entité administrative liée
+* 2FA obligatoire:  forcer les membres du groupe à activer la double authentification
+
+Maintenant que le groupe existe, il faut y ajouter des utilisateurs.
 
 #### Utilisateurs
 
