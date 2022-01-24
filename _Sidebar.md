@@ -1,5 +1,5 @@
   * [Home](./home)
-  * [Guide de l'intégrateur](./Integrateur-admin)
+  * [Guide de l'intégrateur](./Integrateur)
   * [Guide d'utilisateur](./Guide-d'utilisateur)
   * [Flux administratif complet](./permits)
   * [Guide du validateur](./validateur)
