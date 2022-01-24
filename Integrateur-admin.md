@@ -1,10 +1,10 @@
-# Intégrateur admin
+# Intégrateur
 
-## À quoi correspond le rôle intégrateur admin ?
+## À quoi correspond le rôle intégrateur ?
 
-Le rôle `intégrateur admin` s'apparente à un rôle d'administrateur, la différence avec un vrai administrateur est la portée à laquelle ses droits s'arrêtent. Un administrateur sera capable de voir tout ce qui existe dans l'application tandis qu'un `intégrateur admin` ne verra que son `entité administrative` ainsi que tout ce qui lui appartient. Pour posséder quelque chose il suffit de le créer dans l'`interface d'administration Geocity` à l'aide du compte `intégrateur admin`.
+Le rôle `intégrateur` s'apparente à un rôle d'administrateur, la différence avec un vrai administrateur est la portée à laquelle ses droits s'arrêtent. Un administrateur sera capable de voir tout ce qui existe dans l'application tandis qu'un `intégrateur` ne verra que son `entité administrative` ainsi que tout ce qui lui appartient. Pour posséder quelque chose il suffit de le créer dans l'`interface d'administration Geocity` à l'aide du compte `intégrateur`.
 
-## Guide d'utilisation du rôle intégrateur admin
+## Guide d'utilisation du rôle intégrateur
 
 Se connecter à l'`interface d'administration Geocity` en mettant `/admin` devant l'URL du site.
 
