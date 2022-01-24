@@ -50,13 +50,11 @@ Maintenant que le groupe existe, il faut y ajouter des utilisateurs.
 
 #### Utilisateurs
 
-C'est à l'utilisateur de créer son propre compte. Cette page n'affiche que les utilisateurs qui n'appartiennent à aucun groupe ou à ceux crée par l'`intégrateur admin`.
+C'est à l'utilisateur de créer son propre compte.
 
-Sélectionner un à un les utilisateurs que vous souhaitez définir en tant que `validateurs`.
+Sélectionner un à un les utilisateurs que vous souhaitez définir en tant que `Pilotes `ou `validateurs`.
 
-Dans la section `Groupes` après avoir cliqué sur l'utilisateur, il suffit de faire basculer le groupe `validateur` précédemment crée sur la droite.
-
-Vous possédez maintenant des personnes capables de valider des demandes au sein de votre `entité administrative`. On peut donc procéder à la création de celle-ci.
+Vous possédez maintenant des personnes capables de gérer et valider des demandes au sein de votre `entité administrative`. On peut donc procéder à la création de celle-ci.
 
 ##### Problèmes avec l'authentification à double facteur
 
@@ -67,11 +65,17 @@ Si un utilisateur perd son téléphone, il est possible de reset le device OTP e
 ### 1.1 Configuration de l'entité administrative (commune, organisation)
 
 L'entité administrative à besoin d'un(e): 
-  * Nom. Exemple : `Yverdon`
-  * Numéro OFS, **Les entités possédant le même identifiant OFS sont visuellement regroupées**
+  * Nom: Exemple : `Yverdon-les-Bains - Service des Travaux et Environnement - Permis de fouille`
+  * Mots-clés: si un ou plusieurs mots-clefs sont saisis (séparés par des virgules, sans accent ni caractères spéciaux) on peut alors pré-filtrer les entités visibles à partir d'une URL: http://localhost:9095/?filter=monmotclef . Ce filtre disparaît à la fermeture de la session.
+  * Numéro OFS: Les entités possédant le même identifiant OFS sont visuellement regroupées
+  * Adresse email de l'expéditeur des notifications: 
+  * Nom de l'expéditeur des notifications:
+  * Signature des emails:
+  * Lien: https://mapnv.ch
+  * Archives externes: https://mapnv.ch
+  * Informations: 
+  * Téléphone: 
   * Géométrie. Celle-ci définit le lieu dans lequel les utilisateurs finaux pourront créer leur demande ainsi que le masque cartographique
-  * Mots-clefs: si un ou plusieurs mots-clefs sont saisis (séparés par des virgules, sans accent ni caractères spéciaux) on peut alors pré-filtrer les entités visibles à partir d'une URL: http://localhost:9095/?filter=monmotclef . Ce filtre disparaît à la fermeture de la session.
-
 
 ### 1.2 Configuration des types
 
@@ -79,8 +83,9 @@ Les types correspondent aux types de demande que les utilisateurs finaux pourron
 
 Les types ont besoin d'un : 
   * Nom. Exemple `Procédés de réclame`
-  * Mots-clefs: si un ou plusieurs mots-clefs sont saisis (séparés par des virgules, sans accent ni caractères spéciaux) on peut alors pré-filtrer les types visibles à partir d'une URL: http://localhost:9095/?typefilter=monmotclef
   * Type générique. Exemple : `Autres`. Ce type générique est utile lors de l'utilisation de l'application front. Une liste déterminée et finie de type existe afin de ne pas démultiplier les icônes et assurer une bonne lisibilité. Ce filtre disparaît à la fermeture de la session.
+  * Mots-clefs: si un ou plusieurs mots-clefs sont saisis (séparés par des virgules, sans accent ni caractères spéciaux) on peut alors pré-filtrer les types visibles à partir d'une URL: http://localhost:9095/?typefilter=monmotclef
+
 
 Les différents types génériques :
   * Chantier
