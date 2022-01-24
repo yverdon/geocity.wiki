@@ -1,7 +1,7 @@
   * [Home](./home)
   * [Guide de l'intégrateur](./Integrateur)
   * [Guide d'utilisateur](./Guide-d'utilisateur)
-  * [Flux administratif complet](./permits)
+  * [Flux d'un permis](./permits)
   * [Guide du validateur](./validateur)
   * [Configuration oAuth](./OAuth-configuration)
   * [API](./API-Geocity)
