@@ -2,17 +2,17 @@
 
 ## À quoi correspond le rôle intégrateur ?
 
-Le rôle `intégrateur` s'apparente à un rôle d'administrateur, la différence avec un vrai administrateur est la portée à laquelle ses droits s'arrêtent. Un administrateur sera capable de voir tout ce qui existe dans l'application tandis qu'un `intégrateur` ne verra que son `entité administrative` ainsi que tout ce qui lui appartient. Pour posséder quelque chose il suffit de le créer dans l'`interface d'administration Geocity` à l'aide du compte `intégrateur`.
+Le rôle `intégrateur` s'apparente à un rôle d'administrateur, la différence avec un vrai administrateur est la portée à laquelle ses droits s'arrêtent. Un `administrateur` sera capable de voir tout ce qui existe dans l'application tandis qu'un `intégrateur` ne verra que son `entité administrative` ainsi que tout ce qui lui appartient. Pour posséder quelque chose il suffit de le créer dans l'`interface d'administration Geocity` à l'aide du compte `intégrateur`.
 
 ## Guide d'utilisation du rôle intégrateur
 
-Se connecter à l'`interface d'administration Geocity` en mettant `/admin` devant l'URL du site.
+Se connecter à l'`interface d'administration Geocity` en mettant `/admin` derrièrel'URL du site.
 
-Voici les différentes étapes pour avoir une entité administrative prête à l'usage.
+Voici les différentes étapes pour avoir une `entité administrative` prête à l'usage.
 
 ### Posséder des groupes et des utilisateurs
 
-Toute entité administrative a besoin d'un ou plusieurs groupes, tels que les `pilotes, validateurs, etc...`.
+Toute entité administrative a besoin d'un ou plusieurs groupes, tels que les `pilotes et/ou validateurs`.
 
 Les `pilotes` permettent de valider et/ou faire les requêtes faites par les utilisateurs de votre `entité administrative`. 
 
@@ -22,7 +22,16 @@ On commencera donc par créer le seul groupe réellement nécessaire, qui est ce
 
 #### Groupes
 
-Il faut en premier lieu définir un nom de groupe, puisqu'il peut s'agir d'un `validateur` ou d'un `pilote`, pour mieux se retrouver en cas de forte croissance au sein de l'entité administrative, il est préférable de commencer le nom par `Validateur` ou `Pilote` suivi du nom de l'entité administrative. Exemple : `Validateur Yverdon`.
+Il faut en premier lieu définir un nom de groupe, puisqu'il peut s'agir d'un `validateur` ou d'un `pilote`, pour mieux se retrouver en cas de forte croissance au sein de l'entité administrative, il est préférable de terminer le nom par `Pilote` ou `Validateur` derrière le nom de l'`entité administrative`. Exemple : `Yverdon - STE - Secrétariat - Fouilles et dépôts - Pilote`.
+
+**Pilote**
+- Permissions: Traiter, Classer, Éditer et Valider les demandes
+- Description: reprendre le nom
+     Validateur: à cocher si le pilote est aussi validateur
+     Sélectionné par défaut pour les validations: à cocher si le pilote valide par défaut
+     Secrétariat: à cocher pour recevoir les notifications
+- Entité administrative: spécifier l'entité administrative liée
+     2FA obligatoire:  forcer les membres du groupe à activer la double authentification
 
 Il faut maintenant indiquer que ce groupe est un `validateur`, afin d'y parvenir il suffit de cocher `validateur`.
 Il faut également lui donner la permission ""valider les demandes de permis" 
