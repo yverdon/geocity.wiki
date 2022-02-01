@@ -1,7 +1,7 @@
   * [Home](./home)
   * [Guide de l'administrateur](./Administrateur)
   * [Guide de l'intégrateur](./Integrateur)
-  * [Guide d'utilisateur](./Guide-d'utilisateur)
+  * [Guide de l'utilisateur](./Guide-d'utilisateur)
   * [Flux d'un permis](./permits)
   * [Guide du validateur](./validateur)
   * [Configuration oAuth](./OAuth-configuration)
