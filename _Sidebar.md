@@ -2,6 +2,8 @@
   * [Guide de l'administrateur](./Administrateur)
   * [Guide de l'intégrateur](./Integrateur)
   * [Guide de l'utilisateur](./Guide-d'utilisateur)
+  * [Guide du pilote](./pilote)
+  * [Guide du validateur](./validateur)
   * [Flux d'un permis](./permits)
   * [Guide du validateur](./validateur)
   * [Configuration oAuth](./OAuth-configuration)
