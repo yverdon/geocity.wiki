@@ -58,9 +58,8 @@ Vous possédez maintenant des personnes capables de gérer et valider des demand
 
 ##### Problèmes avec l'authentification à double facteur
 
-Si un utilisateur perd son téléphone, il est possible de reset le device OTP en supprimant celui-ci dans l'interface d'admin. L'utilisateur doit alors simplement configurer le deuxième facteur à nouveau sans devoir refaire son compte.
+Si un utilisateur perd son téléphone, il est possible de reset le `TOTP devices` en supprimant celui-ci dans l'interface d'admin. L'utilisateur doit alors simplement configurer le deuxième facteur à nouveau sans devoir refaire son compte.
 
-[admin OTP](admin/otp_totp/totpdevice/)
 
 ### 1.1 Configuration de l'entité administrative (commune, organisation)
 
