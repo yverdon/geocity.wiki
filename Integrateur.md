@@ -26,7 +26,7 @@ Il faut en premier lieu définir un nom de groupe, puisqu'il peut s'agir d'un `p
 
 **Pilote**
 * Nom: _Entité administrative_ - Pilote
-* Permissions: Traiter, Classer, Éditer et Valider les demandes
+* Permissions: Voir les demandes restreintes, Traiter, Classer, Éditer et Valider les demandes
 * Description: reprendre le nom
 * Validateur: à cocher si le pilote est aussi validateur
 * Sélectionné par défaut pour les validations: permet de faire en sorte que les services soient pré-sélectionnés
@@ -38,7 +38,7 @@ Maintenant que le groupe existe, il faut y ajouter des utilisateurs.
 
 **Validateur**
 * Nom: _Entité administrative_ - Validateur
-* Permissions: Valider les demandes
+* Permissions: Voir les demandes restreintes, Valider les demandes
 * Description: reprendre le nom
 * Validateur: à cocher
 * Sélectionné par défaut pour les validations: permet de faire en sorte que les services soient pré-sélectionnés
