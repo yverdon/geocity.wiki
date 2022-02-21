@@ -34,11 +34,11 @@ En production seuls 2 containers sont requis: web et qgisserver
 
 ## Composition de développement
 
-Pour le développement 2 containers peuvent être ajouté: postgres et mailhog.
+Pour le développement 2 containers peuvent être ajouté: postgres et [mailhog](https://github.com/mailhog/MailHog).
 
 Le container postgres permet de travailler en local sans avoir à monter un serveur postgres.
 
-Le container mailhog permet de suivre de façon simple et lisible les notifications générés par l'application
+Le container [mailhog](https://github.com/mailhog/MailHog)permet de suivre de façon simple et lisible les notifications générés par l'application
 
 
 
