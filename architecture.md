@@ -23,6 +23,8 @@ Geocity repose sur Postgres 13+ et Postgis 2.3+. En production, il reste recomma
 
 # Déploiement
 
+Le déploiement se fait dans un contexte Docker & Docker-Compose
+
 ![image](https://user-images.githubusercontent.com/3356536/154940919-f4c77059-07bd-4426-b860-8e4e74210101.png)
 
 
