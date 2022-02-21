@@ -1,26 +1,30 @@
 # Architecture logicielle
 
-Le déploiement de Geocity repose sur [Docker](https://www.docker.com/). 
-
-## Framework et base de données
-
-### Application Web 
+## Application Web 
 
 Geocity est écrit en python dans le très répandu framework Open Source [Django](https://www.djangoproject.com/) et fait appel à de nombreuses dépendances intégrés à ce framework. Les fonctionnalités spatiales reposent sur la contribution django-gis (aka GeoDjango) faisant partir intégrante de [Django](https://docs.djangoproject.com/en/4.0/ref/contrib/gis/) 
 
 ![image](https://user-images.githubusercontent.com/3356536/154940296-e3be6577-b34d-41de-b759-9556bae15f22.png)
 
 
-### Moteur d'impression
+## Moteur d'impression
 
 La génération de documents PDF dans Geocity repose entièrement sur le SIG Open Source [QGIS](https://qgis.org) et QGIS-Server. La configuration de modèles d'impression exploite l'API WFS3 (OGC Open Feature API) de Geocity ainsi que l'authentification oAuth2 supportée nativement par QGIS
 
+![image](https://user-images.githubusercontent.com/3356536/154941365-7e532f69-47b7-464f-8d39-cebc1e85795d.png)
 
 
 
-### Base de donnée
+## Base de donnée
 
 Geocity repose sur Postgres 13+ et Postgis 2.3+. En production, il reste recommandé de conserver la base de données directement sur l'hôte. 
+
+![image](https://user-images.githubusercontent.com/3356536/154940566-3d682f09-dd4e-4e49-ac01-dedcbe7d551e.png)
+
+# Déploiement
+
+![image](https://user-images.githubusercontent.com/3356536/154940919-f4c77059-07bd-4426-b860-8e4e74210101.png)
+
 
 ## Composition de production
 
