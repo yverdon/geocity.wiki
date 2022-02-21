@@ -1,1 +1,6 @@
-![image](https://user-images.githubusercontent.com/3356536/154937042-c4fa3c84-ad93-4438-8863-0d0edf86ea3f.png)
+# Architecture logicielle
+
+
+## Application Web 
+
+Geocity est écrit en python dans le très répandu framework [Django](https://www.djangoproject.com/) et fait appel à de nombreuses dépendances intégrés à ce framework. Les fonctionnalités spatiales reposent sur la contribution django-gis (aka GeoDjango) faisant partir intégrante de [Django](https://docs.djangoproject.com/en/4.0/ref/contrib/gis/) 
