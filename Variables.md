@@ -1,0 +1,71 @@
+# Description des variables d'environnement
+
+## Mode développement:DEV/PROD
+ENV=PROD
+# Mode Debug True/False
+DEBUG=False
+# Outils de développement. Attention à la cohérence (DEBUG=True => DEV_DEPENDENCIES=true)
+DEV_DEPENDENCIES=true
+# Ne pas effacer le schéma public avec les fixtures
+CLEAR_PUBLIC_SCHEMA_ON_FIXTURIZE=true
+# Port de l'application web
+DJANGO_DOCKER_PORT=9095
+# Port du moteur d'impression - NE DOIT PAS ÊTRE EXPOSE
+QGISSERVER_DOCKER_PORT=9096
+# The postgres container DEV ONLY
+POSTGRES_DOCKER_PORT=9097
+STATIC_URL=/static/
+# Set your url prefix here (mydomain.ch/<prefix_url>/)
+PREFIX_URL=
+PRIVATE_MEDIA_ROOT=/private_documents
+PGDATABASE=geocity
+PGUSER=geocity
+PGPASSWORD=geocity
+PGHOST=postgres
+PGPORT=5432
+SECRET_KEY=blabla
+EMAIL_HOST=mailhog
+EMAIL_PORT=1025
+EMAIL_HOST_USER=null
+EMAIL_HOST_PASSWORD=null
+# Set TLS to false for mailhog
+EMAIL_USE_TLS=false
+EMAIL_TO_CONSOLE=false
+DEFAULT_FROM_EMAIL=your_noreply_email
+GEOPORTAL_URL=your_geoportal_base_url
+PAGINATE_BY=20 # For list display
+STATIC_FILES_ABSOLUTE_PATH=/code/geomapshark/static
+MIN_START_DELAY=2 # Min number of days before a permit can be delivered
+OL_MAP_HEIGHT=500
+WMTS_GETCAP=https://wmts.asit-asso.ch/wmts?request=GetCapabilities
+WMTS_LAYER=asitvd.fond_cadastral
+WMTS_GETCAP_ALTERNATIVE=https://wmts.geo.admin.ch/EPSG/2056/1.0.0/WMTSCapabilities.xml
+WMTS_LAYER_ALTERNATIVE=ch.swisstopo.swissimage
+PRIVATE_DOCUMENTS_DIR=/var/sig/private_geocity/geocity_demo
+# PRIVATE_DOCUMENTS_DIR=private_documents used to access to the private documents via a volume (check docker-compose-dev.yml) search(ctrl+f) -> #access_to_private_document_local
+ALLOWED_HOSTS=localhost,127.0.0.1,web
+ALLOWED_CORS=http://localhost:3000,http://127.0.0.1
+# This setting will enable the factor authentification
+ENABLE_2FA=true
+AUTH_PROVIDER_GEOMAPFISH_URL="your_geomapfish_url"
+AUTH_PROVIDER_DOOTIX_URL="your_dootix_url"
+# SESSION TIMEOUT IN SECONDS
+SESSION_COOKIE_AGE=3600
+# SESSION_SAVE_EVERY_REQUEST reset timeout on each user request, if set to False, only SESSION_COOKIE_AGE applies
+SESSION_SAVE_EVERY_REQUEST=True
+# SESSION_COOKIE_SAMESITE recommended options ('Lax' or 'Strict')
+#https://docs.djangoproject.com/en/3.2/ref/settings/#session-cookie-samesite
+SESSION_COOKIE_SAMESITE='Strict'
+# Always make sure your proxy strips the HTTP_X_FORWARDED_PROTO header value before setting this value!
+# (https://docs.djangoproject.com/en/3.2/ref/settings/#secure-proxy-ssl-header)
+SECURE_PROXY_SSL_HEADER=HTTP_X_FORWARDED_PROTO,https
+# LIMIT MAX CONNEXIONS ATTEMPTS
+AXES_FAILURE_LIMIT=5
+# Lock out by combination of ip AND User
+AXES_LOCK_OUT_BY_COMBINATION_USER_AND_IP=True
+AXES_COOLOFF_TIME=2
+#Limit requests on DRF. Note that this might impact the print service!
+DRF_THROTTLE_RATE_PERMITS_API='1000/day'
+DRF_THROTTLE_RATE_EVENTS_API='100000/day'
+#This allow access to the API with TokenAuthentication
+DRF_ALLOW_TOKENAUTHENTICATION=False
