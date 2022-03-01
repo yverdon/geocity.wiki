@@ -22,6 +22,7 @@ Les limitations se configurent dans les [variables d'environnement :wrench:](htt
 
 `DRF_THROTTLE_RATE_EVENTS_API='100000/day'`
 
+:warning: Ces limitations peuvent impacter le service d'impression!
 
 [Documentation complète DRF](https://www.django-rest-framework.org/api-guide/throttling/)
 
