@@ -16,6 +16,8 @@ Effacer / Ne pas effacer le schéma public en développement lors de la généra
 
 `CLEAR_PUBLIC_SCHEMA_ON_FIXTURIZE=true`
 
+## Configuration générale de la composition docker
+
 Port de l'application principale
 
 `DJANGO_DOCKER_PORT=9095`
@@ -33,6 +35,8 @@ Port du container de base de donnée - pour le développement
 `PREFIX_URL=`
 
 `PRIVATE_MEDIA_ROOT=/private_documents`
+
+## Configuration des accès à la base de donnée Postgres
 
 `PGDATABASE=geocity`
 
