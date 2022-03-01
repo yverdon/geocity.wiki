@@ -13,6 +13,10 @@
 
 Dans les préférences de QGIS (/Options/Authentification 🔒) nous suggérons définir geocity comme ID de la configuration oAuth afin d'assurer une compatibilité immédiate avec les projets d'exemple en cas de besoin ultérieur
 
+# Throttling - Limitation du nombre de requêtes autorisées par unité de temps
+
+Les limitations se configurent dans les [variables d'environnement :wrench:](https://github.com/yverdon/geocity/wiki/OAuth-configuration). [Documentation complète DRF](https://www.django-rest-framework.org/api-guide/throttling/)
+
 # Permit Request List
 
 ## Permit request endpoint Usage:
