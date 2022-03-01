@@ -1,29 +1,54 @@
 # Configuration de l'application
 
 Mode développement, DOIT être à PROD en production
+
 `ENV=DEV`
+
 Mode debug, doit être à False en production
+
 `DEBUG=True`
+
 Installation des dépendances de développement
+
 `DEV_DEPENDENCIES=true`
+
 Effacer / Ne pas effacer le schéma public en développement lors de la génération des données de test
+
 `CLEAR_PUBLIC_SCHEMA_ON_FIXTURIZE=true`
- The django application container
-DJANGO_DOCKER_PORT=9095
- The qgisserver osgeo container
-QGISSERVER_DOCKER_PORT=9096
- The postgres container DEV ONLY
-POSTGRES_DOCKER_PORT=9097
-STATIC_URL=/static/
- Set your url prefix here (mydomain.ch/<prefix_url>/)
-PREFIX_URL=
-PRIVATE_MEDIA_ROOT=/private_documents
-PGDATABASE=geocity
-PGUSER=geocity
-PGPASSWORD=geocity
-PGHOST=postgres
-PGPORT=5432
-SECRET_KEY=blabla
+
+Port de l'application principale
+
+`DJANGO_DOCKER_PORT=9095`
+
+Port du serveur QGIS - :warning: NE JAMAIS EXPOSER À l'EXTERIEUR EN PRODUCTION
+
+`QGISSERVER_DOCKER_PORT=9096`
+
+Port du container de base de donnée - pour le développement
+
+`POSTGRES_DOCKER_PORT=9097`
+
+`STATIC_URL=/static/`
+
+`PREFIX_URL=`
+
+`PRIVATE_MEDIA_ROOT=/private_documents`
+
+`PGDATABASE=geocity`
+
+`PGUSER=geocity`
+
+`PGPASSWORD=geocity`
+
+`PGHOST=postgres`
+
+`PGPORT=5432`
+
+⚠️ DO GENERATE A CUSTOM KEY FOR PRODUCTION
+`SECRET_KEY=blabla`
+
+Configuration du serveur SMTP
+
 EMAIL_HOST=mailhog
 EMAIL_PORT=1025
 EMAIL_HOST_USER=null
