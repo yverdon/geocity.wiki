@@ -12,6 +12,8 @@
 * [Authentification par Token](https://www.django-rest-framework.org/api-guide/authentication/#tokenauthentication) si activé par l'administrateur de la solution dans les [variables d'environnement :wrench:](https://github.com/yverdon/geocity/wiki/OAuth-configuration) via la variable 
 `DRF_ALLOW_TOKENAUTHENTICATION=True`
 
+**Une fois cette fonctionnalité activée les token sont gérés dans l'interface d'administration**
+
 Dans les préférences de QGIS (/Options/Authentification 🔒) nous suggérons définir geocity comme ID de la configuration oAuth afin d'assurer une compatibilité immédiate avec les projets d'exemple en cas de besoin ultérieur
 
 # Throttling - Limitation du nombre de requêtes autorisées par unité de temps
