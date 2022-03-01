@@ -15,7 +15,13 @@ Dans les préférences de QGIS (/Options/Authentification 🔒) nous suggérons 
 
 # Throttling - Limitation du nombre de requêtes autorisées par unité de temps
 
-Les limitations se configurent dans les [variables d'environnement :wrench:](https://github.com/yverdon/geocity/wiki/OAuth-configuration). [Documentation complète DRF](https://www.django-rest-framework.org/api-guide/throttling/)
+Les limitations se configurent dans les [variables d'environnement :wrench:](https://github.com/yverdon/geocity/wiki/OAuth-configuration). Le taux peut être défini pour chaque endpoint:
+
+`DRF_THROTTLE_RATE_PERMITS_API='1000/day'`
+`DRF_THROTTLE_RATE_EVENTS_API='100000/day'`
+
+
+[Documentation complète DRF](https://www.django-rest-framework.org/api-guide/throttling/)
 
 # Permit Request List
 
