@@ -53,15 +53,22 @@ Port du container de base de donnée - pour le développement
 ⚠️ DO GENERATE A CUSTOM KEY FOR PRODUCTION
 `SECRET_KEY=blabla`
 
-Configuration du serveur SMTP
+## Configuration du serveur SMTP
 
-EMAIL_HOST=mailhog
-EMAIL_PORT=1025
-EMAIL_HOST_USER=null
-EMAIL_HOST_PASSWORD=null
- Set TLS to false for mailhog
-EMAIL_USE_TLS=false
-EMAIL_TO_CONSOLE=false
+`EMAIL_HOST=mailhog`
+
+`EMAIL_PORT=1025`
+
+`EMAIL_HOST_USER=null`
+
+`EMAIL_HOST_PASSWORD=null`
+
+Définir TLS à False pour mailhog (boîte mail pour explorer les notifications en développement) ⚠️ BUT `true `in production
+`EMAIL_USE_TLS=false`
+
+`EMAIL_TO_CONSOLE=false`
+
+
 DEFAULT_FROM_EMAIL=your_noreply_email
 GEOPORTAL_URL=your_geoportal_base_url
 PAGINATE_BY=20  For list display
