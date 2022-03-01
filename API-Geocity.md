@@ -9,7 +9,7 @@
 
 **L’authentification par les logiciels clients peut se faire selon les protocoles suivants:**
 * [oAuth2](https://github.com/yverdon/geocity/wiki/OAuth-configuration) actif par défaut
-* [Authentification par Token](https://www.django-rest-framework.org/api-guide/authentication/#tokenauthentication) si activé par l'administrateur de la solution dans les [variables d'environnement](https://github.com/yverdon/geocity/wiki/OAuth-configuration)
+* [Authentification par Token](https://www.django-rest-framework.org/api-guide/authentication/#tokenauthentication) si activé par l'administrateur de la solution dans les [variables d'environnement :wrench:](https://github.com/yverdon/geocity/wiki/OAuth-configuration)
 
 Dans les préférences de QGIS (/Options/Authentification 🔒) nous suggérons définir geocity comme ID de la configuration oAuth afin d'assurer une compatibilité immédiate avec les projets d'exemple en cas de besoin ultérieur
 
