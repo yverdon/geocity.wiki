@@ -63,8 +63,10 @@ Port du container de base de donnée - pour le développement
 
 `EMAIL_HOST_PASSWORD=null`
 
-Définir TLS à False pour mailhog (boîte mail pour explorer les notifications en développement) ⚠️ BUT `true `in production
+Définir TLS à False pour mailhog (boîte mail pour explorer les notifications en développement) ⚠️ BUT `true ` en production
 `EMAIL_USE_TLS=false`
+
+Ne pas envoyer les emails en développement mais de les afficher dans la console, définir à `true` en production
 
 `EMAIL_TO_CONSOLE=false`
 
