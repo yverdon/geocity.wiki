@@ -71,18 +71,37 @@ Ne pas envoyer les emails en développement mais de les afficher dans la console
 `EMAIL_TO_CONSOLE=false`
 
 
-DEFAULT_FROM_EMAIL=your_noreply_email
-GEOPORTAL_URL=your_geoportal_base_url
-PAGINATE_BY=20  For list display
-STATIC_FILES_ABSOLUTE_PATH=/code/geomapshark/static
-MIN_START_DELAY=2  Min number of days before a permit can be delivered
-OL_MAP_HEIGHT=500
-WMTS_GETCAP=https://wmts.asit-asso.ch/wmts?request=GetCapabilities
-WMTS_LAYER=asitvd.fond_cadastral
-WMTS_GETCAP_ALTERNATIVE=https://wmts.geo.admin.ch/EPSG/2056/1.0.0/WMTSCapabilities.xml
-WMTS_LAYER_ALTERNATIVE=ch.swisstopo.swissimage
-PRIVATE_DOCUMENTS_DIR=/var/sig/private_geocity/geocity_demo
- PRIVATE_DOCUMENTS_DIR=private_documents used to access to the private documents via a volume (check docker-compose-dev.yml) search(ctrl+f) -> access_to_private_document_local
+`DEFAULT_FROM_EMAIL=your_noreply_email`
+
+`GEOPORTAL_URL=your_geoportal_base_url`
+
+`PAGINATE_BY=20` 
+
+`STATIC_FILES_ABSOLUTE_PATH=/code/geomapshark/static`
+
+`MIN_START_DELAY=2`
+
+## Configuration de la carte
+
+`OL_MAP_HEIGHT=500`
+
+`WMTS_GETCAP=https://wmts.asit-asso.ch/wmts?request=GetCapabilities`
+
+`WMTS_LAYER=asitvd.fond_cadastral`
+
+`WMTS_GETCAP_ALTERNATIVE=https://wmts.geo.admin.ch/EPSG/2056/1.0.0/WMTSCapabilities.xml`
+
+`WMTS_LAYER_ALTERNATIVE=ch.swisstopo.swissimage`
+
+## Gestion des documents upload
+
+Définition du volume de stockage sur l'hôte
+
+`PRIVATE_DOCUMENTS_DIR=/path/to/local/folder`
+
+`PRIVATE_DOCUMENTS_DIR=access_to_private_document_local`
+
+
 ALLOWED_HOSTS=localhost,127.0.0.1,web
 ALLOWED_CORS=http://localhost:3000,http://127.0.0.1
  This setting will enable the factor authentification
