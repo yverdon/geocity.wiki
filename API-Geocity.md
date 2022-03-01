@@ -5,11 +5,11 @@
 
 # Authentification
 
-Seuls les réseaux et les ip autorisées peuvent accéder à l'API. Ceci doit être configuré par l'administrateur de la plateforme.
+**Seuls les réseaux et les ip autorisées peuvent accéder à l'API. Ceci doit être configuré par l'administrateur de la plateforme.**
 
-**L’authentification par les logiciels clients peut se faire selon les protocoles suivants:
- [oAuth2](https://github.com/yverdon/geocity/wiki/OAuth-configuration)**
- [Authentification par Token](https://www.django-rest-framework.org/api-guide/authentication/#tokenauthentication)
+**L’authentification par les logiciels clients peut se faire selon les protocoles suivants:**
+* [oAuth2](https://github.com/yverdon/geocity/wiki/OAuth-configuration)
+* [Authentification par Token](https://www.django-rest-framework.org/api-guide/authentication/#tokenauthentication)
 
 Dans les préférences de QGIS (/Options/Authentification 🔒) nous suggérons définir geocity comme ID de la configuration oAuth afin d'assurer une compatibilité immédiate avec les projets d'exemple en cas de besoin ultérieur
 
