@@ -1,1 +1,1 @@
-En rédaction
+Yverdon-les-Bains
