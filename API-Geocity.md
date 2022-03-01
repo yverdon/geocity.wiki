@@ -9,7 +9,8 @@
 
 **L’authentification par les logiciels clients peut se faire selon les protocoles suivants:**
 * [oAuth2](https://github.com/yverdon/geocity/wiki/OAuth-configuration) actif par défaut
-* [Authentification par Token](https://www.django-rest-framework.org/api-guide/authentication/#tokenauthentication) si activé par l'administrateur de la solution dans les [variables d'environnement :wrench:](https://github.com/yverdon/geocity/wiki/OAuth-configuration)
+* [Authentification par Token](https://www.django-rest-framework.org/api-guide/authentication/#tokenauthentication) si activé par l'administrateur de la solution dans les [variables d'environnement :wrench:](https://github.com/yverdon/geocity/wiki/OAuth-configuration) via la variable 
+`DRF_ALLOW_TOKENAUTHENTICATION=True`
 
 Dans les préférences de QGIS (/Options/Authentification 🔒) nous suggérons définir geocity comme ID de la configuration oAuth afin d'assurer une compatibilité immédiate avec les projets d'exemple en cas de besoin ultérieur
 
@@ -18,6 +19,7 @@ Dans les préférences de QGIS (/Options/Authentification 🔒) nous suggérons 
 Les limitations se configurent dans les [variables d'environnement :wrench:](https://github.com/yverdon/geocity/wiki/OAuth-configuration). Le taux peut être défini pour chaque endpoint:
 
 `DRF_THROTTLE_RATE_PERMITS_API='1000/day'`
+
 `DRF_THROTTLE_RATE_EVENTS_API='100000/day'`
 
 
