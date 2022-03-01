@@ -101,30 +101,53 @@ Définition du volume de stockage sur l'hôte
 
 `PRIVATE_DOCUMENTS_DIR=access_to_private_document_local`
 
+## :warning: Sécurité et authentification
 
-ALLOWED_HOSTS=localhost,127.0.0.1,web
-ALLOWED_CORS=http://localhost:3000,http://127.0.0.1
- This setting will enable the factor authentification
-ENABLE_2FA=false
-AUTH_PROVIDER_GEOMAPFISH_URL="your_geomapfish_url"
-AUTH_PROVIDER_DOOTIX_URL="your_dootix_url"
- SESSION TIMEOUT IN SECONDS
-SESSION_COOKIE_AGE=3600
- SESSION_SAVE_EVERY_REQUEST reset timeout on each user request, if set to False, only SESSION_COOKIE_AGE applies
-SESSION_SAVE_EVERY_REQUEST=True
- SESSION_COOKIE_SAMESITE recommended options ('Lax' or 'Strict')
+`ALLOWED_HOSTS=localhost,127.0.0.1,web`
+
+`ALLOWED_CORS=http://localhost:3000,http://127.0.0.1`
+
+`ENABLE_2FA=false`
+
+`AUTH_PROVIDER_GEOMAPFISH_URL="your_geomapfish_url"`
+
+`AUTH_PROVIDER_DOOTIX_URL="your_dootix_url"`
+
+SESSION TIMEOUT IN SECONDS
+
+`SESSION_COOKIE_AGE=3600`
+
+SESSION_SAVE_EVERY_REQUEST reset timeout on each user request, if set to False, only SESSION_COOKIE_AGE applies
+
+`SESSION_SAVE_EVERY_REQUEST=True`
+
+SESSION_COOKIE_SAMESITE recommended options ('Lax' or 'Strict')
+
 https://docs.djangoproject.com/en/3.2/ref/settings/session-cookie-samesite
-SESSION_COOKIE_SAMESITE='Strict'
+
+`SESSION_COOKIE_SAMESITE='Strict'`
+
  Always make sure your proxy strips the HTTP_X_FORWARDED_PROTO header value before setting this value!
  (https://docs.djangoproject.com/en/3.2/ref/settings/secure-proxy-ssl-header)
-SECURE_PROXY_SSL_HEADER=HTTP_X_FORWARDED_PROTO,https
- LIMIT MAX CONNEXIONS ATTEMPTS
-AXES_FAILURE_LIMIT=5
- Lock out by combination of ip AND User
-AXES_LOCK_OUT_BY_COMBINATION_USER_AND_IP=True
-AXES_COOLOFF_TIME=2
+
+`SECURE_PROXY_SSL_HEADER=HTTP_X_FORWARDED_PROTO,https`
+
+LIMIT MAX CONNEXIONS ATTEMPTS
+
+`AXES_FAILURE_LIMIT=5`
+
+Lock out by combination of ip AND User
+
+`AXES_LOCK_OUT_BY_COMBINATION_USER_AND_IP=True`
+
+`AXES_COOLOFF_TIME=2`
+
 Limit requests on DRF. Note that this might impact the print service!
-DRF_THROTTLE_RATE_PERMITS_API='1000/day'
-DRF_THROTTLE_RATE_EVENTS_API='100000/day'
+
+`DRF_THROTTLE_RATE_PERMITS_API='1000/day'`
+
+`DRF_THROTTLE_RATE_EVENTS_API='100000/day'`
+
 This allow access to the API with TokenAuthentication
-DRF_ALLOW_TOKENAUTHENTICATION=False
+
+`DRF_ALLOW_TOKENAUTHENTICATION=False`
