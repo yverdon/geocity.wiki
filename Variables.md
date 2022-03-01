@@ -1,6 +1,6 @@
-# Description des variables d'environnement
+# Description des variables d'environnement -Configuration de l'application
 
-# Configuration de l'application
+## Outils de développement
 
 Mode développement, DOIT être à PROD en production
 
