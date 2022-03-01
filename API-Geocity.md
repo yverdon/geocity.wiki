@@ -5,7 +5,7 @@
 
 # Authentification
 
-**Seuls les réseaux et les ip autorisées peuvent accéder à l'API. Ceci doit être configuré par l'administrateur de la plateforme.**
+**:warning: Seuls les réseaux et les ip autorisées peuvent accéder à l'API. Ceci doit être configuré par l'administrateur de la plateforme.**
 
 **L’authentification par les logiciels clients peut se faire selon les protocoles suivants:**
 * [oAuth2](https://github.com/yverdon/geocity/wiki/OAuth-configuration)
