@@ -1,4 +1,4 @@
-# Administrateur
+# ✏️ Administrateur
 
 ## À quoi correspond le rôle intégrateur ?
 Un administrateur sera capable de voir tout ce qui existe dans l'application.
