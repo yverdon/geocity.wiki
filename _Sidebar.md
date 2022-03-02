@@ -1,5 +1,5 @@
   * [Home](./home)
-  * [Guide de l'administrateur](./Administrateur)
+  * [✏️  Guide de l'administrateur](./Administrateur)
   * [Guide de l'intégrateur](./Integrateur)
   * [Génération de documents](./configuration-de-la-génération-de-documents-pdf)
   * [Guide de l'utilisateur](./Guide-d'utilisateur)
