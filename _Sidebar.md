@@ -10,7 +10,7 @@
   * [🔐 Configuration oAuth](./OAuth-configuration)
   * [🌐 API](./API-Geocity)
   * [🛠️Variables d'environnement](./Variables)
-  * [🏭 Architecture](./architecture)
+  * [Architecture](./architecture)
 
 
 
