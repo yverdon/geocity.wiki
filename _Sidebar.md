@@ -8,7 +8,7 @@
   * [Flux d'un permis](./permits)
   * [Guide du validateur](./validateur)
   * [🔐 Configuration oAuth](./OAuth-configuration)
-  * [API](./API-Geocity)
+  * [🌐 API](./API-Geocity)
   * [🛠️Variables d'environnement](./Variables)
   * [Architecture](./architecture)
 
