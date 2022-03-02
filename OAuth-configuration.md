@@ -1,3 +1,5 @@
+# 🔐 OAuth configuration
+
 # oAuth with QGIS
 
 ## Register an external application
