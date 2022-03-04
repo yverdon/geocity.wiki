@@ -18,7 +18,7 @@
 
 Pour accéder aux données de l'API à l'aide d'un token, il suffit de le définir dans le header de la requête:
 
-`curl -X GET http://localhost:9095/wfs3/collections/permits -H 'Authorization: Token 9944b09199c62bcf9418ad846dd0e4bbdfc6ee4b'`
+`curl -X GET http://localhost:9095/rest/permits/ -H 'Authorization: Token 9944b09199c62bcf9418ad846dd0e4bbdfc6ee4b'`
 
 Dans les préférences de QGIS (/Options/Authentification 🔒) nous suggérons définir geocity comme ID de la configuration oAuth afin d'assurer une compatibilité immédiate avec les projets d'exemple en cas de besoin ultérieur
 
