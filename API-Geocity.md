@@ -14,11 +14,11 @@
 * [Authentification par Token](https://www.django-rest-framework.org/api-guide/authentication/#tokenauthentication) si activé par l'administrateur de la solution dans les [variables d'environnement :wrench:](https://github.com/yverdon/geocity/wiki/OAuth-configuration) via la variable 
 `DRF_ALLOW_TOKENAUTHENTICATION=True`
 
-**Une fois cette fonctionnalité activée les token sont gérés dans l'interface d'administration**
+**Une fois cette fonctionnalité activée les tokens sont gérés dans l'interface d'administration**
 
-Pour accéder aux données de l'API à l'aide d'un token, il suffit de le définir dans le header de la requête, d'après l'exemple DRF:
+Pour accéder aux données de l'API à l'aide d'un token, il suffit de le définir dans le header de la requête:
 
-`curl -X GET http://127.0.0.1:8000/api/example/ -H 'Authorization: Token 9944b09199c62bcf9418ad846dd0e4bbdfc6ee4b'`
+`curl -X GET http://localhost:9095/wfs3/collections/permits -H 'Authorization: Token 9944b09199c62bcf9418ad846dd0e4bbdfc6ee4b'`
 
 Dans les préférences de QGIS (/Options/Authentification 🔒) nous suggérons définir geocity comme ID de la configuration oAuth afin d'assurer une compatibilité immédiate avec les projets d'exemple en cas de besoin ultérieur
 
