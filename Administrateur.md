@@ -24,6 +24,9 @@ Il faut en premier lieu définir un nom de groupe intégrateur, pour mieux se re
 * Domaine d'emails visibles pour l'intégrateur: _ecublens.ch_
 * Emails complets visibles pour l'intégrateur: _prenom.nom@gmail.com_
 
+Permissions des groupes pouvant être définies par l'intégrateur
+
+
 **Utilisateur**
 L'administrateur ne donne des droits qu'à l'intégrateur. L'intégrateur donne les droits spécifiques ensuite.
 
