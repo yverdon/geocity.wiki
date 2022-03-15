@@ -26,10 +26,10 @@ Il faut en premier lieu définir un nom de groupe intégrateur, pour mieux se re
 
 ## Permissions des groupes pouvant être définies par l'intégrateur
 
-**Traiter les demandes de permis:** permet au membre de groupe de saisir des informations à l'étape "traitement" et de changer le status de la demande
-**Classer les demandes de permis:** approuver/refuser de façon définitive une demande en tant que pilote
-**Valider les demandes de permis:** approuver/refuser une demande en tant que validateur
-**Éditer les demandes de permis:** modifier une demande de permis, tant qu'elle n'est pas approuvée/refusée de façon définitive
+1. **Traiter les demandes de permis:** permet au membre de groupe de saisir des informations à l'étape "traitement" et de changer le status de la demande
+1. **Classer les demandes de permis:** approuver/refuser de façon définitive une demande en tant que pilote
+1. **Valider les demandes de permis:** approuver/refuser une demande en tant que validateur
+1. **Éditer les demandes de permis:** modifier une demande de permis, tant qu'elle n'est pas approuvée/refusée de façon définitive
 
 **Utilisateur**
 L'administrateur ne donne des droits qu'à l'intégrateur. L'intégrateur donne les droits spécifiques ensuite.
