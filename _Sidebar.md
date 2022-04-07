@@ -1,4 +1,4 @@
-  * [Home](./home)
+  * [🏠 Home](./home)
   * [✏️  Guide de l'administrateur](./Administrateur)
   * [:information_desk_person:  Les rôles dans Geocity](./Roles)
   * [Guide de l'intégrateur](./Integrateur)
