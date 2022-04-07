@@ -6,7 +6,7 @@
   * [Guide de l'utilisateur](./Guide-d'utilisateur)
   * [Guide du pilote](./pilote)
   * [Guide du validateur](./validateur)
-  * [Flux d'un permis](./permits)
+  * [⚡ Flux d'un permis](./permits)
   * [🕐 Prolongations](./Prolongations)
   * [✔️ Guide du validateur](./validateur)
   * [🔐 Configuration oAuth](./OAuth-configuration)
