@@ -5,7 +5,7 @@
   * [📰 Génération de documents](./configuration-de-la-génération-de-documents-pdf)
   * [🚶 Guide de l'utilisateur](./Guide-d'utilisateur)
   * [Guide du pilote](./pilote)
-  * [Guide du validateur](./validateur)
+  * [✔️ Guide du validateur](./validateur)
   * [⚡ Flux d'un permis](./permits)
   * [🕐 Prolongations](./Prolongations)
   * [🔐 Configuration oAuth](./OAuth-configuration)
