@@ -3,7 +3,7 @@
   * [:information_desk_person:  Les rôles dans Geocity](./Roles)
   * [🔑 Guide de l'administrateur](./Administrateur)
   * [🛠️ Guide de l'intégrateur](./Integrateur)
-  * [Guide du pilote](./pilote)
+  * [😵 Guide du pilote](./pilote)
   * [✔️ Guide du validateur](./validateur)
   * [⚡ Flux d'un permis](./permits)
   * [📰 Génération de documents](./configuration-de-la-génération-de-documents-pdf)
