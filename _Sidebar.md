@@ -1,7 +1,7 @@
   * [🏠 Home](./home)
+  * [:information_desk_person:  Les rôles dans Geocity](./Roles)
   * [🛠️ 🔑 Guide de l'administrateur](./Administrateur)
   * [🛠️ 🔑 Guide de l'intégrateur](./Integrateur)
-  * [:information_desk_person:  Les rôles dans Geocity](./Roles)
   * [📰 Génération de documents](./configuration-de-la-génération-de-documents-pdf)
   * [🚶 Guide de l'utilisateur](./Guide-d'utilisateur)
   * [Guide du pilote](./pilote)
