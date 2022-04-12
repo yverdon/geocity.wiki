@@ -16,7 +16,13 @@ Pour les demandes avec période temporelle, il est possible de définir un déla
 
 ## Déclenchement des notifications de rappel
 
-À rédiger
+
+Afin de gérer les tâches planifiées nous utilisons l'extension (https://github.com/Tivix/django-cron). Le script à exécuter est défini dans le fichier permits/cron.py
+
+Afin de le faire fonctionner sur une instance, modifier la ligne suivante selon l'exemple et ajouter le au crontab:
+
+*/10 * * * * <path_to_manage.py>/manage.py runcrons >/dev/null 2>&1
+
 
 ## Tests des tâches automatiques:
 
