@@ -167,7 +167,7 @@ Pour ajouter plusieurs types de contact dans un seul objet, il faut créer plusi
 
 À l’étape **1.4 Configurations type-objet-entité administrative** Je peux cocher "demandes anonymes uniquement"
 
-La demande anonyme est alors directement accessible à l'adresse [suivante](https://geocity.ch/anonymous/?entityfilter=tag&typefilter=tag)
+La demande anonyme est alors directement accessible à l'adresse https://geocity.ch/anonymous/?entityfilter=tag&typefilter=tag
 
 
 
