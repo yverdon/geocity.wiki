@@ -159,7 +159,14 @@ Pour ajouter plusieurs types de contact dans un seul objet, il faut créer plusi
 * https://geocity.ch/?entityfilter=yverdon Entité à configurer au point 1.1
 * https://geocity.ch/?typefilter=stationnement Type à configurer au point 1.2
 
----
+### 6 Demandes anonymes
+
+À l'étape **1.1 Configuration des entité administrative**, en haut à droit de la page, presser sur le bouton "créer un utilisateur anonyme".
+
+**À l’étape 1.4 Configurations type-objet-entité administrative** Je peux cocher "demandes anonymes uniquement"
+
+
+
 
 ## Création d'un compte intégrateur admin
 
