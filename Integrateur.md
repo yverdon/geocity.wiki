@@ -142,9 +142,12 @@ Permets de créer des champs à ajouter dans les formulaires (`triplets`) souhai
 
 #### Configurations spécifiques par types de champs
 
-Champs de type adresse:
+**Champs de type adresse:**
 - Stocker la géométrie de l'adresse dans la table géométrique: génère une géométrie à l'aide de l'API Swisstopo et la stocke comme si l'utilisateur avait saisi un point
 - Filtre additionnel pour la recherche d'adresse: permet de filtrer les résultats de la recherche d'adresse dans l'API Swisstopp
+
+![image](https://user-images.githubusercontent.com/3356536/166627973-dff3b0a8-3121-4b23-86b4-2ff88664b368.png)
+
 
 ### 1.6 Configuration des contacts
 
