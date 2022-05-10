@@ -98,7 +98,7 @@ Les objets ont besoin d'un :
 
 ### 1.4 Configurations type-objet-entité administrative
 
-Cette étape correspond à l'association du **type ** de l'**objet ** et de l'**entité administrative**. Exemple `Construction de piscine sur Yverdon`. Cette étape comporte également le nom de `triplet`.
+Cette étape correspond à l'association du **type** de l'**objet** et de l'**entité administrative**. Exemple `Construction de piscine sur Yverdon`. Cette étape comporte également le nom de `triplet`.
 
 C'est lors de cette étape qu'on définit réellement le contenu du formulaire.
 
@@ -142,12 +142,19 @@ Permets de créer des champs à ajouter dans les formulaires (`triplets`) souhai
 
 #### Configurations spécifiques par types de champs
 
-**Champs de type adresse:**
-- Stocker la géométrie de l'adresse dans la table géométrique: génère une géométrie à l'aide de l'API Swisstopo et la stocke comme si l'utilisateur avait saisi un point
-- Filtre additionnel pour la recherche d'adresse: permet de filtrer les résultats de la recherche d'adresse dans l'API Swisstopp
-
-![image](https://user-images.githubusercontent.com/3356536/166627973-dff3b0a8-3121-4b23-86b4-2ff88664b368.png)
-
+* Adresse
+  * Stockage des coordonnées l'adresse dans la table géométrique: génère une géométrie à l'aide de l'API Swisstopo et la stocke comme si l'utilisateur avait saisi un point
+  * Filtre additionnel pour la recherche d'adresse: permet de filtrer les résultats de la recherche d'adresse dans l'API Swisstopo
+* Case à cocher
+  * Envoi d'un email à des services à notifier si la case est cochée
+* Choix multiple/simple
+  * Valeurs à choix
+* Fichier à télécharger
+  * Fichier à télécharger
+* Texte
+  * Nombre de lignes
+* Regex
+  * Pattern
 
 ### 1.6 Configuration des contacts
 
