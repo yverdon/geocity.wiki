@@ -1,6 +1,6 @@
 # ✏️ Administrateur
 
-## À quoi correspond le rôle intégrateur ?
+## À quoi correspond le rôle administrateur ?
 Un administrateur sera capable de voir tout ce qui existe dans l'application.
 
 ## Guide d'utilisation du rôle administrateur
