@@ -1,17 +1,17 @@
   * [🏠 Home](./home)
   * [🚶 Guide de l'utilisateur](./Guide-utilisateur)
-  * [:information_desk_person:  Les rôles dans Geocity](./Roles)
+  * [:information_desk_person:  Les rôles dans Geocity](./Rôles)
   * [🔑 Guide de l'administrateur](./Administrateur)
-  * [🛠️ Guide de l'intégrateur](./Integrateur)
-  * [😵 Guide du pilote](./pilote)
-  * [✔️ Guide du validateur](./validateur)
+  * [🛠️ Guide de l'intégrateur](./Intégrateur)
+  * [😵 Guide du pilote](./Pilote)
+  * [✔️ Guide du validateur](./Validateur)
   * [⚡ Flux d'un permis](./permits)
   * [📰 Génération de documents](./configuration-de-la-génération-de-documents-pdf)
   * [🕐 Prolongations](./Prolongations)
   * [🔐 Configuration oAuth](./OAuth-configuration)
   * [🌐 API](./API-Geocity)
   * [🛠️ Variables d'environnement](./Variables)
-  * [🏭 Architecture](./architecture)
+  * [🏭 Architecture](./Architecture)
 
 
 
