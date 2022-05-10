@@ -6,7 +6,7 @@ Le rôle `intégrateur` s'apparente à un rôle d'administrateur, la différence
 
 ## Guide d'utilisation du rôle intégrateur
 
-Se connecter à l'`interface d'administration Geocity` en mettant `/admin` derrièrel'URL du site.
+Se connecter à l'interface d'administration de Geocity via le menu en haut à droite ou en mettant `/admin` derrière l'URL du site https://geocity.ch/admin.
 
 Voici les différentes étapes pour avoir une `entité administrative` prête à l'usage.
 
