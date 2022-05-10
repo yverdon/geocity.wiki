@@ -6,7 +6,7 @@ Un administrateur sera capable de voir tout ce qui existe dans l'application.
 
 ## Guide d'utilisation du rôle administrateur
 
-Se connecter à l'interface d'administration via le menu en haut à droite ou en mettant `/admin` derrière l'URL du site https://geocity.ch/admin.
+Se connecter à l'interface d'administration de Geocity via le menu en haut à droite ou en mettant `/admin` derrière l'URL du site https://geocity.ch/admin.
 
 **Groupes**
 
