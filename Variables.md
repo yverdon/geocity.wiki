@@ -140,6 +140,8 @@ Lock out by combination of ip AND User
 
 `AXES_LOCK_OUT_BY_COMBINATION_USER_AND_IP=True`
 
+Number of hours of inactivity after which old failed login attempts will be cleared
+
 `AXES_COOLOFF_TIME=2`
 
 Limit requests on DRF. Note that this might impact the print service!
