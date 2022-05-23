@@ -222,3 +222,7 @@ Cocher `Statut équipe` afin de lui fournir l'accès à l'`interface d'administr
   * Groupes : Ajouter le groupe `intégrateur admin`
   * Statut équipe : Cocher
 ***
+
+https://user-images.githubusercontent.com/36194606/169834557-d8e74be5-bf88-4439-887c-44f295b7d687.mp4
+
+
