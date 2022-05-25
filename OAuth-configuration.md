@@ -10,7 +10,7 @@
   - Client secret -> **Keep it**, you will need it later
   - Client type : Confidential
   - Authorization grant type : Authorization code
-  - Redirect uris : <http://127.0.0.1:7070/>
+  - Redirect uris : <http://127.0.0.1:8080/>
   - Algorithm : HMAC with SHA-2 256
 
 ## Connect to the new external application with QGIS
@@ -24,8 +24,11 @@
     - Set the request URL (example <https://geocity.ch/oauth/authorize/>)
     - Set the token URL (example <https://geocity.ch/oauth/token/>) **Note the trailing `/`**
     - Set the refresh token URL (example <https://geocity.ch/oauth/token/>)
+    - Set the port for redirect URL to 8080
     - Set the client ID
     - Set the client secret
+![image](https://user-images.githubusercontent.com/36194606/170271882-3bd783d6-0c28-4512-8812-c1ee7e048691.png)
+
 - Connect to this server
   - A new web page will open and will ask
     - To login to Geocity
