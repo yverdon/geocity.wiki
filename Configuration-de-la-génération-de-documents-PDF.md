@@ -154,4 +154,4 @@ map_get(
 )
 ```
 
-⚠️ Mais comme mentionné précédemment cette façon de faire n'est pas recommandée, il est préférable d'utiliser les [fonctions de rendu des attributs de l'API Geocity](#fonctions-de-rendu-des-attributs-de-l'api-geocity).
+⚠️ Mais comme mentionné précédemment cette façon de faire n'est pas recommandée, il est préférable d'utiliser les [fonctions de rendu des attributs de l'API Geocity](#fonctions-de-rendu-des-attributs-de-lapi-geocity).
