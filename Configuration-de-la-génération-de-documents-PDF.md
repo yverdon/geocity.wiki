@@ -91,23 +91,20 @@ Ceci implique qu'il faut conserver le projet en local (!) pour soumettre de nouv
 
 ### Fonctions de rendu des attributs de l'API Geocity
 
-L'API de Geocity, de part la nature souple et générique de la solution, contient des champs dont le contenu se trouve sous la forme de données JSON à plusieurs niveaux. 
-
-Vous pouvez utiliser les fonctions classiques de QGIS afin de configurer un modèle d'impression mais cette solution prend du temps et vous exposez vos modèles à des problèmes en cas d'évolution de la structure de l'API.
+L'API de Geocity, de part la nature souple et générique de la solution, contient des champs dont le contenu se trouve sous la forme de données JSON à plusieurs niveaux.
 
 🚀 Afin de simplifier la mise en page, des expressions QGIS additionnelles ont été écrites pour Geocity. Pour les rendre disponibles, il faut ajouter [ce fichier](https://github.com/yverdon/geocity/blob/main/qgisserver/plugins/geocity_expressions/geocity_expressions.py) dans votre profil utilisateur 
-
-📢  QGIS. Utiliser ces fonctions vous évitera un laborieux travail d'adaptation en cas de modification de l'API
+ QGIS. Utiliser ces fonctions vous évitera un laborieux travail d'adaptation en cas de modification de l'API
 
 Vous verrez alors apparaît un groupe de fonctions "*Geocity*" dans votre instance de QGIS.
 
-⚠️ Ne modifiez pas ces fonctions localement car ces changements ne sont pas reflétés dans le serveur d'impression. En cas de modifications intéressantes pour le projet, merci de réaliser une PR.
+⚠️ Ne modifiez pas ces fonctions localement car ces changements ne sont pas reflétés dans le serveur d'impression. En cas de modifications intéressantes pour le projet, merci de réaliser une [PR](https://github.com/yverdon/geocity/pulls).
 
-📢  Ces fonctions retournent du code html. Afin que celui-ci soit rendu correctement, il faut activer la case "Rendu en HTML" de l'object concerné dans le gestionnaire d'impression
+📢 Ces fonctions retournent du code HTML. Afin que celui-ci soit rendu correctement, il faut activer la case "Rendu en HTML" de l'objet concerné dans le gestionnaire d'impression.
 
-📢  Les objets de type label ne supportent actuellement pas la gestion des saut de page lors de la génération d'Atlas. Une solution imparfaite est d'utiliser des tableaux, mais ce n'est pas parfait. Une amélioration de QGIS server sera proposées ultérieurement pour régler ce point.
+📢 Les objets de type label ne supportent actuellement pas la gestion des saut de page lors de la génération d'atlas. Une solution de contournement est d'utiliser des tableaux, mais ce n'est pas parfait. Une amélioration de QGIS Server sera proposées ultérieurement pour régler ce point.
 
-📢  La police par défaut est actuellement le Time new Roman, de nouvelles polices seront ajoutées par la suite
+📢 La police par défaut est actuellement le Time New Roman, de nouvelles polices seront ajoutées par la suite.
 
 #### Auteur de la demande
 
@@ -136,3 +133,25 @@ Fonction `get_permit_amend_properties()`
 Fonction `get_permit_validations()`
 
 Si aucun paramètre n'est passé à la fonction `get_permit_validations()` celle-ci retourne l'entier des contacts
+
+### Afficher des attributs spécifiques
+
+⚠️ Vous pouvez utiliser les fonctions classiques de QGIS afin de configurer un modèle d'impression mais cette solution prend du temps et vous exposez vos modèles à des problèmes en cas d'évolution de la structure de l'API.
+
+Admettons avoir un formulaire de type "Stationnement" avec comme objet "Réservation places de parc" et vouloir afficher le champs "Motif de la réservation", il faudrait utiliser l'expression QGIS suivante:
+
+```
+map_get(
+  json_to_map(
+    to_json(
+      map_get(
+        json_to_map("request_properties"),
+        'Réservation places de parc (Stationnement)'
+      )
+    )
+  ),
+  'Motif de la réservation'
+)
+```
+
+⚠️ Mais comme mentionné précédemment cette façon de faire n'est pas recommandée, il est préférable d'utiliser les [fonctions de rendu des attributs de l'API Geocity](#fonctions-de-rendu-des-attributs-de-l'api-geocity).
