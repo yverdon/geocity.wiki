@@ -113,7 +113,8 @@ C'est lors de cette étape qu'on définit réellement le contenu du formulaire.
 * Planning et localisation
   * Type de géométrie autorisés : Les différents types de géométries attendus, aucune géométrie est obligatoire mais ils peuvent également tous être sélectionnés
   * Avec période de temps : Permets de choisir la date de début et fin pour la demande de travaux
-  * Délai de commencement: date minimum autorisée en jours. Peut-être négative afin d'autoriser des demandes retroactives
+  * Délai de commencement : Nombre de jours, peut-être négatif afin d'autoriser des demandes rétroactives
+  * Si le triplet peut avoir plusieurs plages, le requérant voit un nouveau bouton dans le formulaire pour en ajouter
 * Directive 
   * Directive : Fichier **PDF**, dans lequel se trouvent toutes les directives correspondant au triplet
   * Description de la directive : Une brève description sur la directive
