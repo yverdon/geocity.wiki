@@ -111,10 +111,10 @@ C'est lors de cette étape qu'on définit réellement le contenu du formulaire.
   * Public : Permets de choisir entre montrer à tout le monde, ou à certains utilisateurs/groupes qui auraient la permission de le voir. **Le groupe doit posséder la permission "Voir les demandes d'accès restreint"**
   * Demande soumise à des frais : Permets de rendre la demande payante
 * Planning et localisation
+  * Peut avoir plusieurs plages : Si coché, le requérant voit un nouveau bouton dans le formulaire pour ajouter une nouvelle plage
   * Type de géométrie autorisés : Les différents types de géométries attendus, aucune géométrie est obligatoire mais ils peuvent également tous être sélectionnés
   * Avec période de temps : Permets de choisir la date de début et fin pour la demande de travaux
   * Délai de commencement : Nombre de jours, peut-être négatif afin d'autoriser des demandes rétroactives
-  * Peut avoir plusieurs plages : Si coché, le requérant voit un nouveau bouton dans le formulaire pour ajouter une nouvelle plage
 * Directive 
   * Directive : Fichier **PDF**, dans lequel se trouvent toutes les directives correspondant au triplet
   * Description de la directive : Une brève description sur la directive
