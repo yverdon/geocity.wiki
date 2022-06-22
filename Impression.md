@@ -11,3 +11,4 @@
 * Créer un modèles d'impression en utilisant la couche ```permits``` comme couche de couverture
 
 * Enregistrer le projet
+* Charger le projet dans le bloc map de l'interface d'admninistration
