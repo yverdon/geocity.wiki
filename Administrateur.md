@@ -49,3 +49,15 @@ Pour gérer certains aspects de la configuration
 **TOTP devices**
 Supprimer le user pour remettre à zéro l'accès 2FA (exemple: un utilisateur à perdu sa configuration de double authentification)
 
+## Outils d'administration et de gestion
+
+Plusieurs scripts de gestion sont à disposition et s'utilisent avec la commande 
+
+```docker-compose exec web python manage.py <nom_de_la_commande>```
+
+Commandes:
+- ```cleanup_anonymous_requests``` : suppression des demandes anonymes restées à l'état de brouillon
+- ```create_anonymous_users```: création de l'utilisateur anonyme pour une entité administrative données
+- ```fixturize_demo```: création des données de démonstration / développpement ⚠️ NE JAMAIS LANCER CETTE COMMANDE EN PRODUCTION ⚠️ 
+- ```update_integrator_permissions```: mise à jour des permissions des intégrateurs existants, à utiliser en cas de modification de cette liste dans le code du projet
+
