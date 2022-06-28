@@ -4,6 +4,8 @@
 
 ## Bloc "carte"
 
+Prérequis: avoir configuré une connexion, obligatoirement nommée geocity dans le gestionnaire de connexion de QGIS [Configuration QGIS oAuth](https://github.com/yverdon/geocity/wiki/OAuth-configuration)
+
 * Dans QGIS 3.22, ajouter les données de l'api WFS3 ```/wfs3``` avec authentification **(authcfg=xxxx)**
 
 * Ajouter toutes les autres sources OGC publiques souhaitées (WMS/WFS/WMTS)
