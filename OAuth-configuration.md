@@ -1,6 +1,6 @@
-# 🔐 OAuth configuration
+# 🔐 Configuration de l'authentification avec OAuth
 
-# oAuth with QGIS
+# oAuth avec QGIS
 
 ## Register an external application
 
@@ -12,6 +12,8 @@
   - Authorization grant type : Authorization code
   - Redirect uris : <http://127.0.0.1:8080/>
   - Algorithm : HMAC with SHA-2 256
+
+⚠️ MAKE S
 
 ## Connect to the new external application with QGIS
 
