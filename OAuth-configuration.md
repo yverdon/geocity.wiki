@@ -2,9 +2,9 @@
 
 # oAuth avec QGIS
 
-## Register an external application
+## Enregister une application externe
 
-- Go to : <https://geocity.ch/oauth/applications/register/>
+- Aller sur : <https://geocity.ch/oauth/applications/register/>
   - Name : `${YOUR_APP_NAME}`
   - Cliend id -> **Keep it**, you will need it later
   - Client secret -> **Keep it**, you will need it later
@@ -13,11 +13,13 @@
   - Redirect uris : <http://127.0.0.1:8080/>
   - Algorithm : HMAC with SHA-2 256
 
-⚠️ MAKE S
+⚠️ ASSUREZ-VOUS QUE VOTRE PAR-FEU EST OUVERT POUR LE PORT DE LA REDIRECTION ⚠️ 
 
-## Connect to the new external application with QGIS
+## Se connecter avec QGIS
 
-- Add a WFS layer
+- Ajouter une couche WFS  
+![image](https://user-images.githubusercontent.com/3356536/176132588-910191a3-ed9d-4351-900c-b41101245a00.png)
+
 - Create a new connection to a server
   - Set a name
   - Set the ressource URL (example <https://geocity.ch/wfs3/>)
