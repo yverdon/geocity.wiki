@@ -31,6 +31,12 @@ Si les données n’apparaissent pas, pensez à contrôler le SCR de la couche e
 
 ![image](https://user-images.githubusercontent.com/3356536/176185101-74627263-1033-4b45-ba54-6f25a979ef50.png)
 
+Pour n'afficher que les entités actives de l'atlas, utiliser l'expression suivante:
+
+` @atlas_pagename =  "permit_request_id" `
+
+![image](https://user-images.githubusercontent.com/3356536/176186870-04bc2822-9185-4a84-a4ba-32affff823e4.png)
+
 
 * Enregistrer le projet
 * Charger le projet dans le bloc map de l'interface d'admninistration et définir le bon nom pour le composeur d'impression
