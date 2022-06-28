@@ -20,10 +20,21 @@
 - Ajouter une couche WFS  
 ![image](https://user-images.githubusercontent.com/3356536/176132588-910191a3-ed9d-4351-900c-b41101245a00.png)
 
-- Create a new connection to a server
-  - Set a name
-  - Set the ressource URL (example <https://geocity.ch/wfs3/>)
-  - Create an OAuth2 authentication
+![image](https://user-images.githubusercontent.com/3356536/176132897-7329ea18-48fb-4567-930c-d989422e38bb.png)
+
+  - Définir un nom
+  - Définir l'URL de la ressource (exemple <https://geocity.ch/wfs3/>). Vous pouvez éventuellement préfiltrer les sources de données par en ajoutant `/?works_object_type=<xxx>` à la fin de l'URL
+
+- Créer une nouvelle configuration d'authentification
+
+![image](https://user-images.githubusercontent.com/3356536/176133503-c6711137-17c9-46d7-a488-3806c1c7ffda.png)
+
+:warning Modifier son ID en geocity sinon l'impression de la carte ne fonctionnera pas :warning
+
+![image](https://user-images.githubusercontent.com/3356536/176133838-9aa76129-8b9f-4582-80a4-19e4fe8362db.png)
+
+
+  - Saisir les informations suivantes
     - Set a description
     - Set the request URL (example <https://geocity.ch/oauth/authorize/>)
     - Set the token URL (example <https://geocity.ch/oauth/token/>) **Note the trailing `/`**
