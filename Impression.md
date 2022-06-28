@@ -4,6 +4,8 @@
 
 ## Bloc "carte"
 
+### Ajouter les données Geocity
+
 
 **Prérequis: avoir configuré une connexion, obligatoirement nommée geocity dans QGIS [Configuration QGIS oAuth](https://github.com/yverdon/geocity/wiki/OAuth-configuration)**
 
