@@ -9,7 +9,12 @@
 
 
 
-* Dans QGIS 3.22, ajouter les données de l'api WFS3 ```/wfs3``` avec authentification **(authcfg=xxxx)**
+* Dans QGIS 3.22, ajouter les données de l'api WFS3 ```/wfs3``` avec authentification **(authcfg=geocity)** et ajouter toutes les couches disponibles en n'oubliant pas de spécifier le SCR de la couche en 2056
+
+![image](https://user-images.githubusercontent.com/3356536/176134808-4e16f2ce-d52d-42c9-a022-2ed3ae77f536.png)
+
+
+
 
 * Ajouter toutes les autres sources OGC publiques souhaitées (WMS/WFS/WMTS)
 
