@@ -27,5 +27,10 @@ Si les données n’apparaissent pas, pensez à contrôler le SCR de la couche e
 
 * Créer un modèles d'impression en utilisant la couche ```permits``` comme couche de couverture de l'atlas
 
+⚠️ **Définir permit_request_id comme nom de la page d'atlas** ⚠️ 
+
+![image](https://user-images.githubusercontent.com/3356536/176185101-74627263-1033-4b45-ba54-6f25a979ef50.png)
+
+
 * Enregistrer le projet
 * Charger le projet dans le bloc map de l'interface d'admninistration et définir le bon nom pour le composeur d'impression
