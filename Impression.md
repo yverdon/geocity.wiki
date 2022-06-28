@@ -11,6 +11,13 @@
 
 * Dans QGIS 3.22, ajouter les données de l'api WFS3 ```/wfs3``` avec authentification **(authcfg=geocity)** et ajouter toutes les couches disponibles en n'oubliant pas de spécifier le SCR de la couche en 2056
 
+**Veillez également à ne PAS cocher la case "Requêter uniquement les entités dans la vue courante"**
+
+![image](https://user-images.githubusercontent.com/3356536/176135638-d2a0b627-21fc-42f8-9315-629b975fc2d5.png)
+
+
+Si les données n’apparaissent pas, pensez à contrôler le SCR de la couche et du projet
+
 ![image](https://user-images.githubusercontent.com/3356536/176134808-4e16f2ce-d52d-42c9-a022-2ed3ae77f536.png)
 
 
