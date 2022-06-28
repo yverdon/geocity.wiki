@@ -29,7 +29,7 @@
 
 ![image](https://user-images.githubusercontent.com/3356536/176133503-c6711137-17c9-46d7-a488-3806c1c7ffda.png)
 
-⚠️  **MODIFIER SONT ID EN** `geocity ` **SINON L'IMPRESSION DE LA CARTE NE FONCTIONNERA PAS** ⚠️ 
+⚠️  **MODIFIER SON ID EN** `geocity ` **SINON L'IMPRESSION DE LA CARTE NE FONCTIONNERA PAS** ⚠️ 
 
 ![image](https://user-images.githubusercontent.com/3356536/176133838-9aa76129-8b9f-4582-80a4-19e4fe8362db.png)
 
