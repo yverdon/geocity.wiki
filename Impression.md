@@ -5,7 +5,7 @@
 ## Bloc "carte"
 
 
-**Prérequis: avoir configuré une connexion, obligatoirement nommée geocity dans le gestionnaire de connexion de QGIS [Configuration QGIS oAuth](https://github.com/yverdon/geocity/wiki/OAuth-configuration)**
+**Prérequis: avoir configuré une connexion, obligatoirement nommée geocity dans QGIS [Configuration QGIS oAuth](https://github.com/yverdon/geocity/wiki/OAuth-configuration)**
 
 
 
