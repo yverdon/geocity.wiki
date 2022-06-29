@@ -8,6 +8,13 @@
 
 ![image](https://user-images.githubusercontent.com/3356536/176357183-98c7a71d-05b8-44ec-b614-58a5166fd174.png)
 
+## Autoriser les groupes à générer des documents
+
+Pour les groupes d'utilisateurs autorisés, ajouter la permission 
+
+_reports | 5.2 Configuration du rapport | Générer des documents pdf_
+
+**Sans ceci, la génération des documents provoquera une erreur lors de l'impression**
 
 
 
