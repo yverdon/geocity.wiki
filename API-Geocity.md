@@ -11,7 +11,9 @@
 
 **L’authentification par les logiciels clients peut se faire selon les protocoles suivants:**
 * [oAuth2](https://github.com/yverdon/geocity/wiki/OAuth-configuration) actif par défaut
-* [Authentification par Token KNOX](https://james1345.github.io/django-rest-knox/) 
+* [Authentification par Token KNOX](https://james1345.github.io/django-rest-knox/)
+
+## Génération et utilisation d'un Token 
 
 L'obtention du Token peut se faire soit par l'API Knox, soit dans l'interface d'administration dans la page de modification de l'utilisateur
 
@@ -23,7 +25,6 @@ Pour accéder aux données de l'API à l'aide d'un token, il suffit de le défin
 
 `curl -X GET http://localhost:9095/rest/permits/ -H 'Authorization: Token 9944b09199c62bcf9418ad846dd0e4bbdfc6ee4b'`
 
-Dans les préférences de QGIS (/Options/Authentification 🔒),  définir geocity comme ID de la configuration oAuth afin d'assurer une compatibilité immédiate avec les projets d'exemple en cas de besoin ultérieur
 
 # Throttling - Limitation du nombre de requêtes autorisées par unité de temps
 
