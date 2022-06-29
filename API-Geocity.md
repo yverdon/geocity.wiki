@@ -7,12 +7,16 @@
 
 # Authentification
 
-**:warning: Seuls les réseaux et les ip autorisées peuvent accéder à l'API. Ceci doit être configuré par l'administrateur de la plateforme dans les variables `IP_WHITELIST `et `NETWORK_WHITELIST`.**
+**:warning: Seuls les réseaux et les ip autorisées peuvent accéder à l'API complète. Ceci doit être configuré par l'administrateur de la plateforme dans les variables `IP_WHITELIST `et `NETWORK_WHITELIST`.**
 
 **L’authentification par les logiciels clients peut se faire selon les protocoles suivants:**
 * [oAuth2](https://github.com/yverdon/geocity/wiki/OAuth-configuration) actif par défaut
-* [Authentification par Token](https://www.django-rest-framework.org/api-guide/authentication/#tokenauthentication) si activé par l'administrateur de la solution dans les [variables d'environnement :wrench:](https://github.com/yverdon/geocity/wiki/OAuth-configuration) via la variable 
-`DRF_ALLOW_TOKENAUTHENTICATION=True`
+* [Authentification par Token KNOX](https://james1345.github.io/django-rest-knox/) 
+
+L'obtention du Token peut se faire soit par l'API Knox, soit dans l'interface d'administration dans la page de modification de l'utilisateur
+
+![image](https://user-images.githubusercontent.com/3356536/176355024-23707249-eaa7-4f84-a91c-7dcab70d8af2.png)
+
 
 **Une fois cette fonctionnalité activée les tokens sont gérés dans l'interface d'administration**
 
