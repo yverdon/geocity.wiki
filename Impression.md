@@ -70,5 +70,26 @@ Ajouter un document enfant
 
 ![image](https://user-images.githubusercontent.com/7092116/176405587-5464a7b0-3b7e-406a-98e8-d0b2470f72eb.png)
 
-## 51 7 Configuration des types de documents
+## 5.1 Configuration des modèles d'impression de rapport
+
+Choisir la taille de la page, les marges, la police et le papier à en-tête
+![image](https://user-images.githubusercontent.com/7092116/176423468-344bad2b-2a5e-4cef-8e42-99b8c2bde6d8.png)
+
+## 5.2 Configuration des rapports
+
+![image](https://user-images.githubusercontent.com/7092116/176424336-b05a1677-06e2-43df-9747-a2e559c7fc93.png)
+
+Sous Sections
+Déterminer l'ordre et la configuration pour:
+* carte
+* Paragraphe libre
+* Contact·s
+* Auteur
+* Détail·s
+* Planning
+* Ligne horizontale
+* Commentaire·s du secrétariat
+* Commentaire·s des services
+* Statut
+
 
