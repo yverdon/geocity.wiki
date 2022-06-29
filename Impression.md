@@ -61,8 +61,14 @@ Pour n'afficher que les entités actives de l'atlas, utiliser l'expression suiva
 ## 1.7 Configuration des types de documents
 + Ajouter 1.7 Configuration des types de documents
 
-Nom
+Ajouter un document parent
 
-Type parent
+![image](https://user-images.githubusercontent.com/7092116/176405384-f2b0ca04-b9f2-4157-8bc0-864e95087cd3.png)
++ Ajouter 1.7 Configuration des types de documents
 
-Objets
+Ajouter un document enfant
+
+![image](https://user-images.githubusercontent.com/7092116/176405587-5464a7b0-3b7e-406a-98e8-d0b2470f72eb.png)
+
+## 51 7 Configuration des types de documents
+
