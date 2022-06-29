@@ -57,4 +57,12 @@ Pour n'afficher que les entités actives de l'atlas, utiliser l'expression suiva
 
 
 * Enregistrer le projet
-* Charger le projet dans le bloc map de l'interface d'admninistration et définir le bon nom pour le composeur d'impression
+* Charger le projet dans le bloc map de l'interface d’administration et définir le bon nom pour le composeur d'impression
+## 1.7 Configuration des types de documents
++ Ajouter 1.7 Configuration des types de documents
+
+Nom
+
+Type parent
+
+Objets
