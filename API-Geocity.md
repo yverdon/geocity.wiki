@@ -17,14 +17,13 @@ L'obtention du Token peut se faire soit par l'API Knox, soit dans l'interface d'
 
 ![image](https://user-images.githubusercontent.com/3356536/176355024-23707249-eaa7-4f84-a91c-7dcab70d8af2.png)
 
-
-**Une fois cette fonctionnalité activée les tokens sont gérés dans l'interface d'administration**
+💡 **Les données accessibles dans l'API sont identiques à celles accessibles dans l'interface pour le même utilisateur. Veillez donc à utiliser pour les tâches de synchronisation, un utilisateur étant membre des bons groupes ainsi que membre d'un groupe integrateur.**
 
 Pour accéder aux données de l'API à l'aide d'un token, il suffit de le définir dans le header de la requête:
 
 `curl -X GET http://localhost:9095/rest/permits/ -H 'Authorization: Token 9944b09199c62bcf9418ad846dd0e4bbdfc6ee4b'`
 
-Dans les préférences de QGIS (/Options/Authentification 🔒) nous suggérons définir geocity comme ID de la configuration oAuth afin d'assurer une compatibilité immédiate avec les projets d'exemple en cas de besoin ultérieur
+Dans les préférences de QGIS (/Options/Authentification 🔒),  définir geocity comme ID de la configuration oAuth afin d'assurer une compatibilité immédiate avec les projets d'exemple en cas de besoin ultérieur
 
 # Throttling - Limitation du nombre de requêtes autorisées par unité de temps
 
