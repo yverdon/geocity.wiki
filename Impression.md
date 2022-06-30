@@ -71,10 +71,11 @@ Choisir la taille de la page, les marges, la police et le papier à en-tête, fo
 
 ![image](https://user-images.githubusercontent.com/7092116/176424336-b05a1677-06e2-43df-9747-a2e559c7fc93.png)
 
-Sous Sections
-Déterminer l'ordre et la configuration pour:
-* carte
-* Paragraphe libre
+## Sections
+
+### carte
+
+### Paragraphe libre
 
 Se référer à la documentation CKEditor: https://ckeditor.com/ 
 
@@ -90,35 +91,35 @@ Exemple pour afficher les noms des types de demande (WOT)
     `{{wot}}`
     `{% endfor %}`
 
-* Statut
+### Statut
 
 À placer de préférence en position 0
 
-* Contact·s
+### Contact·s
 
 Bloc avec les contacts en 2 colonnes
 
-* Auteur
+### Auteur
 
 Bloc avec l'auteur, demi-largeur
 
-* Détail·s
+### Détail·s
 
 Les informations saisies par l'utilisateur à l'étape "détails"
 
-* Planning
+### Planning
 
 La date minimale et maximale de fin
 
-* Ligne horizontale
+### Ligne horizontale
 
 Simple balise `<hr>`
 
-* Commentaire·s du secrétariat
+### Commentaire·s du secrétariat
 
 Les champs génériques de commentaire
 
-* Commentaire·s des services
+### Commentaire·s des services
 
 Les commentaires saisis par les services chargés de la validation lors du processus de circulation
 
