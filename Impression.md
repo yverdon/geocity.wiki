@@ -1,6 +1,5 @@
-⚠️ PAS EN PRODUCTION
 
-# Activation de la gestion et génération des documents 
+# Gestion et génération de documents 
 
 ## Activation du module
 
