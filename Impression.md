@@ -63,7 +63,8 @@ Ajouter un document enfant
 
 ## 5.1 Configuration des modèles d'impression de rapport
 
-Choisir la taille de la page, les marges, la police et le papier à en-tête
+Choisir la taille de la page, les marges, la police et le papier à en-tête, format recommandé PNG.
+
 ![image](https://user-images.githubusercontent.com/7092116/176423468-344bad2b-2a5e-4cef-8e42-99b8c2bde6d8.png)
 
 ## 5.2 Configuration des rapports
