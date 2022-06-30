@@ -75,13 +75,42 @@ Sous Sections
 Déterminer l'ordre et la configuration pour:
 * carte
 * Paragraphe libre
-* Contact·s
-* Auteur
-* Détail·s
-* Planning
-* Ligne horizontale
-* Commentaire·s du secrétariat
-* Commentaire·s des services
+
+Se référer à la documentation CKEditor: https://ckeditor.com/ 
+
 * Statut
+
+À placer de préférence en position 0
+
+* Contact·s
+
+Bloc avec les contacts en 2 colonnes
+
+* Auteur
+
+Bloc avec l'auteur, demi-largeur
+
+* Détail·s
+
+Les informations saisies par l'utilisateur à l'étape "détails"
+
+* Planning
+
+La date minimale et maximale de fin
+
+* Ligne horizontale
+
+Simple balise `<hr>`
+
+* Commentaire·s du secrétariat
+
+Les champs génériques de commentaire
+
+* Commentaire·s des services
+
+Les commentaires saisis par les services chargés de la validation lors du processus de circulation
+
+
+
 
 
