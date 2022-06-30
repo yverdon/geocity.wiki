@@ -78,6 +78,18 @@ Déterminer l'ordre et la configuration pour:
 
 Se référer à la documentation CKEditor: https://ckeditor.com/ 
 
+⚠️ Le langage jinja permet de configurer de façon extrêmement souple et puissante des bloc sur mesure. Néanmoins, en cas de modification du modèle de données Geocity, celà nécessitera des adaptations ⚠️
+
+Se référer à la documentation [JINJA](https://jinja.palletsprojects.com/en/3.1.x/)
+
+Exemple pour afficher les noms des types de demande (WOT)
+
+
+
+`    {% for wot in request_data.properties.permit_request_works_object_types_names.values() %}`
+    `{{wot}}`
+    `{% endfor %}`
+
 * Statut
 
 À placer de préférence en position 0
