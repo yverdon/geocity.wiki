@@ -73,6 +73,8 @@ Choisir la taille de la page, les marges, la police et le papier à en-tête, fo
 
 ## Sections
 
+⚠️ v2.0.0-beta: l'ordre des section doit obligatoirement être introduit manuellement, sinon la section n'est pas sauvée
+
 ### carte
 
 ### Paragraphe libre
