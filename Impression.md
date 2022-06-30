@@ -17,11 +17,35 @@ _reports | 5.2 Configuration du rapport | Générer des documents pdf_
 
 
 
-# Configuration des modèles d'impression
+## 1.7 Configuration des types de documents
++ Ajouter 1.7 Configuration des types de documents
 
-## Bloc "carte"
+Ajouter un document parent
 
-### Ajouter les données Geocity
+![image](https://user-images.githubusercontent.com/7092116/176405384-f2b0ca04-b9f2-4157-8bc0-864e95087cd3.png)
++ Ajouter 1.7 Configuration des types de documents
+
+Ajouter un document enfant
+
+![image](https://user-images.githubusercontent.com/7092116/176405587-5464a7b0-3b7e-406a-98e8-d0b2470f72eb.png)
+
+## 5.1 Configuration des modèles d'impression de rapport
+
+Choisir la taille de la page, les marges, la police et le papier à en-tête, format recommandé PNG.
+
+![image](https://user-images.githubusercontent.com/7092116/176423468-344bad2b-2a5e-4cef-8e42-99b8c2bde6d8.png)
+
+## 5.2 Configuration des rapports
+
+![image](https://user-images.githubusercontent.com/7092116/176424336-b05a1677-06e2-43df-9747-a2e559c7fc93.png)
+
+## Sections
+
+⚠️ v2.0.0-beta: l'ordre des section doit obligatoirement être introduit manuellement, sinon la section n'est pas sauvée
+
+### Bloc "carte"
+
+**Ajouter les données Geocity**
 
 
 **Prérequis: avoir configuré une connexion, obligatoirement nommée geocity dans QGIS [Configuration QGIS oAuth](https://github.com/yverdon/geocity/wiki/OAuth-configuration)**
@@ -49,33 +73,6 @@ Si les données n’apparaissent pas, pensez à contrôler le SCR de la couche e
 
 * Enregistrer le projet
 * Charger le projet dans le bloc map de l'interface d’administration et définir le bon nom pour le composeur d'impression
-## 1.7 Configuration des types de documents
-+ Ajouter 1.7 Configuration des types de documents
-
-Ajouter un document parent
-
-![image](https://user-images.githubusercontent.com/7092116/176405384-f2b0ca04-b9f2-4157-8bc0-864e95087cd3.png)
-+ Ajouter 1.7 Configuration des types de documents
-
-Ajouter un document enfant
-
-![image](https://user-images.githubusercontent.com/7092116/176405587-5464a7b0-3b7e-406a-98e8-d0b2470f72eb.png)
-
-## 5.1 Configuration des modèles d'impression de rapport
-
-Choisir la taille de la page, les marges, la police et le papier à en-tête, format recommandé PNG.
-
-![image](https://user-images.githubusercontent.com/7092116/176423468-344bad2b-2a5e-4cef-8e42-99b8c2bde6d8.png)
-
-## 5.2 Configuration des rapports
-
-![image](https://user-images.githubusercontent.com/7092116/176424336-b05a1677-06e2-43df-9747-a2e559c7fc93.png)
-
-## Sections
-
-⚠️ v2.0.0-beta: l'ordre des section doit obligatoirement être introduit manuellement, sinon la section n'est pas sauvée
-
-### carte
 
 ### Paragraphe libre
 
