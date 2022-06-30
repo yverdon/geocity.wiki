@@ -44,15 +44,7 @@ Si les données n’apparaissent pas, pensez à contrôler le SCR de la couche e
 
 * Créer un modèles d'impression en utilisant la couche ```permits``` comme couche de couverture de l'atlas
 
-⚠️ **Définir permit_request_id comme nom de la page d'atlas** ⚠️ 
-
-![image](https://user-images.githubusercontent.com/3356536/176185101-74627263-1033-4b45-ba54-6f25a979ef50.png)
-
-Pour n'afficher que les entités actives de l'atlas, utiliser l'expression suivante:
-
-` @atlas_pagename =  "permit_request_id" `
-
-![image](https://user-images.githubusercontent.com/3356536/176186870-04bc2822-9185-4a84-a4ba-32affff823e4.png)
+**Il n'est pas nécessaire et pas recommandé d'ajouter des filtre liés à l'entité active de l'atlas cas de toute façon, la génération de la carte filtre les données pour le numéro du permis actif.**
 
 
 * Enregistrer le projet
