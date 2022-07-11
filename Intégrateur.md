@@ -63,6 +63,8 @@ Si un utilisateur perd son téléphone, il est possible de reset le `TOTP device
 
 ### 1.1 Configuration de l'entité administrative (commune, organisation)
 
+:clipboard: Celui-ci doit-être créer par un super user, puis créer le groupe dans le quel il lie l'entité crée, puis revenir sur l'entité afin d'y assigner le nouveau group, en tant que groupe administrateur pour l'entité
+
 L'entité administrative à besoin d'un(e): 
   * Nom: Exemple : `Yverdon-les-Bains - Service des Travaux et Environnement - Permis de fouille`
   * Mots-clés: si un ou plusieurs mots-clefs sont saisis (séparés par des virgules, sans accent ni caractères spéciaux) on peut alors pré-filtrer les entités visibles à partir d'une URL: http://localhost:9095/?filter=monmotclef . Ce filtre disparaît à la fermeture de la session. Exemple: https://geocity.ch/?entityfilter=yverdon pour combiner l'entityfilter et le typefilter https://geocity.ch/?entityfilter=yverdon&typefilter=stationnement
