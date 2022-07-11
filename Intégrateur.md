@@ -63,7 +63,7 @@ Si un utilisateur perd son téléphone, il est possible de reset le `TOTP device
 
 ### 1.1 Configuration de l'entité administrative (commune, organisation)
 
-:clipboard: **Celui-ci doit-être créer par un super user, puis créer le groupe dans le quel il lie l'entité crée, puis revenir sur l'entité afin d'y assigner le nouveau group, en tant que groupe administrateur pour l'entité**
+:clipboard: **Celui-ci doit-être créé par un super user, puis créer le groupe dans le quel il lie l'entité créée, puis revenir sur l'entité afin d'y assigner le nouveau group, en tant que groupe administrateur pour l'entité**
 
 L'entité administrative à besoin d'un(e): 
   * Nom: Exemple : `Yverdon-les-Bains - Service des Travaux et Environnement - Permis de fouille`
