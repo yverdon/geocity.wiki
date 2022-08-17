@@ -7,7 +7,6 @@
   * [✔️ Guide du validateur](./Validateur)
   * [⚡ Flux d'un permis](./permits)
   * [📰 Impression V2](./impression)
-  * [📰 Gestion et Génération de documents](./configuration-de-la-génération-de-documents-pdf)
   * [🕐 Prolongations](./Prolongations)
   * [👁️ Mise en consultation publique](./Consultation-publique)
   * [📂 Archivage](./Archivage)
