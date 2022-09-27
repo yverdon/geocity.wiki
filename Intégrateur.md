@@ -124,14 +124,6 @@ C'est lors de cette étape qu'on définit réellement le contenu du formulaire.
 * Prolongation
   * À compléter...
 
-* QGIS projects
-  * Nom du template d'impression: nom du composeur d'impression tel que définit dans le projet QGIS
-  * Liste des couches à afficher, séparées par les virgules: liste de couches à afficher pour ce modèle
-  * Nom de la couche de couverture: nom de la couche de couverture de l'atlas tel que définit dans le composeur d'impression QGIS
-  * Description: nom du bouton vu dans le backoffice par le secrétariat pour générerer le document
-
-Pour la configuration QGIS: https://github.com/yverdon/geocity/wiki/Configuration-des-modeles-d'impression
-
 
 ### 1.5 Configuration des champs
 
