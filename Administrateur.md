@@ -61,3 +61,4 @@ Commandes:
 - ```fixturize_demo```: création des données de démonstration / développpement ⚠️ NE JAMAIS LANCER CETTE COMMANDE EN PRODUCTION ⚠️ 
 - ```update_integrator_permissions```: mise à jour des permissions des intégrateurs existants, à utiliser en cas de modification de cette liste dans le code du projet
 
+
