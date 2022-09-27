@@ -6,7 +6,7 @@ Le rôle `intégrateur` s'apparente à un rôle d'administrateur, la différence
 
 ## Guide d'utilisation du rôle intégrateur
 
-Se connecter à l'interface d'administration de Geocity via le menu en haut à droite ou en mettant `/admin` derrière l'URL du site https://geocity.ch/admin.
+Se connecter à l'interface d'administration de Geocity via le menu en haut à droite ou en mettant `/admin` derrière l'URL du site https://geocity.ch/admin ou mon-sous-domaine.geocity.ch/admin
 
 Voici les différentes étapes pour avoir une `entité administrative` prête à l'usage.
 
@@ -122,7 +122,7 @@ C'est lors de cette étape qu'on définit réellement le contenu du formulaire.
   * Description de la directive : Une brève description sur la directive
   * Autre information : Les informations complémentaires
 * Prolongation
-  * À compléter...
+  * [Documentation complète](https://github.com/yverdon/geocity/wiki/Prolongations)
 
 
 ### 1.5 Configuration des champs
