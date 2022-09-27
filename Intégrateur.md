@@ -135,22 +135,31 @@ Permets de créer des champs à ajouter dans les formulaires (`triplets`) souhai
 * Type de caractéristique : Le type de donnée à saisir 
 * Obligatoire : Si coché, celui-ci ne peut pas être laissé vide par l'utilisateur final
 * Objets des travaux : Les triplets pour lesquels ces champs apparaîtront
+* Afficher ce champs au grand public si la demande est publique: permet de diffuser la valeur du champs au grand public si l'événement / la demande est rendue publique par le pilote
 
 #### Configurations spécifiques par types de champs
 
 * Adresse
-  * Stockage des coordonnées l'adresse dans la table géométrique: génère une géométrie à l'aide de l'API Swisstopo et la stocke comme si l'utilisateur avait saisi un point
+  * Stockage des coordonnées l'adresse dans la table géométrique: génère une géométrie à l'aide de l'API Swisstopo et la stocke comme si l'utilisateur 
+avait saisi un point
   * Filtre additionnel pour la recherche d'adresse: permet de filtrer les résultats de la recherche d'adresse dans l'API Swisstopo
 * Case à cocher
   * Envoi d'un email à des services à notifier si la case est cochée
 * Choix multiple/simple
   * Valeurs à choix
-* Fichier à télécharger
-  * Fichier à télécharger
+* Fichier: demande à l'utilisateur de fournir un document (pdf/png/jpeg). Les documents PDF sont transformés en format image au chargement.
+* Fichier à télécharger: fichier pouvant être download par l'utilisateur
 * Texte
   * Nombre de lignes
-* Regex
-  * Pattern
+* Nombre: valeurs numériques
+* Text (Regex)
+  * Pattern regex permettant de configurer des critères de validation avancés
+* Titre
+  * Simple texte mis en forme (h3) permettant de séparer visuellement les éléments du formulaire
+
+#### Ordre de champs
+
+L'ordre des champs dans le formulaire peut être définit par glisser-déposer dans la liste
 
 ### 1.6 Configuration des contacts
 
