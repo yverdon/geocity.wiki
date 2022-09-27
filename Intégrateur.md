@@ -172,7 +172,12 @@ Pour ajouter plusieurs types de contact dans un seul objet, il faut créer plusi
 
 ### 2.2 Configuration des champs de traitement des demandes
 
-À cette étape, l'intégrateur peut définir des champs textes qui devront obligatoirement (ou pas) être saisis par le service pilote (secrétariat)
+À cette étape, l'intégrateur peut définir des champs textes qui devront être saisis par le service pilote (secrétariat)
+
+Paramètres:
+* Obligatoire ou facultatif
+* Visible par l'auteur de la demande: apparaît ou pas dans le résumé affiché au requérant
+* Éditable même après classement de la demande: Dans le flux usuel Geocity, une demande est verrouillée après classement. Mais certains champs de traitement peuvent rester modifiable par activation de cette coche.
 
 
 ### 5 Configuration des filtres
@@ -194,36 +199,3 @@ La demande anonyme est alors directement accessible à l'adresse https://geocity
 
 
 
-
-
-## Création d'un compte intégrateur admin
-
-**L'utilisateur qui deviendra `intégrateur admin`, doit posséder un compte avant de suivre cette procédure.**
-
-Pour créer un compte `intégrateur admin`, en premier lieu il faut se rendre sur l'`interface d'administration Geocity` et se connecter avec le compte `administrateur`.
-
-Voici les différentes étapes pour avoir un `intégrateur admin` fonctionnel et prêt à l'usage.
-
-### Groupes
-
-Il est obligatoire de fournir un nom au groupe ainsi que de cocher `Intégrateur (accès à l'admin de django)`
-
-En ce qui concerne le nom, la convention est de commencer par `Integrator` suivi de son `entité administrative`. Exemple `Integrator Yverdon`
-
-Les droits sont ajoutés automatiquement lorsqu'on indique que ce compte est un compte `Intégrateur`
-
-### Utilisateurs
-
-Sélectionner l'utilisateur qui sera `intégrateur admin`.
-Dans la liste des groupes, sélectionner le groupe `intégrateur admin` précédemment créer.
-Cocher `Statut équipe` afin de lui fournir l'accès à l'`interface d'administration Geocity`
-
-### TLDR
-
-* Groupes
-  * Nom : `Integrator nom_de_l'entité_administrative`
-  * Intégrateur (accès à l'admin de django) : Cocher
-* Utilisateurs -> Sélectionner celui qui sera `intégrateur admin`
-  * Groupes : Ajouter le groupe `intégrateur admin`
-  * Statut équipe : Cocher
-***
