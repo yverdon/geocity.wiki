@@ -187,7 +187,7 @@ Paramètres:
 
 Il est possible de combiner les filtres: https://geocity.ch/?entityfilter=yverdon&typefilter=stationnement
 
-### 6 Demandes anonymes
+### 🤿 6 Demandes anonymes
 
 À l'étape **1.1 Configuration des entité administrative**, en haut à droit de la page, presser sur le bouton "Créer un utilisateur anonyme" et définir un tag (p. ex. `entitytag`)
 
