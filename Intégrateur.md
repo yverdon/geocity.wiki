@@ -197,7 +197,7 @@ Il est possible de combiner les filtres: https://geocity.ch/?entityfilter=yverdo
 
 La demande anonyme est alors directement accessible à l'adresse https://geocity.ch/permit-requests/anonymous/?entityfilter=entitytag&typefilter=typetag
 
-**⚠️ Seul un objet par type est supporté pour les demandes anonymes ⚠️ **
+⚠️ **Seul un objet par type est supporté pour les demandes anonymes** ⚠️
 
 
 
