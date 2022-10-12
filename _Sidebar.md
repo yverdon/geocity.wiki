@@ -14,7 +14,7 @@
   * [🌐 API](./API-Geocity)
   * [🛠️ Variables d'environnement](./Variables)
   * [🏭 Architecture](./Architecture)
-  * [🤿 Demandes anonymes](./Anonymous-request)
+
 
 
 
