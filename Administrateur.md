@@ -47,7 +47,7 @@ A supprimer si trop de connection
 Pour gérer certains aspects de la configuration
 
 **TOTP devices**
-Supprimer le user pour remettre à zéro l'accès 2FA (exemple: un utilisateur à perdu sa configuration de double authentification)
+Supprimer le TOTP device de l'utilisateur pour remettre à zéro l'accès 2FA (exemple: un utilisateur à perdu sa configuration de double authentification)
 
 ## Outils d'administration et de gestion
 
