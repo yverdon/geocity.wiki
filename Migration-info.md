@@ -3,6 +3,7 @@
 # Suite à la refonte du modèle de données, les éléments suivants doivent être adaptés pour les utilisateurs de l'API
 
 ## Anciennes URLs:
+
     "events": "https://www.cartoriviera.ch/geocity-test/rest/events/",
     "permits": "https://www.cartoriviera.ch/geocity-test/wfs3/collections/permits/items",
     "permits_point": "https://www.cartoriviera.ch/geocity-test/rest/permits_point/",
