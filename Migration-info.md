@@ -4,12 +4,12 @@
 
 ## Anciennes URLs:
 
-    "events": "https://www.cartoriviera.ch/geocity-test/rest/events/",
-    "permits": "https://www.cartoriviera.ch/geocity-test/wfs3/collections/permits/items",
-    "permits_point": "https://www.cartoriviera.ch/geocity-test/rest/permits_point/",
-    "permits_line": "https://www.cartoriviera.ch/geocity-test/rest/permits_line/",
-    "permits_poly": "https://www.cartoriviera.ch/geocity-test/rest/permits_poly/",
-    "permits_details": "https://www.cartoriviera.ch/geocity-test/rest/permits_details/"
+    "events": "http://localhost:9095/rest/events/",
+    "permits": "http://localhost:9095/wfs3/collections/permits/items",
+    "permits_point": "http://localhost:9095/rest/permits_point/",
+    "permits_line": "http://localhost:9095/rest/permits_line/",
+    "permits_poly": "http://localhost:9095/rest/permits_poly/",
+    "permits_details": "http://localhost:9095/rest/permits_details/"
 
 ## Nouvelles URLs
 
