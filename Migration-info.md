@@ -4,7 +4,6 @@
 
 ## Anciennes URLs:
 
-    "events": "http://localhost:9095/rest/events/",
     "permits": "http://localhost:9095/wfs3/collections/permits/items",
     "permits_point": "http://localhost:9095/rest/permits_point/",
     "permits_line": "http://localhost:9095/rest/permits_line/",
@@ -13,7 +12,6 @@
 
 ## Nouvelles URLs
 
-    "events": "http://localhost:9095/rest/events/",
     "submissions": "http://localhost:9095/wfs3/collections/submissions/items",
     "submissions_point": "http://localhost:9095/rest/submissions_point/",
     "submissions_line": "http://localhost:9095/rest/submissions_line/",
