@@ -20,7 +20,7 @@
     "submissions_poly": "http://localhost:9095/rest/submissions_poly/",
     "submissions_details": "http://localhost:9095/rest/submissions_details/"
 
-## Les filtres sur des différentes URLs sont également modifiées
+## Les filtres sur les URLs sont également modifiés
 
 * `works_object_type` -> `form`
 * `permit_request_id` -> `submission_id`
