@@ -21,12 +21,12 @@
 
 ## Les filtres sur des différentes URLs sont également modifiées
 
-* "works_object_type" -> "form"
-* "permit_request_id" -> "submission_id"
+* `works_object_type` -> `form`
+* `permit_request_id` -> `submission_id`
 
 # Modèles d'impressions 
 
-* Les éventuels modèles d'impression QGIS personnalisées doivent être adaptés en conséquences des modifications listées ci-dessus
+* Les modèles d'impression QGIS personnalisées doivent être adaptés en conséquences des modifications listées ci-dessus
 * Les blocs de paragraphes personnalisés doivent également être adaptés (documentation suivra)
 
 
