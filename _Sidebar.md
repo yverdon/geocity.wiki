@@ -15,7 +15,7 @@
   * [🛠️ Variables d'environnement](./Variables)
   * [🏭 Architecture](./Architecture)
   * [⚠️ Migrations](./Migration-info)
-
+  * [Paiements en ligne](./DRAFT:-Paiement-en-ligne)
 
 
 
