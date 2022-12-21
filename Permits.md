@@ -1,3 +1,3 @@
-# Le flow d'un permit
+# Le fux d'une soumission
 
 [[images/diagram/permits_diagram.PNG]]
