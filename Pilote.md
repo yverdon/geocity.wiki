@@ -1,7 +1,7 @@
 # Pilote
 
 ## À quoi correspond le rôle pilote?
-Un pilote est 
+
 
 ## Guide d'utilisation du rôle pilote
 
