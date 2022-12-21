@@ -5,7 +5,8 @@
 
 À l'étape 1.4, "Modules complémentaires", cocher "Activer la gestion des documents"
 
-![image](https://user-images.githubusercontent.com/3356536/176357183-98c7a71d-05b8-44ec-b614-58a5166fd174.png)
+![image](https://user-images.githubusercontent.com/3356536/208857955-1862f5a5-fd62-4824-8990-60b273b61610.png)
+
 
 ## Autoriser les groupes à générer des documents
 
