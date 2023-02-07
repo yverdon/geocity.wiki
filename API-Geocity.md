@@ -23,7 +23,7 @@ L'obtention du Token peut se faire soit par l'API Knox, soit dans l'interface d'
 
 Pour accéder aux données de l'API à l'aide d'un token, il suffit de le définir dans le header de la requête:
 
-`curl -X GET http://localhost:9095/rest/permits/ -H 'Authorization: Token 9944b09199c62bcf9418ad846dd0e4bbdfc6ee4b'`
+`curl -X GET http://localhost:9095/rest/submissions/ -H 'Authorization: Token 9944b09199c62bcf9418ad846dd0e4bbdfc6ee4b'`
 
 
 # Throttling - Limitation du nombre de requêtes autorisées par unité de temps
@@ -38,15 +38,15 @@ Les limitations se configurent dans les [variables d'environnement :wrench:](htt
 
 [Documentation complète DRF](https://www.django-rest-framework.org/api-guide/throttling/)
 
-# Permit Request List
+# Submission List
 
-## Permit request endpoint Usage:
+## Submission endpoint Usage:
 
-1. `/rest/permits/?permit_request_id=1`
+1. `/rest/submissions/?submission_id=1`
 
-2. `/rest/permits/?works_object_type=1`
+2. `/rest/submissions/?form=1`
 
-3. `/rest/permits/?status=0`
+3. `/rest/submissions/?status=0`
 
 
 ### Notes:
@@ -60,14 +60,14 @@ Les limitations se configurent dans les [variables d'environnement :wrench:](htt
 
 The attributes are the same, but features are filtered out by geometry type
 
-1. Points: `/rest/permits_point/`
+1. Points: `/rest/submissions_point/`
 
-2. Lines: `/rest/permits_line/`
+2. Lines: `/rest/submissions_line/`
 
-3. Polygons: `/rest/permits_polygon/`
+3. Polygons: `/rest/submissions_polygon/`
 
 
-# Permit Request Geo Time List
+# Submission Geo Time List
 
 Cet endpoint retourne les données spatio-temporelles de tous les type de multi-géométries et certaines demandes peuvent être rendues public par le backoffice
 
