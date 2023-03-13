@@ -14,7 +14,6 @@
   * [🌐 API](./API-Geocity)
   * [🛠️ Variables d'environnement](./Variables)
   * [🏭 Architecture](./Architecture)
-  * [⚠️ Migrations](./Migration-info)
   * [💳 Paiements en ligne](./Paiement-en-ligne)
 
 
