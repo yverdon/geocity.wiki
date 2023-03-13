@@ -51,7 +51,7 @@ Supprimer le TOTP device de l'utilisateur pour remettre à zéro l'accès 2FA (e
 
 ## Outils d'administration et de gestion
 
-Plusieurs scripts de gestion sont à disposition et s'utilisent avec la commande 
+### Plusieurs scripts de gestion sont à disposition et s'utilisent avec la commande 
 
 ```docker-compose exec web python manage.py <nom_de_la_commande>```
 
@@ -60,5 +60,12 @@ Commandes:
 - ```create_anonymous_users```: création de l'utilisateur anonyme pour une entité administrative données
 - ```fixturize_demo```: création des données de démonstration / développpement ⚠️ NE JAMAIS LANCER CETTE COMMANDE EN PRODUCTION ⚠️ 
 - ```update_integrator_permissions```: mise à jour des permissions des intégrateurs existants, à utiliser en cas de modification de cette liste dans le code du projet
+
+### Libérer un compte utilisateur bloqué suite à un trop grand nombre de tentatives de connexion
+
+Dans l'interface d'administration, un compte peut être libéré dans la page "Axes attemp". Il suffit de supprimer l'élément bloqué.
+
+![image](https://user-images.githubusercontent.com/3356536/224639534-fca5a598-90b3-4025-bdab-8a55c866922b.png)
+
 
 
