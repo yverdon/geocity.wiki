@@ -3,7 +3,7 @@
 
 ## Activation du module
 
-À l'étape **1.4 Formulaires**, sélectionner un formulaire et se rendre dans "Modules complémentaires", cocher "Activer la gestion des documents"
+À l'étape **1.4 Formulaires**, sélectionner un formulaire et se rendre dans `Modules complémentaires`, cocher `Activer la gestion des documents`
 
 ![image](https://user-images.githubusercontent.com/3356536/208857955-1862f5a5-fd62-4824-8990-60b273b61610.png)
 
@@ -17,10 +17,9 @@ _reports | 3.2 Modèles d'impression | Générer des documents pdf_
 **Sans ceci, la génération des documents provoquera une erreur lors de l'impression**
 
 
-***
 ## Configurer le format de papier
 
-À l'étape **3.1 Formats de papier**, il faut créer le format de papier sur le quel se base les modèles d'impressions.
+À l'étape **3.1 Formats de papier**, il faut créer le format de papier sur le quel se base les modèles d'impression.
 
 ![image](https://user-images.githubusercontent.com/36194606/225248796-bb303277-efa7-49c1-8bb1-3992a7556244.png)
 
@@ -28,27 +27,45 @@ Configuration d'un format de papier :
 * `Nom` : Définit le nom sous le quel sera le format de papier afin de l'assigner a l'étape **3.3 Modèles d'impression**
 * `Largeur` : Largeur de la feuille en mm. (210 pour du A4)
 * `Hauteur` : Hauteur de la feuille en mm. (297 pour du A4)
-* `Marge: haut` : Marge 
-* `Marge: droite` :
-* `Marge: base` :
-* `Marge: gauche` :
-* `Police` :
-* `Taille de la police` :
-* `Taille de la police en-tête et pied de page` :
-* `Papier à en-tête` :
+* `Marge: haut, droite, bas, gauche` : Valeur en pixels. Définit la bordure du document, ainsi que l'espace disponible pour y placer les `En-têtes et pieds de page`
+* `Police` : Définir la police d'écriture, celle-ci doit provenir de [Google Fonts](https://fonts.google.com/)
+* `Taille de la police` : Définit la taille dans tout le document sauf les bordures
+* `Taille de la police en-tête et pied de page` : Définit la taille que dans les bordures
+* `Papier à en-tête` : Image d'arrière plan. Un `PNG` de la même taille que `Largeur` et `Hauteur` peut-être placé. Si aucune image n'est fournie, l'image d'arrière plan sera toute blanche
 
 
+## Définir les formulaires nécessitant un modèle d'impression
+
+Pour chaque **1.4 Formulaires** nécessitant un **3.3 modèle d'impression**, il faut créer un **3.2 Type de document**
+
+![image](https://user-images.githubusercontent.com/36194606/225264559-a929e48d-3b19-4a86-ad88-4ec773fa1afa.png)
+
+Configuration d'un type de document:
+* `Nom` : Définit le nom du type de document. Visible que dans la liste de **3.2 Type de document**. (Afin de simplifier la gestion, reprendre le nom du formulaire)
+* `Formulaires` : Définit le formulaire pour le quel le modèle d'impression va être créer
+* `Type de document`
+  * `Nom `: Définit le nom du type de document. Visible à l'étape **3.3 Modèles d'impression** et par le pilote lorsqu'il sélectionne le document à imprimer. Il est possible de donner plusieurs noms à ce même document en cliquant sur `Ajouter un autre Type de document`. (Afin de simplifier la gestion, reprendre le nom du formulaire)
 
 
+## Création du modèle d'impression
 
+À l'étape **3.3 Modèles d'impression** on lie un **3.2 Type de document** qui fait référence à des **1.4 Formulaires** ainsi qu'un **3.1 Formats de papier** afin de définir les `Paragraphes` et `En-têtes et pieds de page`.
 
+![image](https://user-images.githubusercontent.com/36194606/225268219-a838ea21-7023-407b-b23b-eb8243a51a38.png)
 
-
-
-
+Configuration d'un modèle d'impression:
+* `Nom` : Visible dans la liste de **3.3 Modèles d'impression** et par le pilote lorsqu'il sélectionne le document à imprimer
+* `Format de papier` : Sélectionner le **3.1 Formats de papier** précédemment créé
+* `Types de documents` : Sélectionner les **3.2 Type de document** précédemment créé, afin d'appliquer ce modèle d'impression aux bons formulaires
+* `Visible` : Permet de masquer des modèles d'impression. Cette fonctionnalité est utilisée pour empêcher de générer manuellement les documents liés au paiement.
 
 
 ***
+
+***
+
+***
+# OLD - TO DELETE
 
 
 ## 1.7 Configuration des types de documents
@@ -160,3 +177,5 @@ Les commentaires saisis par les services chargés de la validation lors du proce
 
 
 
+
+***
