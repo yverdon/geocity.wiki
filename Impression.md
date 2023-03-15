@@ -3,7 +3,7 @@
 
 ## Activation du module
 
-À l'étape 1.4, "Modules complémentaires", cocher "Activer la gestion des documents"
+À l'étape **1.4 Formulaires**, sélectionner un formulaire et se rendre dans "Modules complémentaires", cocher "Activer la gestion des documents"
 
 ![image](https://user-images.githubusercontent.com/3356536/208857955-1862f5a5-fd62-4824-8990-60b273b61610.png)
 
@@ -12,10 +12,43 @@
 
 Pour les groupes d'utilisateurs autorisés, ajouter la permission 
 
-_reports | 5.2 Configuration du rapport | Générer des documents pdf_
+_reports | 3.2 Modèles d'impression | Générer des documents pdf_
 
 **Sans ceci, la génération des documents provoquera une erreur lors de l'impression**
 
+
+***
+## Configurer le format de papier
+
+À l'étape **3.1 Formats de papier**, il faut créer le format de papier sur le quel se base les modèles d'impressions.
+
+![image](https://user-images.githubusercontent.com/36194606/225248796-bb303277-efa7-49c1-8bb1-3992a7556244.png)
+
+Configuration d'un format de papier :
+* `Nom` : Définit le nom sous le quel sera le format de papier afin de l'assigner a l'étape **3.3 Modèles d'impression**
+* `Largeur` : Largeur de la feuille en mm. (210 pour du A4)
+* `Hauteur` : Hauteur de la feuille en mm. (297 pour du A4)
+* `Marge: haut` : Marge 
+* `Marge: droite` :
+* `Marge: base` :
+* `Marge: gauche` :
+* `Police` :
+* `Taille de la police` :
+* `Taille de la police en-tête et pied de page` :
+* `Papier à en-tête` :
+
+
+
+
+
+
+
+
+
+
+
+
+***
 
 
 ## 1.7 Configuration des types de documents
