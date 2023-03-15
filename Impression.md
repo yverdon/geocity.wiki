@@ -1,5 +1,6 @@
-
 # Gestion et génération de documents 
+
+![image](https://user-images.githubusercontent.com/36194606/225281302-8fb4319c-3bc9-47e4-b68d-20bf1b10825b.png)
 
 ## Activation du module
 
