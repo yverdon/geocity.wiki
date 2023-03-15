@@ -5,7 +5,7 @@
 
 À l'étape **1.4 Formulaires**, sélectionner un formulaire et se rendre dans `Modules complémentaires`, cocher `Activer la gestion des documents`
 
-![image](https://user-images.githubusercontent.com/3356536/208857955-1862f5a5-fd62-4824-8990-60b273b61610.png)
+![image](https://user-images.githubusercontent.com/36194606/225272952-87793d57-faea-4950-80f2-b4e40b625f14.png)
 
 
 ## Autoriser les groupes à générer des documents
@@ -58,6 +58,11 @@ Configuration d'un modèle d'impression:
 * `Format de papier` : Sélectionner le **3.1 Formats de papier** précédemment créé
 * `Types de documents` : Sélectionner les **3.2 Type de document** précédemment créé, afin d'appliquer ce modèle d'impression aux bons formulaires
 * `Visible` : Permet de masquer des modèles d'impression. Cette fonctionnalité est utilisée pour empêcher de générer manuellement les documents liés au paiement.
+
+
+## Paragraphes du modèle d'impression
+
+## En-têtes et pieds de page du modèle d'impression
 
 
 ***
