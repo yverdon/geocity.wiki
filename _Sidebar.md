@@ -6,7 +6,7 @@
   * [🛠️ Guide de l'intégrateur](./Intégrateur)
   * [🔑 Guide de l'administrateur](./Administrateur)
   * [⚡ Flux d'un permis](./permits)
-  * [📰 Impression V2](./impression)
+  * [📰 Impression](./impression)
   * [🕐 Prolongations](./Prolongations)
   * [👁️ Mise en consultation publique](./Consultation-publique)
   * [📂 Archivage](./Archivage)
