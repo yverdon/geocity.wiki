@@ -64,42 +64,41 @@ Configuration d'un modèle d'impression:
 
 ## Paragraphes du modèle d'impression
 
-## En-têtes et pieds de page du modèle d'impression
+### Carte
 
 
-***
-
-***
-
-***
-# OLD - TO DELETE
+### Paragraphe libre
 
 
-## 1.7 Configuration des types de documents
-+ Ajouter 1.7 Configuration des types de documents
+### Contacts
 
-Ajouter un document parent
 
-![image](https://user-images.githubusercontent.com/7092116/176405384-f2b0ca04-b9f2-4157-8bc0-864e95087cd3.png)
-+ Ajouter 1.7 Configuration des types de documents
+### Auteur
 
-Ajouter un document enfant
 
-![image](https://user-images.githubusercontent.com/7092116/176405587-5464a7b0-3b7e-406a-98e8-d0b2470f72eb.png)
+### Détails
 
-## 5.1 Configuration des modèles d'impression de rapport
 
-Choisir la taille de la page, les marges, la police et le papier à en-tête, format recommandé PNG.
+### Planning
 
-![image](https://user-images.githubusercontent.com/7092116/176423468-344bad2b-2a5e-4cef-8e42-99b8c2bde6d8.png)
 
-## 5.2 Configuration des rapports
+### Ligne horinzitale
 
-![image](https://user-images.githubusercontent.com/7092116/176424336-b05a1677-06e2-43df-9747-a2e559c7fc93.png)
 
-## Sections
+### Commentaires des services
 
-⚠️ v2.0.0-beta: l'ordre des section doit obligatoirement être introduit manuellement, sinon la section n'est pas sauvée
+
+### Commentaires du secrétariat
+
+
+### Statut
+
+
+### Adresse de facturation
+
+
+### Destinataire
+
 
 ### Bloc "carte"
 
@@ -181,8 +180,15 @@ Les champs génériques de commentaire
 Les commentaires saisis par les services chargés de la validation lors du processus de circulation
 
 
+## En-têtes et pieds de page du modèle d'impression
+
+### Numéro de page
 
 
+### Date et heure
 
 
-***
+### Texte libre
+
+
+### Logo
