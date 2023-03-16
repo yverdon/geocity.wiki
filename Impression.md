@@ -3,6 +3,36 @@
 ![modele_impression drawio](https://user-images.githubusercontent.com/3356536/225561333-87a3ba35-8d6d-4efa-b553-69bc8dc92c41.png)
 
 
+## Sommaire
+
+- [Gestion et génération de documents](#gestion-et-génération-de-documents)
+	- [Sommaire](#sommaire)
+	- [Activation du module](#activation-du-module)
+	- [Autoriser les groupes à générer des documents](#autoriser-les-groupes-à-générer-des-documents)
+	- [Configurer le format de papier](#configurer-le-format-de-papier)
+	- [Définir les formulaires nécessitant un modèle d'impression](#définir-les-formulaires-nécessitant-un-modèle-dimpression)
+	- [Création du modèle d'impression](#création-du-modèle-dimpression)
+	- [Paragraphes du modèle d'impression](#paragraphes-du-modèle-dimpression)
+		- [Carte](#carte)
+			- [Configuration d'un projet QGIS](#configuration-dun-projet-qgis)
+		- [Paragraphe libre](#paragraphe-libre)
+		- [Contacts](#contacts)
+		- [Auteur](#auteur)
+		- [Détails](#détails)
+		- [Planning](#planning)
+		- [Ligne horinzitale](#ligne-horinzitale)
+		- [Commentaires des services](#commentaires-des-services)
+		- [Commentaires du secrétariat](#commentaires-du-secrétariat)
+		- [Statut](#statut)
+		- [Adresse de facturation](#adresse-de-facturation)
+		- [Destinataire](#destinataire)
+	- [En-têtes et pieds de page du modèle d'impression](#en-têtes-et-pieds-de-page-du-modèle-dimpression)
+		- [Numéro de page](#numéro-de-page)
+		- [Date et heure](#date-et-heure)
+		- [Texte libre](#texte-libre)
+		- [Logo](#logo)
+
+
 ## Activation du module
 
 À l'étape **1.4 Formulaires**, sélectionner un formulaire et se rendre dans `Modules complémentaires`, cocher `Activer la gestion des documents`
