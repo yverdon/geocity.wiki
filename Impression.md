@@ -302,5 +302,17 @@ Affiche le texte avec la même mise en page que saisie. Ne peut pas contenir de 
 
 ![image](https://user-images.githubusercontent.com/36194606/225587769-1cfdd405-1b27-4db4-9f07-5ef813441ed4.png)
 
+Configuration d'un en-tête et pied de page de type texte libre :
+* `Alignement du texte` : 
+* `Contenu` : 
+
 
 ### Logo
+
+Permet de placer un logo sur la page
+
+![image](https://user-images.githubusercontent.com/36194606/225588448-6032730c-c5fd-4c73-bb46-b942d494fadf.png)
+
+Configuration d'un en-tête et pied de page de type logo :
+* `Logo` : 
+* `Taille` : 
