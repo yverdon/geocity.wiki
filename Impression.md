@@ -153,9 +153,9 @@ Celui-ci utilise :
 ![image](https://user-images.githubusercontent.com/36194606/225587054-adfb8f7c-4080-4619-adaf-9ecc39c9fb61.png)
 
 Configuration d'un paragraphe de type paragraphe libre:
-* `Alignement du texte` : 
-* `Emplacement du bloc` : 
-* `Contenu` : 
+* `Alignement du texte` : Aligner le texte en `justifié`, à `gauche` ou à `droite`
+* `Emplacement du bloc` : Indique si le paragraphe doit utiliser toute la largeur, se trouver que sur la moitié gauche ou la moitié droite
+* `Contenu` : Lieu de saisie pour le texte
 
 Quelques exemples :
 * Afficher le nom des formulaires
@@ -247,10 +247,10 @@ Affiche les informations de la demande à l'étape détails
 ![image](https://user-images.githubusercontent.com/36194606/225584509-672d3006-6852-4ba8-aebf-f345341a3b6d.png)
 
 Configuration d'un paragraphe de type détails:
-* `Afficher le nom du formulaire` : 
-* `Style` : 
-* `Interligne` : 
-* `Nom de champs a masquer` : 
+* `Afficher le nom du formulaire` : Affiche le nom du formulaire au dessus des détails
+* `Style` : Définis le format au quel les `clefs` `valeurs` sont affichés lors de l'impression
+* `Interligne` : Espacement entre les détails, permet de rendre plus lisible 
+* `Nom de champs a masquer` : Permet de masquer certains champs inutiles. Ex: Lien vers des images
 
 
 ### Planning
@@ -297,13 +297,13 @@ Indique le titre du contact, ayant reçu la facturation. (Autre, Entreprise, Pro
 
 ### Destinataire
 
-Texte permettant le publipostage. A placer en tout première place. `Espace vide au dessus` à `40` place le texte correctement pour une taille de police de `12 à 13`
+Destinataire du courrier, se place dans l'encoche de l'enveloppe (publipostage). A placer en tout première place. `Espace vide au dessus` à `40` place le texte correctement pour une taille de police de `12 à 13`
 
 ![image](https://user-images.githubusercontent.com/36194606/225586829-e1811e91-43a3-47ec-a352-9c7d916bff6a.png)
 
 
-Configuration d'un paragraphe de type détails:
-* `Recommandée` : 
+Configuration d'un paragraphe de type destinataire:
+* `Recommandée` : Affiche en gras "RECOMANDEE" en première ligne
 
 
 ## En-têtes et pieds de page du modèle d'impression
