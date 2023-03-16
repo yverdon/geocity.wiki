@@ -64,11 +64,136 @@ Configuration d'un modèle d'impression:
 
 ## Paragraphes du modèle d'impression
 
+Configuration commune à tous les types de paragraphes :
+* `Ordre du paragraphe` : Permet de définir dans quel ordre les paragraphes doivent être placés. Pour ajouter un paragraphe entre 2 éléments, il suffit d'ajouter un numéro compris entre les deux paragraphes pour que tout se mette a jour lors de l'enregistrement
+* `Espace vide au dessus` : Permet de définir en pixel, l'espace vide, relatif au paragraphe précédent
+* `Nouvelle page` : Saut de page, le paragraphe commence sur une nouvelle page
+* `Titre` : Ajoute un titre avant le paragraphe
+* `Taille des titres` : Différents styles de titres, allant de `Titre 1` (plus grand) à `Titre 6` (plus petit)
+
+
 ### Carte
+
+Place une carte avec les points saisis dans la demande
+
+![image](https://user-images.githubusercontent.com/36194606/225572728-fcdfa138-c6af-4ea8-9cf6-00bc6282af55.png)
+
+Configuration d'un paragraphe de type carte :
+* `Fichier QGIS '*.qgs'` : Fichier généré sur QGIS. Un fichier par défaut est fourni si l'utilisateur laisse le champ vide 
+* `Nom du modèle QGIS` : Référence au nom de la couche dans QGIS à afficher lors de l'impression
+
+
+#### Configuration d'un projet QGIS
+
+**Prérequis: avoir configuré une connexion, obligatoirement nommée geocity dans QGIS [Configuration QGIS oAuth](https://github.com/yverdon/geocity/wiki/OAuth-configuration)**
+
+
+
+* Dans QGIS 3.22, ajouter les données de l'api WFS3 ```/wfs3``` avec authentification **(authcfg=geocity)** et ajouter toutes les couches disponibles en n'oubliant pas de spécifier le SCR de la couche en 2056
+
+
+Si les données n’apparaissent pas, pensez à contrôler le SCR de la couche et du projet
+
+![image](https://user-images.githubusercontent.com/3356536/176134808-4e16f2ce-d52d-42c9-a022-2ed3ae77f536.png)
+
+
+**Veillez également à ne PAS cocher la case "Requêter uniquement les entités dans la vue courante"**
+
+![image](https://user-images.githubusercontent.com/3356536/176135638-d2a0b627-21fc-42f8-9315-629b975fc2d5.png)
+
+* Ajouter toutes les autres sources OGC publiques souhaitées (WMS/WFS/WMTS)
+
+* Créer un modèles d'impression en utilisant la couche ```permits``` comme couche de couverture de l'atlas
+
+**Il n'est pas nécessaire et pas recommandé d'ajouter des filtre liés à l'entité active de l'atlas cas de toute façon, la génération de la carte filtre les données pour le numéro du permis actif.**
+
+
+* Enregistrer le projet
+* Charger le projet dans le bloc map de l'interface d’administration et définir le bon nom pour le composeur d'impression
 
 
 ### Paragraphe libre
 
+Permet de saisir du texte libre et d'utiliser des variables contenant les données de la demande ainsi que de l'entité administrative.
+
+Celui-ci utilise :
+* `CKEditor` : voir la [documentation](https://ckeditor.com/docs/).
+* `Jinja` : ⚠️ Le langage jinja permet de configurer de façon extrêmement souple et puissante des bloc sur mesure. Néanmoins, en cas de modification du modèle de données Geocity, celà nécessitera des adaptations ⚠️. Voir la [documentation](https://jinja.palletsprojects.com/en/3.1.x/)
+
+![image](https://user-images.githubusercontent.com/36194606/225578279-b0485efc-8f73-4c48-9b0c-e858521fcdd0.png)
+
+Configuration d'un paragraphe de type paragraphe libre:
+* `Alignement du texte` : 
+* `Emplacement du bloc` : 
+* `Contenu` : 
+
+Quelques exemples :
+* Afficher le nom des formulaires
+> ```python
+> {% for form in request_data.properties.submission_forms_names.values() %}
+> {{form}}
+> {% endfor %}
+> ```
+* Afficher toutes les données disponibles, relatives à la demande
+> ```python
+> {{request_data}}
+> ```
+* Afficher les données des commentaires/champs remplis par l'utilisateur. (Les données sont également présentes au-dessus, mais l'accès y est plus difficile)
+> ```python
+> {{form_data}}
+> ```
+* Afficher le nom court de la demande
+> ```python
+> {{request_data.properties.submission_shortname}}
+> ```
+* Afficher tous les formats de dates
+> ```python
+> {{date}}
+> ```
+* Sélectionner un format de date
+> ```python
+> {{date[0]}}
+> ```
+* Signature centrée, alignement du texte centre (coller ceci après avoir cliquer sur `source`)
+```html
+<table cellspacing="0" style="margin-left:auto; margin-right:auto; text-align:center; width:80%">
+	<tbody>
+	</tbody>
+	<tbody>
+		<tr>
+			<td style="border-bottom:none">&nbsp;</td>
+			<td style="border-bottom:none">Service de ...</td>
+			<td style="border-bottom:none">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border-bottom:none">
+			<p>le ... :</p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+			</td>
+			<td style="border-bottom:none">&nbsp;</td>
+			<td style="border-bottom:none">
+			<p>la ... :</p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="border-bottom:none">Monsieur x</td>
+			<td style="border-bottom:none">&nbsp;</td>
+			<td style="border-bottom:none">Madame x</td>
+		</tr>
+	</tbody>
+</table>
+```
 
 ### Contacts
 
@@ -105,35 +230,12 @@ Configuration d'un modèle d'impression:
 **Ajouter les données Geocity**
 
 
-**Prérequis: avoir configuré une connexion, obligatoirement nommée geocity dans QGIS [Configuration QGIS oAuth](https://github.com/yverdon/geocity/wiki/OAuth-configuration)**
 
-
-
-* Dans QGIS 3.22, ajouter les données de l'api WFS3 ```/wfs3``` avec authentification **(authcfg=geocity)** et ajouter toutes les couches disponibles en n'oubliant pas de spécifier le SCR de la couche en 2056
-
-
-Si les données n’apparaissent pas, pensez à contrôler le SCR de la couche et du projet
-
-![image](https://user-images.githubusercontent.com/3356536/176134808-4e16f2ce-d52d-42c9-a022-2ed3ae77f536.png)
-
-
-**Veillez également à ne PAS cocher la case "Requêter uniquement les entités dans la vue courante"**
-
-![image](https://user-images.githubusercontent.com/3356536/176135638-d2a0b627-21fc-42f8-9315-629b975fc2d5.png)
-
-* Ajouter toutes les autres sources OGC publiques souhaitées (WMS/WFS/WMTS)
-
-* Créer un modèles d'impression en utilisant la couche ```permits``` comme couche de couverture de l'atlas
-
-**Il n'est pas nécessaire et pas recommandé d'ajouter des filtre liés à l'entité active de l'atlas cas de toute façon, la génération de la carte filtre les données pour le numéro du permis actif.**
-
-
-* Enregistrer le projet
-* Charger le projet dans le bloc map de l'interface d’administration et définir le bon nom pour le composeur d'impression
 
 ### Paragraphe libre
 
-Se référer à la documentation CKEditor: https://ckeditor.com/ 
+Permet de saisir du texte libre et d'utiliser des variables contenant les données de la demande ainsi que de l'entité administrative.
+Celui-ci utilise CKEditor, voir la [documentation](https://ckeditor.com/docs/).
 
 ⚠️ Le langage jinja permet de configurer de façon extrêmement souple et puissante des bloc sur mesure. Néanmoins, en cas de modification du modèle de données Geocity, celà nécessitera des adaptations ⚠️
 
