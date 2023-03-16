@@ -1,6 +1,7 @@
 # Gestion et génération de documents 
 
-![image](https://user-images.githubusercontent.com/36194606/225281302-8fb4319c-3bc9-47e4-b68d-20bf1b10825b.png)
+![modele_impression drawio](https://user-images.githubusercontent.com/3356536/225561333-87a3ba35-8d6d-4efa-b553-69bc8dc92c41.png)
+
 
 ## Activation du module
 
