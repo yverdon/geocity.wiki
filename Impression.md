@@ -76,7 +76,7 @@ Configuration commune à tous les types de paragraphes :
 
 Place une carte avec les points saisis dans la demande
 
-![image](https://user-images.githubusercontent.com/36194606/225572728-fcdfa138-c6af-4ea8-9cf6-00bc6282af55.png)
+![image](https://user-images.githubusercontent.com/36194606/225586962-f124956a-5964-45d1-83b6-6fc72206c65b.png)
 
 Configuration d'un paragraphe de type carte :
 * `Fichier QGIS '*.qgs'` : Fichier généré sur QGIS. Un fichier par défaut est fourni si l'utilisateur laisse le champ vide 
@@ -120,7 +120,7 @@ Celui-ci utilise :
 * `CKEditor` : voir la [documentation](https://ckeditor.com/docs/).
 * `Jinja` : ⚠️ Le langage jinja permet de configurer de façon extrêmement souple et puissante des bloc sur mesure. Néanmoins, en cas de modification du modèle de données Geocity, celà nécessitera des adaptations ⚠️. Voir la [documentation](https://jinja.palletsprojects.com/en/3.1.x/)
 
-![image](https://user-images.githubusercontent.com/36194606/225578279-b0485efc-8f73-4c48-9b0c-e858521fcdd0.png)
+![image](https://user-images.githubusercontent.com/36194606/225587054-adfb8f7c-4080-4619-adaf-9ecc39c9fb61.png)
 
 Configuration d'un paragraphe de type paragraphe libre:
 * `Alignement du texte` : 
@@ -146,7 +146,7 @@ Quelques exemples :
 > ```python
 > {{request_data.properties.submission_shortname}}
 > ```
-* Afficher tous les formats de dates
+* Afficher tous les formats de dates (date de la demande)
 > ```python
 > {{date}}
 > ```
@@ -195,102 +195,112 @@ Quelques exemples :
 </table>
 ```
 
+
 ### Contacts
+
+Affiche les contacts renseignés dans la demande
+
+![image](https://user-images.githubusercontent.com/36194606/225584390-2b7249f8-ee35-42a1-8eb8-b8580d147005.png)
 
 
 ### Auteur
+
+Affiche l'auteur de la demande
+
+![image](https://user-images.githubusercontent.com/36194606/225584443-f6f0cbd3-d612-4fe8-bb61-535b2c6662a9.png)
 
 
 ### Détails
 
+Affiche les informations de la demande à l'étape détails
+
+![image](https://user-images.githubusercontent.com/36194606/225584509-672d3006-6852-4ba8-aebf-f345341a3b6d.png)
+
+Configuration d'un paragraphe de type détails:
+* `Afficher le nom du formulaire` : 
+* `Style` : 
+* `Interligne` : 
+* `Nom de champs a masquer` : 
+
 
 ### Planning
+
+Affiche les date de début et de fin de la demande
+
+![image](https://user-images.githubusercontent.com/36194606/225584832-12fd02c8-079c-402c-98c8-6aa9c33e9d97.png)
 
 
 ### Ligne horinzitale
 
+Place une ligne horizontale afin de séparer visuellement 2 paragraphes
+
+![image](https://user-images.githubusercontent.com/36194606/225585541-8f74b8b3-8448-4867-b0e9-a1e2977c4594.png)
+
 
 ### Commentaires des services
+
+Les champs génériques de commentaire
+
+![image](https://user-images.githubusercontent.com/36194606/225585589-fb31d213-4564-4dbc-8531-ccf6b186b9cf.png)
 
 
 ### Commentaires du secrétariat
 
+Les commentaires saisis par les services chargés de la validation lors du processus de circulation
+
+![image](https://user-images.githubusercontent.com/36194606/225585655-e53cd923-d2d0-4489-89f5-ca4eb768278e.png)
+
 
 ### Statut
+
+Affiche le statut actuel de la demande
+
+![image](https://user-images.githubusercontent.com/36194606/225585783-9f27d6c6-f3fa-4a28-8d2b-205fc0812ff9.png)
 
 
 ### Adresse de facturation
 
+Indique le titre du contact, ayant reçu la facturation. (Autre, Entreprise, Propriétaire, etc...)
+
+![image](https://user-images.githubusercontent.com/36194606/225586020-0eed6e60-5feb-42e1-989d-34bcf7c07816.png)
+
 
 ### Destinataire
 
+Texte permettant le publipostage. A placer en tout première place. `Espace vide au dessus` à `40` place le texte correctement pour une taille de police de `12 à 13`
 
-### Bloc "carte"
-
-**Ajouter les données Geocity**
-
+![image](https://user-images.githubusercontent.com/36194606/225586829-e1811e91-43a3-47ec-a352-9c7d916bff6a.png)
 
 
-
-### Paragraphe libre
-
-Permet de saisir du texte libre et d'utiliser des variables contenant les données de la demande ainsi que de l'entité administrative.
-Celui-ci utilise CKEditor, voir la [documentation](https://ckeditor.com/docs/).
-
-⚠️ Le langage jinja permet de configurer de façon extrêmement souple et puissante des bloc sur mesure. Néanmoins, en cas de modification du modèle de données Geocity, celà nécessitera des adaptations ⚠️
-
-Se référer à la documentation [JINJA](https://jinja.palletsprojects.com/en/3.1.x/)
-
-Exemple pour afficher les noms des types de demande (WOT)
-
-
-
-`    {% for wot in request_data.properties.permit_request_works_object_types_names.values() %}`
-    `{{wot}}`
-    `{% endfor %}`
-
-### Statut
-
-À placer de préférence en position 0
-
-### Contact·s
-
-Bloc avec les contacts en 2 colonnes
-
-### Auteur
-
-Bloc avec l'auteur, demi-largeur
-
-### Détail·s
-
-Les informations saisies par l'utilisateur à l'étape "détails"
-
-### Planning
-
-La date minimale et maximale de fin
-
-### Ligne horizontale
-
-Simple balise `<hr>`
-
-### Commentaire·s du secrétariat
-
-Les champs génériques de commentaire
-
-### Commentaire·s des services
-
-Les commentaires saisis par les services chargés de la validation lors du processus de circulation
+Configuration d'un paragraphe de type détails:
+* `Recommandée` : 
 
 
 ## En-têtes et pieds de page du modèle d'impression
 
+Configuration commune à tous les en-têtes et pieds de page :
+* `Page` : 
+* `Emplacement` : 
+
 ### Numéro de page
+
+Affiche le numéro de la page courante
+
+![image](https://user-images.githubusercontent.com/36194606/225587276-fcf28766-748b-4a3e-96da-396c387eb5da.png)
 
 
 ### Date et heure
 
+Affiche la date et heure de l'impression
+
+![image](https://user-images.githubusercontent.com/36194606/225587561-68ff472b-29fb-44fb-ba73-03d9b5ed8195.png)
+
 
 ### Texte libre
+
+Affiche le texte avec la même mise en page que saisie. Ne peut pas contenir de variables
+
+![image](https://user-images.githubusercontent.com/36194606/225587769-1cfdd405-1b27-4db4-9f07-5ef813441ed4.png)
 
 
 ### Logo
