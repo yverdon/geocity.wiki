@@ -2,12 +2,12 @@
 
 # Protocoles
 
-1. REST (geojson), readonly: [DRF](https://www.django-rest-framework.org/)
-1. OGC OAPIF (WFS3), readonly: [consulter la norme](https://ogcapi.ogc.org/)
+1. REST (GeoJSON), readonly: [DRF](https://www.django-rest-framework.org/)
+1. OAPIF (WFS3), readonly: [consulter la norme](https://ogcapi.ogc.org/)
 
 # Authentification
 
-**:warning: Seuls les réseaux et les ip autorisées peuvent accéder à l'API complète. Ceci doit être configuré par l'administrateur de la plateforme dans les variables `IP_WHITELIST `et `NETWORK_WHITELIST`.**
+**:warning: Seuls les réseaux et les ip autorisées peuvent accéder à l'API complète. Ceci doit être configuré par l'administrateur de la plateforme dans les variables `IP_WHITELIST` et `NETWORK_WHITELIST`.**
 
 **L’authentification par les logiciels clients peut se faire selon les protocoles suivants:**
 * [oAuth2](https://github.com/yverdon/geocity/wiki/OAuth-configuration) actif par défaut
