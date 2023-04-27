@@ -189,11 +189,11 @@ Il est possible de combiner les filtres: https://geocity.ch/?entityfilter=yverdo
 
 ### 🤿 6 Demandes anonymes
 
-À l'étape **1.1 Configuration des entité administrative**, en haut à droit de la page, presser sur le bouton "Créer un utilisateur anonyme" et définir un tag (p. ex. `entitytag`)
+À l'étape **1.1 Entités administratives**, en haut à droit de la page, presser sur le bouton "Créer l'utilisateur anonyme" et définir un mot-clé (p. ex. `entitytag`)
 
-À l’étape **1.2 Configuration des types**, définir un tag (de préférence unique), sur le type devant être anonyme (p. ex. `typetag`)
+À l’étape **1.2 Catégories**, définir un mot-clé (de préférence unique), sur la catégorie devant être anonyme (p. ex. `typetag`)
 
-À l’étape **1.4 Configurations type-objet-entité administrative**, cocher "Visible uniquement par les utilisateurs autorisés", cocher "Demandes anonymes uniquement"
+À l’étape **1.4 Formulaires**, cocher "Visible uniquement par les utilisateurs autorisés", cocher "Demandes anonymes uniquement"
 
 La demande anonyme est alors directement accessible à l'adresse https://geocity.ch/permit-requests/anonymous/?entityfilter=entitytag&typefilter=typetag
 
