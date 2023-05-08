@@ -20,7 +20,7 @@
 		- [Auteur](#auteur)
 		- [Détails](#détails)
 		- [Planning](#planning)
-		- [Ligne horinzitale](#ligne-horinzitale)
+		- [Ligne horizontale](#ligne-horizontale)
 		- [Commentaires des services](#commentaires-des-services)
 		- [Commentaires du secrétariat](#commentaires-du-secrétariat)
 		- [Statut](#statut)
