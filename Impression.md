@@ -176,7 +176,7 @@ Quelques exemples :
 > ```python
 > {{request_data.properties.submission_shortname}}
 > ```
-* Afficher tous les formats de dates (date de la demande)
+* Afficher tous les formats de dates (date de la génération)
 > ```python
 > {{date}}
 > ```
