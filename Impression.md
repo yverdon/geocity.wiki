@@ -26,6 +26,7 @@
 		- [Statut](#statut)
 		- [Adresse de facturation](#adresse-de-facturation)
 		- [Destinataire](#destinataire)
+                - [Aide](#aide)
 	- [En-têtes et pieds de page du modèle d'impression](#en-têtes-et-pieds-de-page-du-modèle-dimpression)
 		- [Numéro de page](#numéro-de-page)
 		- [Date et heure](#date-et-heure)
@@ -224,6 +225,7 @@ Quelques exemples :
 	</tbody>
 </table>
 ```
+* Des exemples concrets sont disponibles dans le paragraphe "Aide" directement dans l'admin de geocity.
 
 
 ### Contacts
@@ -306,11 +308,16 @@ Configuration d'un paragraphe de type destinataire:
 * `Recommandée` : Affiche en gras "RECOMANDEE" en première ligne
 
 
+### Aide
+
+Ce paragraphe est disponible afin de visualiser facilement les variables. Celui-ci contient également une aide pour comprendre comment trouver le chemin d'une variable que l'on souhaite afficher
+
+
 ## En-têtes et pieds de page du modèle d'impression
 
 Configuration commune à tous les en-têtes et pieds de page :
-* `Page` : 
-* `Emplacement` : 
+* `Page` : Définit sur quelle page la configuration doit s'appliquer
+* `Emplacement` : Définit l'emplacement sur le page
 
 ### Numéro de page
 
@@ -333,8 +340,8 @@ Affiche le texte avec la même mise en page que saisie. Ne peut pas contenir de 
 ![image](https://user-images.githubusercontent.com/36194606/225587769-1cfdd405-1b27-4db4-9f07-5ef813441ed4.png)
 
 Configuration d'un en-tête et pied de page de type texte libre :
-* `Alignement du texte` : 
-* `Contenu` : 
+* `Alignement du texte` : Indique dans quel sens le texte s'aligne
+* `Contenu` : Permet de définir du contenu. Le multilignes est autorisé
 
 
 ### Logo
@@ -344,5 +351,5 @@ Permet de placer un logo sur la page
 ![image](https://user-images.githubusercontent.com/36194606/225588448-6032730c-c5fd-4c73-bb46-b942d494fadf.png)
 
 Configuration d'un en-tête et pied de page de type logo :
-* `Logo` : 
-* `Taille` : 
+* `Logo` : Image au format PNG
+* `Taille` : Modifie la taille de l'image. Celui-ci est un pourcentage de la marge disponible
