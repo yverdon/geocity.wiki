@@ -262,7 +262,7 @@ Affiche les date de début et de fin de la demande
 ![image](https://user-images.githubusercontent.com/36194606/225584832-12fd02c8-079c-402c-98c8-6aa9c33e9d97.png)
 
 
-### Ligne horinzitale
+### Ligne horinzontale
 
 Place une ligne horizontale afin de séparer visuellement 2 paragraphes
 
