@@ -8,7 +8,8 @@ Lien du site + **/submissions/anonymous/** + **?entityfilter=** + tag de l'entit
 **typefilter** correpond aux **Mots-clés** défini dans `1.2 Catégories`
 
 
-# OU
+### OU
+
 
 **https://geocity.ch/submissions/anonymous/?form=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx**
 
