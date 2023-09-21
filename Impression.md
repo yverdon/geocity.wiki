@@ -158,6 +158,9 @@ Configuration d'un paragraphe de type paragraphe libre:
 * `Emplacement du bloc` : Indique si le paragraphe doit utiliser toute la largeur, se trouver que sur la moitié gauche ou la moitié droite
 * `Contenu` : Lieu de saisie pour le texte
 
+Filtres personnalisés :
+* Formatage de champ date en DD.MM.YYYY : `format_date` (ex : `{{ item.fields.ma_date.value|format_date }}`)
+
 Quelques exemples :
 * Afficher le nom des formulaires
 > ```python
