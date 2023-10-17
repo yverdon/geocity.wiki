@@ -78,18 +78,18 @@ L'entité administrative à besoin d'un(e):
   * Téléphone: 
   * Géométrie. Celle-ci définit le lieu dans lequel les utilisateurs finaux pourront créer leur demande ainsi que le masque cartographique
 
-### 1.2 Configuration des types
+### 1.2 Configuration des catégories
 
-Les types correspondent aux types de demande que les utilisateurs finaux pourront faire. Exemple `Construction, Démolition, Procédés de réclame, Demande de subvention, etc...`.
+Les catégories correspondent aux types de demande que les utilisateurs finaux pourront faire. Exemple `Construction, Démolition, Procédés de réclame, Demande de subvention, etc...`.
   * Mots-clés: Exemple: https://geocity.ch/ypefilter=stationnement pour combiner l'entityfilter et le typefilter https://geocity.ch/?entityfilter=yverdon&typefilter=stationnement
 
-Les types ont besoin d'un : 
+Les catégories ont besoin d'un : 
   * Nom: Exemple `Procédés de réclame`
   * Groupe des administrateurs: Quel groupe administre Exemple `integrator-yverdon`
   * Type générique. Exemple : `Autres`. Ce type générique est utile lors de l'utilisation de l'application front. Une liste déterminée et finie de type existe afin de ne pas démultiplier les icônes et assurer une bonne lisibilité. Ce filtre disparaît à la fermeture de la session.
   * Mots-clefs: Mots clefs sans espaces, séparés par des virgules permettant de filtrer les types par l'url: https://geocity.ch/?typefilter=stationnement
 
-### 1.3 Configuration des objets
+### 1.3 Configuration des champs
 
 L'objet correspond à l'élément sur lequel l'action sera faite. Exemple : Si on a créé un type `Construction`, un objet pourrait être `maison, parking, piscine, etc...`.
 
@@ -99,15 +99,14 @@ Les objets ont besoin d'un :
   * Couche(s) WMS: URL pour la ou les couches WMS utiles à la saisie de la demande pour ce type d'objet
   * Ordre de(s) couche(s): Ordre de(s) la(les) couche(s) dans la carte. 1: au-dessus
 
-### 1.4 Configurations type-objet-entité administrative
+### 1.4 Configurations des formulaires 
 
 Cette étape correspond à l'association du **type** de l'**objet** et de l'**entité administrative**. Exemple `Construction de piscine sur Yverdon`. Cette étape comporte également le nom de `triplet`.
 
 C'est lors de cette étape qu'on définit réellement le contenu du formulaire.
 
 * Triplet
-  * Type de travaux : Sélectionner un des types crées
-  * Objet des travaux : Sélectionner un des objets crées
+  * Catégorie de travaux : Sélectionner une des catégorie crées
   * Entités administrative: Sélectionner la ou les (en maintenant la touche Ctrl appuyée) entité(s) administratives
   * Communes : Sélectionner l'entité administrative crée
   * Public : Permets de choisir entre montrer à tout le monde, ou à certains utilisateurs/groupes qui auraient la permission de le voir. **Le groupe doit posséder la permission "Voir les demandes d'accès restreint"**
