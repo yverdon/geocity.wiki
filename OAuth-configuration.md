@@ -2,6 +2,9 @@
 
 # oAuth avec QGIS
 
+## ⚠️ Problèmes courants ⚠️ 
+- **Ne pas copier les informations depuis https://geocity.ch/admin/oauth2_provider/application/ car elles sont cryptées !**
+
 ## Enregister une application externe
 
 - Aller sur : <https://geocity.ch/oauth/applications/register/>
