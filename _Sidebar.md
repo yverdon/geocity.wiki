@@ -15,6 +15,7 @@
   * [🛠️ Variables d'environnement](./Variables)
   * [🏭 Architecture](./Architecture)
   * [💳 Paiements en ligne](./Paiement-en-ligne)
+  * [📆 Module Agenda](./agenda)
 
 
 
