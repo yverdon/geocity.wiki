@@ -25,7 +25,7 @@ Le formulaire doit avoir la configuration suivante :
 - Agenda > Visible dans l'agenda : Coché
 - Posséder des champs
 
-# Etape 4 : Champs
+### Etape 4 : Champs
 
 Les champs doivent avoir `Information publique` de coché.
 `Visible dans l'API light` permet de définir les champs visibles dans la page principale de l'agenda (liste des demandes)
