@@ -6,7 +6,9 @@ Pour utiliser l'agenda, une configuration d'entité, catégorie, formulaire et c
 
 Les champs doivent avoir un api_name (`Nom dans l'API`) spécifiques, afin de correspondre à ceux définis dans le module agenda.
 
+
 ### Etape 1 : Entités administratives
+
 Une entité administrative est nécessaire, il faudra définir un tag (`Mots-clés`).
 
 Ce tag à pour but de filtrer le contenu visible dans l'application agenda mise en place.
@@ -18,9 +20,11 @@ Voici la configuration du component `<agenda-embed domain="sports" api-base-url=
 
 Il est possible de n'indiquer aucun `domain`, ce qui affichera tous les formulaires possibles dans l'agenda
 
+
 ### Etape 2 : Catégories
 
 Une catégorie doit être crée, afin de pouvoir y mettre un formulaire
+
 
 ### Etape 3 : Formulaires
 
@@ -28,6 +32,7 @@ Le formulaire doit avoir la configuration suivante :
 - Formulaire public : Tout public
 - Agenda > Visible dans l'agenda : Coché
 - Posséder des champs
+
 
 ### Etape 4 : Champs
 
@@ -59,9 +64,20 @@ L'agenda doit disposer des champs suivants en tant qu'api_name (`Nom dans l'API`
 Le choix des noms ainsi que de la configuration des filtres est libre.
 
 
+### Etape 5 : Rendre une demande visible en tant que pilote
 
+Publication agenda : Oui
 
-### Etape ?? : Rendre une demande visible en tant que pilote
+Ne pas oublier d'envoyer pour validation afin de permettre aux autres services d'également afficher l'événement dans leurs agendas
+
+Le statut de la demande doit être : 
+- Envoyée, en attente de traitement
+- En traitement
+- En validation
+- Approuvée
+- Réceptionnée
+- Consultation publique en cours
+
 
 ### Etape ?? : Rendre une demande visible en tant que validateur
 
