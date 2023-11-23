@@ -31,7 +31,7 @@ Les champs doivent avoir `Information publique` de coché.
 `Visible dans l'API light` permet de définir les champs visibles dans la page principale de l'agenda (liste des demandes)
 `Filtre pour API` peut s'utiliser sur les champs à `choix simple` ou `choix multiple`. Ceux-ci permettent de filtrer sur les demandes de manière dynamique.
 
-L'agenda doit disposer des champs suivants en tant api_name (`Nom dans l'API`):
+L'agenda doit disposer des champs suivants en tant qu'api_name (`Nom dans l'API`):
 | api_name           | Visible dans l'API ligh | Information publique | Filtre pour API |
 | :----------------- | :---------------------: | :------------------: | :-------------: |
 | title              |          True           |        True          |     False       |
