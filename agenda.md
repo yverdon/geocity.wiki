@@ -27,9 +27,10 @@ Le formulaire doit avoir la configuration suivante :
 
 ### Etape 4 : Champs
 
-Les champs doivent avoir `Information publique` de coché.
+Les champs doivent avoir `Information publique` de coché pour apparaître dans l'agenda.
 `Visible dans l'API light` permet de définir les champs visibles dans la page principale de l'agenda (liste des demandes)
-`Filtre pour API` peut s'utiliser sur les champs à `choix simple` ou `choix multiple`. Ceux-ci permettent de filtrer sur les demandes de manière dynamique.
+`Filtre pour API` peut s'utiliser sur les champs à `choix simple` ou `choix multiple`. Ceux-ci permettent de filtrer sur les demandes de manière dynamique. 
+⚠️ **Pour limiter le nombre de filtres, il est important de se coordonner avec les différents services affichés au sein de son agenda. Ceci afin de réduire au mieux le nombre de filtres et éviter les doublons** ⚠️ 
 
 L'agenda doit disposer des champs suivants en tant qu'api_name (`Nom dans l'API`):
 | api_name           | Visible dans l'API ligh | Information publique | Filtre pour API |
