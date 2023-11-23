@@ -18,7 +18,7 @@ Une entité administrative est nécessaire, il faudra définir un tag (`Mots-cl�
 Ce tag à pour but de filtrer le contenu visible dans l'application agenda mise en place.
 
 Exemple : 
-En mettant `sports` il est possible de récupérer que les demandes pour l'entité possédant ce tag.
+En mettant `sports` il est possible de n'afficher que les demandes pour l'entité possédant ce tag, défini dans le site hébergeant le web component "agenda-embed".
 
 Voici la configuration du component `<agenda-embed domain="sports" api-base-url="{{ api_root }}"></agenda-embed>`
 
