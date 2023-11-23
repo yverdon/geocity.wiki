@@ -6,6 +6,10 @@ Pour utiliser l'agenda, une configuration d'entité, catégorie, formulaire et c
 
 Les champs doivent avoir un api_name (`Nom dans l'API`) spécifiques, afin de correspondre à ceux définis dans le module agenda.
 
+Pour optimiser les images, un service thumbor devrait être mis en place sur le serveur. Ce n'est pas obligatoire mais fortement recommandé. Le service de configuration est disponbile ici : [thumbor-service](https://gitlab.com/geocity/thumbor-config/)
+
+L'utilisateur du service thumbor est activée dans Geocity lorsque `THUMBOR_SERVICE_URL` est configuré dans l'admin.
+
 
 ### Etape 1 : Entités administratives
 
@@ -79,22 +83,6 @@ Le statut de la demande doit être :
 - Consultation publique en cours
 
 
-### Etape ?? : Rendre une demande visible en tant que validateur
+### Etape 6 : Rendre une demande visible en tant que validateur
 
-### Etape ?? :
-
-
-
-
-Using the agenda web component required a set of form fields that have specific api_names:
-
-TODO: describe fields setup
-
-For image optimization, a thumbor service should be set up on a server. It's not mandatory but strongly recommended. The service configuration is available here: [thumbor-service](https://gitlab.com/geocity/thumbor-config/)
-
-The use of the thumbor service is activated in Geocity once the `THUMBOR_SERVICE_URL` is configured in admin.
-
-
-
-
-
+Approuvé une demande dans l'onglet de validation. Si celui-ci n'apparaît pas, il faut contacter le pilote de la demande afin d'envoyer en validation
