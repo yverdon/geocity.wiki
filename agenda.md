@@ -2,7 +2,7 @@
 
 ## Pré-requis
 
-Pour utiliser l'agenda, une configuration d'entité, form et champs est nécessaire dans geocity.
+Pour utiliser l'agenda, une configuration d'entité, catégorie, formulaire et champs est nécessaire dans geocity.
 Les champs doivent avoir un api_name (`Nom dans l'API`) spécifiques, afin de correspondre à ceux définis dans le module agenda.
 
 ### Etape 1 : Entités administratives
@@ -14,7 +14,49 @@ En mettant `sports` il est possible de récupérer que les demandes pour l'entit
 Voici la configuration du component `<agenda-embed domain="sports" api-base-url="{{ api_root }}"></agenda-embed>`
 Il est possible de n'indiquer aucun `domain`, ce qui affichera tous les formulaires possibles dans l'agenda
 
+### Etape 2 : Catégories
 
+Une catégorie doit être crée, afin de pouvoir y mettre un formulaire
+
+### Etape 3 : Formulaires
+
+Le formulaire doit avoir la configuration suivante :
+- Formulaire public : Tout public
+- Agenda > Visible dans l'agenda : Coché
+- Posséder des champs
+
+# Etape 4 : Champs
+
+Les champs doivent avoir `Information publique` de coché.
+`Visible dans l'API light` permet de définir les champs visibles dans la page principale de l'agenda (liste des demandes)
+`Filtre pour API` peut s'utiliser sur les champs à `choix simple` ou `choix multiple`. Ceux-ci permettent de filtrer sur les demandes de manière dynamique.
+
+L'agenda doit disposer des champs suivants en tant api_name (`Nom dans l'API`):
+| api_name           | Visible dans l'API ligh | Information publique | Filtre pour API |
+| :----------------- | :---------------------: | :------------------: | :-------------: |
+| title              |          True           |        True          |     False       |
+| location           |          True           |        True          |     False       |
+| poster             |          True           |        True          |     False       |
+| location_details   |         False           |        True          |     False       |
+| summary            |         False           |        True          |     False       |
+| pricing            |         False           |        True          |     False       |
+| website            |         False           |        True          |     False       |
+| schedule           |         False           |        True          |     False       |
+| organizer_address  |         False           |        True          |     False       |
+| organizer_phone    |         False           |        True          |     False       |
+| organizer_email    |         False           |        True          |     False       |
+| organizer_website  |         False           |        True          |     False       |
+
+Le choix des noms et des filtres est libre.
+
+
+
+
+### Etape ?? : Rendre une demande visible en tant que pilote
+
+### Etape ?? : Rendre une demande visible en tant que validateur
+
+### Etape ?? :
 
 
 
