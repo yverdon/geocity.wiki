@@ -2,7 +2,7 @@
 
 ## Pré-requis
 
-Pour utiliser l'agenda, une configuration d'entité, catégorie, formulaire et champs est nécessaire dans geocity.
+**Pour utiliser l'agenda, une configuration spécifique d'entité, catégorie, formulaire et champs est nécessaire dans geocity.**
 
 Les champs doivent avoir un api_name (`Nom dans l'API`) spécifiques, afin de correspondre à ceux définis dans le module agenda.
 
