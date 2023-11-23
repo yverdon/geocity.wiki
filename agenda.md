@@ -3,15 +3,19 @@
 ## Pré-requis
 
 Pour utiliser l'agenda, une configuration d'entité, catégorie, formulaire et champs est nécessaire dans geocity.
+
 Les champs doivent avoir un api_name (`Nom dans l'API`) spécifiques, afin de correspondre à ceux définis dans le module agenda.
 
 ### Etape 1 : Entités administratives
 Une entité administrative est nécessaire, il faudra définir un tag (`Mots-clés`).
+
 Ce tag à pour but de filtrer le contenu visible dans l'application agenda mise en place.
 
 Exemple : 
 En mettant `sports` il est possible de récupérer que les demandes pour l'entité possédant ce tag.
+
 Voici la configuration du component `<agenda-embed domain="sports" api-base-url="{{ api_root }}"></agenda-embed>`
+
 Il est possible de n'indiquer aucun `domain`, ce qui affichera tous les formulaires possibles dans l'agenda
 
 ### Etape 2 : Catégories
@@ -28,11 +32,15 @@ Le formulaire doit avoir la configuration suivante :
 ### Etape 4 : Champs
 
 Les champs doivent avoir `Information publique` de coché pour apparaître dans l'agenda.
-`Visible dans l'API light` permet de définir les champs visibles dans la page principale de l'agenda (liste des demandes)
+
+`Visible dans l'API light` permet de définir les champs visibles dans la page principale de l'agenda (liste des demandes).
+
 `Filtre pour API` peut s'utiliser sur les champs à `choix simple` ou `choix multiple`. Ceux-ci permettent de filtrer sur les demandes de manière dynamique. 
+
 ⚠️ **Pour limiter le nombre de filtres, il est important de se coordonner avec les différents services affichés au sein de son agenda. Ceci afin de réduire au mieux le nombre de filtres et éviter les doublons** ⚠️ 
 
 L'agenda doit disposer des champs suivants en tant qu'api_name (`Nom dans l'API`):
+
 | api_name           | Visible dans l'API ligh | Information publique | Filtre pour API |
 | :----------------- | :---------------------: | :------------------: | :-------------: |
 | title              |          True           |        True          |     False       |
