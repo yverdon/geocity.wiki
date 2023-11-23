@@ -47,7 +47,7 @@ L'agenda doit disposer des champs suivants en tant qu'api_name (`Nom dans l'API`
 | organizer_email    |         False           |        True          |     False       |
 | organizer_website  |         False           |        True          |     False       |
 
-Le choix des noms et des filtres est libre.
+Le choix des noms ainsi que de la configuration des filtres est libre.
 
 
 
