@@ -192,7 +192,7 @@ Il est possible de combiner les filtres: https://geocity.ch/?entityfilter=yverdo
 
 À l’étape **1.2 Catégories**, définir un mot-clé (de préférence unique), sur la catégorie devant être anonyme (p. ex. `typetag`)
 
-À l’étape **1.4 Formulaires**, cocher "Visible uniquement par les utilisateurs autorisés", cocher "Demandes anonymes uniquement"
+À l’étape **1.4 Formulaires**, cocher "Restreint aux utilisateurs autorisés", cocher "Demandes anonymes uniquement"
 
 La demande anonyme est alors directement accessible à l'adresse https://geocity.ch/submissions/anonymous/?form=URL_COURTE
 
