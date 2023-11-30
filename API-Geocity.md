@@ -11,7 +11,7 @@
 
 **L’authentification par les logiciels clients peut se faire selon les protocoles suivants:**
 * [oAuth2](https://github.com/yverdon/geocity/wiki/OAuth-configuration) actif par défaut
-* [Authentification par Token KNOX](https://james1345.github.io/django-rest-knox/)
+* [Authentification par Token KNOX](https://github.com/jazzband/django-rest-knox)
 
 ## Génération et utilisation d'un Token 
 
