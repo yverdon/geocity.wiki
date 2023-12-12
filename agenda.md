@@ -29,9 +29,25 @@ Pour configurer l'URL du service à utiliser
 
 ### Intégrer la source du web component dans la page html
 
-`<geocity isntance URL>/static/agenda-embed/node_modules/%40geocity/agenda-embed/dist/agenda-embed.js`
+## Sources 
 
-Voici la configuration du component `<agenda-embed domain="sports" api-base-url="{{ api_root }}"></agenda-embed>`
+Plusieurs sources sont disponibles pour obtenir le web component
+
+Servi par votre instance Geocity préférée:
+
+`<script type="module" src="<geocity isntance URL>/static/agenda-embed/node_modules/%40geocity/agenda-embed/dist/agenda-embed.js"></script>`
+
+unpkg.com
+
+`<script type="module" src="https://unpkg.com/@geocity/agenda-embed"></script>`
+
+cdn.jsdelivr.net
+
+`<script`
+  `type="module"`
+  `src="https://cdn.jsdelivr.net/npm/@geocity/agenda-embed"`
+`></script>`
+
 
 
 ## Configuration Geocity
