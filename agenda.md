@@ -1,26 +1,5 @@
 # Module agenda
 
-## Service de redimensionnement d'image (optionnel)
-
-Pour optimiser les images, un service thumbor devrait être mis en place sur le serveur. Ce n'est pas obligatoire mais fortement recommandé. Le service de configuration est disponbile ici : [thumbor-service](https://gitlab.com/geocity/thumbor-config/)
-
-Pour activer l'utilisation de thumbor, le fichier des variables d'environnement doit être adapté:
-
-Pour utiliser un service thumbor présent sur le même hôte et non exposé sur Internet
-
-`COMPOSE_FILE=docker-compose.yml:docker-compose.thumbor.yml`
-
-Pour que Geocity utilise ce service
-
-`USE_THUMBOR=true`
-
-Pour configurer l'URL du service à utiliser
-
-`THUMBOR_SERVICE_URL="http://nginx-proxy"`
-
-
-
-
 ## Intégration du module JS dans une page html (externe)
 
 ### Sources 
@@ -120,3 +99,24 @@ Le statut de la demande doit être :
 ### Etape 6 : Rendre une demande visible en tant que validateur
 
 Approuvé une demande dans l'onglet de validation. Si celui-ci n'apparaît pas, il faut contacter le pilote de la demande afin d'envoyer en validation
+
+## Service de redimensionnement d'image (optionnel)
+
+Pour optimiser les images, un service thumbor devrait être mis en place sur le serveur. Ce n'est pas obligatoire mais fortement recommandé. Le service de configuration est disponbile ici : [thumbor-service](https://gitlab.com/geocity/thumbor-config/)
+
+Pour activer l'utilisation de thumbor, le fichier des variables d'environnement doit être adapté:
+
+Pour utiliser un service thumbor présent sur le même hôte et non exposé sur Internet
+
+`COMPOSE_FILE=docker-compose.yml:docker-compose.thumbor.yml`
+
+Pour que Geocity utilise ce service
+
+`USE_THUMBOR=true`
+
+Pour configurer l'URL du service à utiliser
+
+`THUMBOR_SERVICE_URL="http://nginx-proxy"`
+
+
+
