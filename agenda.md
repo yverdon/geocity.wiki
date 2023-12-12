@@ -25,9 +25,7 @@ Pour configurer l'URL du service à utiliser
 
 
 
-## Intégration du module JS dans une page externe
-
-### Intégrer la source du web component dans la page html
+## Intégration du module JS dans une page html (externe)
 
 ## Sources 
 
@@ -44,6 +42,8 @@ unpkg.com
 cdn.jsdelivr.net
 
 `<script type="module" src="https://cdn.jsdelivr.net/npm/@geocity/agenda-embed"></script>`
+
+## Configuration du web component
 
 
 
