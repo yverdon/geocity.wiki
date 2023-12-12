@@ -27,7 +27,7 @@ Pour configurer l'URL du service à utiliser
 
 ## Intégration du module JS dans une page html (externe)
 
-## Sources 
+### Sources 
 
 Plusieurs sources sont disponibles pour obtenir le web component
 
@@ -43,9 +43,9 @@ cdn.jsdelivr.net
 
 `<script type="module" src="https://cdn.jsdelivr.net/npm/@geocity/agenda-embed"></script>`
 
-## Configuration du web component
+### Configuration du web component
 
-
+Se référer à documentation du [web component:](https://gitlab.com/geocity/agenda-embed#usage)
 
 ## Configuration Geocity
 
