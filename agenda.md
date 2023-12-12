@@ -33,7 +33,7 @@ Une catégorie doit être crée, afin de pouvoir y mettre un formulaire
 ### Etape 3 : Formulaires
 
 Le formulaire doit avoir la configuration suivante :
-- Formulaire public : Tout public
+- Formulaire public : Aucune importance
 - Agenda > Visible dans l'agenda : Coché
 - Posséder des champs
 
