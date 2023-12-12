@@ -1,6 +1,6 @@
 # Module agenda
 
-## Pré-requis
+## Pré-requis optionnel
 
 **Pour utiliser l'agenda, une configuration spécifique d'entité, catégorie, formulaire et champs est nécessaire dans geocity.**
 
@@ -8,7 +8,16 @@ Les champs doivent avoir un api_name (`Nom dans l'API`) spécifiques, afin de co
 
 Pour optimiser les images, un service thumbor devrait être mis en place sur le serveur. Ce n'est pas obligatoire mais fortement recommandé. Le service de configuration est disponbile ici : [thumbor-service](https://gitlab.com/geocity/thumbor-config/)
 
-L'utilisateur du service thumbor est activée dans Geocity lorsque `THUMBOR_SERVICE_URL` est configuré dans l'admin.
+Pour activer l'utilisation de thumbor, le fichier des variables d'environnement doit être adapté:
+
+`COMPOSE_FILE=docker-compose.yml:docker-compose.thumbor.yml`
+
+`USE_THUMBOR=true`
+
+`THUMBOR_SERVICE_URL="http://nginx-proxy"`
+
+
+
 
 ## Intégration du module JS dans une page externe
 
