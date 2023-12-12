@@ -10,6 +10,16 @@ Pour optimiser les images, un service thumbor devrait être mis en place sur le 
 
 L'utilisateur du service thumbor est activée dans Geocity lorsque `THUMBOR_SERVICE_URL` est configuré dans l'admin.
 
+## Intégration du module JS dans une page externe
+
+### Intégrer la source du web component dans la page html
+
+`<geocity isntance URL>/static/agenda-embed/node_modules/%40geocity/agenda-embed/dist/agenda-embed.js`
+
+Voici la configuration du component `<agenda-embed domain="sports" api-base-url="{{ api_root }}"></agenda-embed>`
+
+
+## Configuration Geocity
 
 ### Etape 1 : Entités administratives
 
@@ -19,10 +29,6 @@ Ce tag à pour but de filtrer le contenu visible dans l'application agenda mise 
 
 Exemple : 
 En mettant `sports` il est possible de n'afficher que les demandes pour l'entité possédant ce tag, défini dans le site hébergeant le web component "agenda-embed".
-
-Voici la configuration du component `<agenda-embed domain="sports" api-base-url="{{ api_root }}"></agenda-embed>`
-
-Il est possible de n'indiquer aucun `domain`, ce qui affichera tous les formulaires possibles dans l'agenda
 
 
 ### Etape 2 : Catégories
