@@ -10,9 +10,15 @@ Pour optimiser les images, un service thumbor devrait être mis en place sur le 
 
 Pour activer l'utilisation de thumbor, le fichier des variables d'environnement doit être adapté:
 
+Pour utiliser un service thumbor présent sur le même hôte et non exposé sur Internet
+
 `COMPOSE_FILE=docker-compose.yml:docker-compose.thumbor.yml`
 
+Pour que Geocity utilise ce service
+
 `USE_THUMBOR=true`
+
+Pour configurer l'URL du service à utiliser
 
 `THUMBOR_SERVICE_URL="http://nginx-proxy"`
 
