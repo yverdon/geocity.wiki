@@ -1,10 +1,6 @@
 # Module agenda
 
-## Pré-requis optionnel
-
-**Pour utiliser l'agenda, une configuration spécifique d'entité, catégorie, formulaire et champs est nécessaire dans geocity.**
-
-Les champs doivent avoir un `api_name `(Nom dans l'API) spécifiques, afin de correspondre à ceux définis dans le module agenda.
+## Service de redimensionnement d'image (optionnel)
 
 Pour optimiser les images, un service thumbor devrait être mis en place sur le serveur. Ce n'est pas obligatoire mais fortement recommandé. Le service de configuration est disponbile ici : [thumbor-service](https://gitlab.com/geocity/thumbor-config/)
 
@@ -48,6 +44,10 @@ cdn.jsdelivr.net
 Se référer à documentation du [web component:](https://gitlab.com/geocity/agenda-embed#usage)
 
 ## Configuration Geocity
+
+⚠️ **Pour utiliser l'agenda, une configuration spécifique d'entité, catégorie, formulaire et champs est nécessaire dans geocity.**
+
+💡 Les champs doivent avoir un `api_name `(Nom dans l'API) spécifiques, afin de correspondre à ceux définis dans le module agenda. [Voir l'étape 4](https://github.com/yverdon/geocity/wiki/agenda/_edit#etape-4--champs)
 
 ### Etape 1 : Entités administratives
 
