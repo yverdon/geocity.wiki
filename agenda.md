@@ -98,7 +98,19 @@ Le statut de la demande doit être :
 
 ### Etape 6 : Rendre une demande visible en tant que validateur
 
-Approuvé une demande dans l'onglet de validation. Si celui-ci n'apparaît pas, il faut contacter le pilote de la demande afin d'envoyer en validation
+Le validateur doit faire partie du groupe pilote pour sa propre entité.
+
+Approuvé une demande dans l'onglet de validation. Si celui-ci n'apparaît pas, il faut contacter le pilote de la demande afin d'envoyer en validation.
+
+Exemple : 
+**Sports**, **culture** et **communication** ont chacun une **entité administrative**. 
+**Communication** veut reprendre une demande de **culture** ou **sports**.
+Un utilisateur sera :
+- **Pilote** pour **communication**
+- **Validateur** pour **sports**
+- **Validateur** pour **culture**
+
+Lorsque celui-ci valide une demande de formulaire **agenda** d'un autre service, celui-ci apparaîtra automatiquement dans l'agenda de **communication**
 
 ## Service de redimensionnement d'image (optionnel)
 
