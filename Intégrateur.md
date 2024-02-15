@@ -111,6 +111,12 @@ C'est lors de cette étape qu'on définit réellement le contenu du formulaire.
   * Communes : Sélectionner l'entité administrative crée
   * Public : Permets de choisir entre montrer à tout le monde, ou à certains utilisateurs/groupes qui auraient la permission de le voir. **Le groupe doit posséder la permission "Voir les demandes d'accès restreint"**
   * Demande soumise à des frais : Permets de rendre la demande payante
+* Validation et nombre max.
+  * Document de validation : Force le pilote à joindre un document de validation, lors de l'approbation et/ou le refus
+  * Texte de validation par défaut : Défini le texte transmis au requérant lors de la validation de la demande
+  * Désactiver la validation par les services : Permet d'avoir le workflow simplifié (pas besoin d'envoyer la demande en validation aux validateurs), le pilote peut directement classer (approuver ou refuser) la demande
+  * Nombre maximum de demandes : Permet de bloquer le nombre de demande par formulaire, utile dans le cas d'inscription ou de réservation p. ex.
+  * Autoriser le secrétariat à soumettre des demandes même si le nombre maximal est atteint : Utile dans le cas ou la limite est atteinte mais que le secrétariat doit quand même pouvoir soumettre une demande
 * Planning et localisation
   * Peut avoir plusieurs plages : Si coché, le requérant voit un nouveau bouton dans le formulaire pour ajouter une nouvelle plage
   * Type de géométrie autorisés : Les différents types de géométries attendus, aucune géométrie est obligatoire mais ils peuvent également tous être sélectionnés
