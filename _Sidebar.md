@@ -10,7 +10,7 @@
   * [🕐 Prolongations](./Prolongations)
   * [👁️ Mise en consultation publique](./Consultation-publique)
   * [📂 Archivage](./Archivage)
-  * [🔐 Configuration oAuth](./OAuth-configuration)
+  * [🔐 Configuration OAuth](./OAuth-configuration)
   * [🌐 API](./API-Geocity)
   * [🛠️ Variables d'environnement](./Variables)
   * [🏭 Architecture](./Architecture)
