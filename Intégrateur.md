@@ -194,13 +194,28 @@ Il est possible de combiner les filtres: https://geocity.ch/?entityfilter=yverdo
 
 ### 🤿 6 Demandes anonymes
 
-À l'étape **1.1 Entités administratives**, en haut à droit de la page, presser sur le bouton "Créer l'utilisateur anonyme" et définir un mot-clé (p. ex. `entitytag`)
-
-À l’étape **1.2 Catégories**, définir un mot-clé (de préférence unique), sur la catégorie devant être anonyme (p. ex. `typetag`)
+À l'étape **1.1 Entités administratives**, en haut à droit de la page, presser sur le bouton "Créer l'utilisateur anonyme" 
 
 À l’étape **1.4 Formulaires**, cocher "Restreint aux utilisateurs autorisés", cocher "Demandes anonymes uniquement"
 
-La demande anonyme est alors directement accessible à l'adresse https://geocity.ch/submissions/anonymous/?form=URL_COURTE
+Il faut ensuite configurer un filtre afin de n'arriver que sur un formulaire unique. Pour ce faire, 2 méthodes sont possibles:
+
+1. Combiner un filtre sur l'entité et un filtre sur la catégorie
+
+* À l'étape **1.1 Entités administratives**, définir un mot-clé (p. ex. `entitytag`)
+
+* À l’étape **1.2 Catégories**, définir un mot-clé (de préférence unique), sur la catégorie devant être anonyme (p. ex. `typetag`)
+
+* La demande est alors directement accessible à l'adresse: https://geocity.ch/?entityfilter=`entitytag`&typefilter=`typetag`
+
+2. Configurer un filtre unique sur le formulaire
+
+* À l'étape des formulaires, configurer le champs URL courte avec une valeur unique.
+* La demande anonyme est alors directement accessible à l'adresse https://geocity.ch/submissions/anonymous/?form=URL_COURTE
+
+![image](https://github.com/yverdon/geocity/assets/3356536/caa679c7-2846-4fd1-9815-b8ab5713b797)
+
+
 
 ⚠️ **Seul un formulaire par catégories est supporté pour les demandes anonymes** ⚠️
 
