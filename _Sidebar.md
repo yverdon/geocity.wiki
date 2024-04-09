@@ -1,7 +1,6 @@
   * [🏠 Home](./home)
   * [🚶 Guide de l'utilisateur](./Guide-utilisateur)
   * [:information_desk_person:  Les rôles dans Geocity](./Rôles)
-  * [😵 Guide du pilote](./Pilote)
   * [✔️ Guide du validateur](./Validateur)
   * [🛠️ Guide de l'intégrateur](./Intégrateur)
   * [🔑 Guide de l'administrateur](./Administrateur)
