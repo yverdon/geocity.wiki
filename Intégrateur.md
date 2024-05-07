@@ -194,9 +194,11 @@ Il est possible de combiner les filtres: https://geocity.ch/?entityfilter=yverdo
 
 ### 🤿 6 Demandes anonymes
 
-À l'étape **1.1 Entités administratives**, en haut à droit de la page, presser sur le bouton "Créer l'utilisateur anonyme" 
+Pour une demande anonyme, il faut sélectionner un seul formulaire. Le plus souvent, ceci se fait un travers d'un lien direct vers un formulaire. Celui-ci d'affiche à l'étape 1.4 dans la configuration du formulaire. 
 
-À l’étape **1.4 Formulaires**, cocher "Restreint aux utilisateurs autorisés", cocher "Demandes anonymes uniquement"
+![image](https://github.com/yverdon/geocity/assets/3356536/f3014db3-4269-4de3-8313-7260ab145d71)
+
+
 
 Il faut ensuite configurer un filtre afin de n'arriver que sur un formulaire unique. Pour ce faire, 2 méthodes sont possibles:
 
