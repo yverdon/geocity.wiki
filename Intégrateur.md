@@ -9,7 +9,7 @@
     * [À propos de l'authentification à deux facteurs (2FA)](#2fa)    
   * [Configuration](#config)    
     * [Entité administrative](#administrative_entity)
-      * [Tarification des prestation](#service_fees_pricing)
+      * [Tarification des prestations](#service_fees_pricing)
       * [Types de prestation](#service_fees_types)
     * [Catégories](#categories)
     * [Champs](#fields)
