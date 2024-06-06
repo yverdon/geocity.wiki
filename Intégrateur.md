@@ -9,6 +9,8 @@
     * [À propos de l'authentification à deux facteurs (2FA)](#2fa)    
   * [Configuration](#config)    
     * [Entité administrative](#administrative_entity)
+      * [Tarification des prestation](#service_fees_pricing)
+      * [Types de prestation](#service_fees_types)
     * [Catégories](#categories)
     * [Champs](#fields)
     * [Formulaires](#forms)
@@ -85,6 +87,11 @@ Si un utilisateur perd son téléphone, il est possible de reset le `TOTP device
 
 ### <a id="administrative_entity">1.1 Configuration de l'entité administrative (commune, organisation)</a>
 
+<!---
+TODO: Décrire chaque onglet de l'entité administrative accessible à l'intégrateur dans un sous-chapitre.
+-->
+
+
 :clipboard: **Celui-ci doit-être créé par un super user, puis créer le groupe dans le quel il lie l'entité créée, puis revenir sur l'entité afin d'y assigner le nouveau group, en tant que groupe administrateur pour l'entité**
 
 L'entité administrative à besoin d'un(e): 
@@ -99,6 +106,25 @@ L'entité administrative à besoin d'un(e):
   * Informations: 
   * Téléphone: 
   * Géométrie. Celle-ci définit le lieu dans lequel les utilisateurs finaux pourront créer leur demande ainsi que le masque cartographique
+
+#### <a id="service_fees_pricing">Tarification des prestations</a>
+L'onglet "Tarification des prestations" permet de saisir le coût horaire (unique pour toute l’entité administrative) des prestation horaires.
+
+![geocity_prestations_hourly_rate_definition](https://github.com/yverdon/geocity/assets/61550003/65cc8f38-4890-497d-9af0-f03077ab597b)
+
+
+#### <a id="service_fees_types">Types de prestation</a>
+L'onglet "Types de prestation" permet de définir la liste des prestations individuelle autorisées pour l'entité administrative.
+
+![geocity_prestations_list_definition](https://github.com/yverdon/geocity/assets/61550003/78679ef7-f4b9-44ba-9cf7-e80de309d5f8)
+
+Habituellement il y a deux manières de procéder dans ce second onglet :
+1. soit on saisit un montant fixe "Tarif forfaitaire" (en cochant la case « Montant à saisir manuellement ».
+Ce montant pourra alors être librement saisi par l'utilisateur – pilote ou validateur).
+2. soit on ne saisit pas de montant fixe. C'est alors le taux horaire défini dans l'onglet "[Tarification des prestations](#service_fees_pricing)" qui sera utilisé (l'utilisateur – pilote ou validateur – indiquera alors simplement le nombre d'heures passées à effectuer la prestation).
+
+Dans tous les cas on peut choisir de rendre visible la prestation pour les validateurs de l'entité administrative en cochant la case "Visible par le validateur" (sinon, elle ne sera visible _que_ pour les pilotes).
+
 
 ### <a id="categories">1.2 Configuration des catégories</a>
 
