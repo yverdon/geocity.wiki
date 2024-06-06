@@ -1,16 +1,37 @@
 # Intégrateur
 
-## À quoi correspond le rôle intégrateur ?
+## Table des matières
+* [Définition](#definition)    
+* [Guide d'utilisation](#guide)    
+  * [Gestion des groupes et des utilisateurs](#role_management)    
+    * [Gestion des groupes](#group_management)    
+    * [Gestion des utilisateurs](#user_management)    
+    * [À propos de l'authentification à deux facteurs (2FA)](#2fa)    
+  * [Configuration](#config)    
+    * [Entité administrative](#administrative_entity)
+    * [Catégories](#categories)
+    * [Champs](#fields)
+    * [Formulaires](#forms)
+    * [Champs (2)](#fields2)
+    * [Contacts](#contacts)
+    * [Champs de traitement](#processing_fields)
+    * [Filtres](#filters)
+    * [Formulaires anonymes](#webanon)
+
+
+
+
+## <a id="definition">À quoi correspond le rôle intégrateur ?</a>
 
 Le rôle `intégrateur` s'apparente à un rôle d'administrateur, la différence avec un vrai administrateur est la portée à laquelle ses droits s'arrêtent. Un `administrateur` sera capable de voir tout ce qui existe dans l'application tandis qu'un `intégrateur` ne verra que son `entité administrative` ainsi que tout ce qui lui appartient. Pour posséder quelque chose il suffit de le créer dans l'`interface d'administration Geocity` à l'aide du compte `intégrateur`.
 
-## Guide d'utilisation du rôle intégrateur
+## <a id="guide">Guide d'utilisation du rôle intégrateur</a>
 
-Se connecter à l'interface d'administration de Geocity via le menu en haut à droite ou en mettant `/admin` derrière l'URL du site https://geocity.ch/admin ou mon-sous-domaine.geocity.ch/admin
+Se connecter à l'interface d'administration de Geocity via le menu en haut à droite ou en ajoutant le suffixe `/admin` à la fin de l'URL du site https://geocity.ch/admin ou mon-sous-domaine.geocity.ch/admin
 
 Voici les différentes étapes pour avoir une `entité administrative` prête à l'usage.
 
-### Posséder des groupes et des utilisateurs
+### <a id="role_management">Gestion des groupes et des utilisateurs</a>
 
 Toute entité administrative a besoin d'un ou plusieurs groupes, tels que les `pilotes et/ou validateurs`.
 
@@ -20,7 +41,7 @@ Les `validateurs` permettent de valider les requêtes faites par les utilisateur
 
 On commencera donc par créer le seul groupe réellement nécessaire, qui est celui des `pilotes` et y ajouter un/des utilisateur(s).
 
-#### Groupes
+#### <a id="group_management">Groupes</a>
 
 Il faut en premier lieu définir un nom de groupe, puisqu'il peut s'agir d'un `pilote`ou d'un `validateur`, pour mieux se retrouver en cas de forte croissance au sein de l'`entité administrative`, il est préférable de terminer le nom par `Pilote` ou `Validateur` derrière le nom de l'`entité administrative`. Exemple : `Yverdon - STE - Secrétariat - Fouilles et dépôts - Pilote`.
 
@@ -48,7 +69,7 @@ Maintenant que le groupe existe, il faut y ajouter des utilisateurs.
 
 Maintenant que le groupe existe, il faut y ajouter des utilisateurs.
 
-#### Utilisateurs
+#### <a id="user_management">Utilisateurs</a>
 
 C'est à l'utilisateur de créer son propre compte.
 
@@ -56,12 +77,13 @@ Sélectionner un à un les utilisateurs que vous souhaitez définir en tant que 
 
 Vous possédez maintenant des personnes capables de gérer et valider des demandes au sein de votre `entité administrative`. On peut donc procéder à la création de celle-ci.
 
-##### Problèmes avec l'authentification à double facteur
+##### <a id="2fa">Problèmes liés à l'authentification à double facteur</a>
 
 Si un utilisateur perd son téléphone, il est possible de reset le `TOTP devices` en supprimant celui-ci dans l'interface d'admin. L'utilisateur doit alors simplement configurer le deuxième facteur à nouveau sans devoir refaire son compte.
 
+## <a id="config">Configuration</a>
 
-### 1.1 Configuration de l'entité administrative (commune, organisation)
+### <a id="administrative_entity">1.1 Configuration de l'entité administrative (commune, organisation)</a>
 
 :clipboard: **Celui-ci doit-être créé par un super user, puis créer le groupe dans le quel il lie l'entité créée, puis revenir sur l'entité afin d'y assigner le nouveau group, en tant que groupe administrateur pour l'entité**
 
@@ -78,7 +100,7 @@ L'entité administrative à besoin d'un(e):
   * Téléphone: 
   * Géométrie. Celle-ci définit le lieu dans lequel les utilisateurs finaux pourront créer leur demande ainsi que le masque cartographique
 
-### 1.2 Configuration des catégories
+### <a id="categories">1.2 Configuration des catégories</a>
 
 Les catégories correspondent aux types de demande que les utilisateurs finaux pourront faire. Exemple `Construction, Démolition, Procédés de réclame, Demande de subvention, etc...`.
   * Mots-clés: Exemple: https://geocity.ch/ypefilter=stationnement pour combiner l'entityfilter et le typefilter https://geocity.ch/?entityfilter=yverdon&typefilter=stationnement
@@ -89,7 +111,7 @@ Les catégories ont besoin d'un :
   * Type générique. Exemple : `Autres`. Ce type générique est utile lors de l'utilisation de l'application front. Une liste déterminée et finie de type existe afin de ne pas démultiplier les icônes et assurer une bonne lisibilité. Ce filtre disparaît à la fermeture de la session.
   * Mots-clefs: Mots clefs sans espaces, séparés par des virgules permettant de filtrer les types par l'url: https://geocity.ch/?typefilter=stationnement
 
-### 1.3 Configuration des champs
+### <a id="fields">1.3 Configuration des champs</a>
 
 L'objet correspond à l'élément sur lequel l'action sera faite. Exemple : Si on a créé un type `Construction`, un objet pourrait être `maison, parking, piscine, etc...`.
 
@@ -99,7 +121,7 @@ Les objets ont besoin d'un :
   * Couche(s) WMS: URL pour la ou les couches WMS utiles à la saisie de la demande pour ce type d'objet
   * Ordre de(s) couche(s): Ordre de(s) la(les) couche(s) dans la carte. 1: au-dessus
 
-### 1.4 Configurations des formulaires 
+### <a id="forms">1.4 Configurations des formulaires</a>
 
 Cette étape correspond à l'association du **type** de l'**objet** et de l'**entité administrative**. Exemple `Construction de piscine sur Yverdon`. Cette étape comporte également le nom de `triplet`.
 
@@ -130,7 +152,7 @@ C'est lors de cette étape qu'on définit réellement le contenu du formulaire.
   * [Documentation complète](https://github.com/yverdon/geocity/wiki/Prolongations)
 
 
-### 1.5 Configuration des champs
+### <a id="fields2">1.5 Configuration des champs</a>
 
 Permets de créer des champs à ajouter dans les formulaires (`triplets`) souhaités.
 
@@ -166,7 +188,7 @@ avait saisi un point
 
 L'ordre des champs dans le formulaire peut être définit par glisser-déposer dans la liste
 
-### 1.6 Configuration des contacts
+### <a id="contacts">1.6 Configuration des contacts</a>
 
 Permets de définir le type de contact pour chaque objet créer.
 Pour ajouter plusieurs types de contact dans un seul objet, il faut créer plusieurs configurations qui font référence au même objet.
@@ -175,7 +197,7 @@ Pour ajouter plusieurs types de contact dans un seul objet, il faut créer plusi
 * Type de travaux : Pour quels objets ce contact s'applique
 * Obligatoire : Définit si le contact est obligatoire ou s'il peut être laissé vide
 
-### 2.2 Configuration des champs de traitement des demandes
+### <a id="processing_fields">2.2 Configuration des champs de traitement des demandes</a>
 
 À cette étape, l'intégrateur peut définir des champs textes qui devront être saisis par le service pilote (secrétariat)
 
@@ -185,14 +207,14 @@ Paramètres:
 * Éditable même après classement de la demande: Dans le flux usuel Geocity, une demande est verrouillée après classement. Mais certains champs de traitement peuvent rester modifiable par activation de cette coche.
 
 
-### 5 Configuration des filtres
+### <a id="filters">5 Configuration des filtres</a>
 
 * https://geocity.ch/?entityfilter=yverdon Entité à configurer au point 1.1
 * https://geocity.ch/?typefilter=stationnement Type à configurer au point 1.2
 
 Il est possible de combiner les filtres: https://geocity.ch/?entityfilter=yverdon&typefilter=stationnement
 
-### 🤿 6 Demandes anonymes
+### <a id="webanon">🤿 6 Demandes anonymes</a>
 
 Pour une demande anonyme, il faut sélectionner un seul formulaire. Le plus souvent, ceci se fait un travers d'un lien direct vers un formulaire. Celui-ci d'affiche à l'étape 1.4 dans la configuration du formulaire. 
 
