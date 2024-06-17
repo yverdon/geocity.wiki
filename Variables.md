@@ -66,9 +66,10 @@ Port du container de base de donnée - pour le développement
 Définir TLS à False pour mailhog (boîte mail pour explorer les notifications en développement) ⚠️ BUT `true ` en production
 `EMAIL_USE_TLS=false`
 
-Ne pas envoyer les emails en développement mais de les afficher dans la console, définir à `true` en production
 
-`EMAIL_TO_CONSOLE=false`
+`EMAIL_TO_CONSOLE=true` : Ne pas envoyer les emails en développement mais de les afficher dans la console
+
+`EMAIL_TO_CONSOLE=false` : Définir à `false` en production afin que les emails soient envoyés
 
 
 `DEFAULT_FROM_EMAIL=your_noreply_email`
