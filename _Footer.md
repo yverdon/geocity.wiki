@@ -1,1 +1,0 @@
-Yverdon-les-Bains
